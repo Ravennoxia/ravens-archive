@@ -1,25 +1,25 @@
 .nav-css {
     position: sticky;
-    display: flex;
-    top: 0;
     z-index: 999;
-    padding: 1rem;
-    gap: 5px;
+    top: 0;
+    display: flex;
     align-items: center;
+    padding: 1rem;
     background-color: var(--dark-background);
+    gap: 5px;
 }
 
 .nav-content {
     position: absolute;
+    z-index: 1000;
     display: flex;
     flex-direction: column;
-    text-align: left;
     padding: 1rem;
-    gap: 5px;
-    border-radius: 8px;
-    z-index: 1000;
-    background-color: var(--dark-background);
+    text-align: left;
     border: 1px solid var(--dark-border);
+    border-radius: 8px;
+    background-color: var(--dark-background);
+    gap: 5px;
 }
 
 .nav-content a {
@@ -43,32 +43,32 @@
 }
 
 .nav-sub-item {
-    margin-left: 1rem;
     height: auto;
+    margin-left: 1rem;
 }
 
 .title-css {
+    overflow: hidden;
     margin-left: auto;
     white-space: nowrap;
-    overflow: hidden;
     text-overflow: ellipsis;
 }
 
 .switch-parent {
     display: flex;
     align-items: center;
-    gap: 5px;
     margin-left: auto;
+    gap: 5px;
 }
 
 .switch-root {
+    position: relative;
     width: 42px;
     height: 26px;
-    background-color: var(--dark-button);
-    border-radius: 50px;
-    position: relative;
     border: none;
+    border-radius: 50px;
     outline: none;
+    background-color: var(--dark-button);
 }
 
 .switch-root:hover,
@@ -79,15 +79,15 @@
 }
 
 .switch-thumb {
-    width: 21px;
-    height: 21px;
-    background-color: var(--dark-text);
-    border-radius: 50px;
-    transition: transform 100ms;
     position: absolute;
     top: 50%;
     left: 2px;
+    width: 21px;
+    height: 21px;
+    transition: transform 100ms;
     transform: translateY(-50%) translateX(0px);
+    border-radius: 50px;
+    background-color: var(--dark-text);
 
     &[data-state="checked"] {
         transform: translateY(-50%) translateX(17px);
@@ -110,8 +110,8 @@
     }
 
     .nav-content {
-        background-color: var(--light-background);
         border: 1px solid var(--light-border);
+        background-color: var(--light-background);
     }
 
     .nav-content a {
@@ -136,8 +136,8 @@ html[data-theme="light"] .nav-css {
 }
 
 html[data-theme="light"] .nav-content {
-    background-color: var(--light-background);
     border: 1px solid var(--light-border);
+    background-color: var(--light-background);
 }
 
 html[data-theme="light"] .nav-content a {

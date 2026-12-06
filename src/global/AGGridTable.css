@@ -1,10 +1,12 @@
+/*noinspection CssUnusedSymbol*/
 .ag-cell {
-    padding: 0 !important;
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
+    padding: 0 !important;
 }
 
+/*noinspection CssUnusedSymbol*/
 .ag-header-cell {
     padding: 0 10px;
 }
@@ -16,17 +18,17 @@
 
 .flex-column-1 {
     display: flex;
-    flex-direction: column;
     flex: 1;
+    flex-direction: column;
 }
 
 .tooltip-css {
     position: absolute;
-    padding: 8px;
-    background-color: var(--dark-button);
-    border-radius: 8px;
-    border: 1px solid var(--dark-border);
     max-width: 250px;
+    padding: 8px;
+    border: 1px solid var(--dark-border);
+    border-radius: 8px;
+    background-color: var(--dark-button);
 }
 
 .padding-css {
@@ -41,14 +43,14 @@
 
 @media (prefers-color-scheme: light) {
     .tooltip-css {
-        background-color: var(--light-background);
         border: 1px solid var(--light-border);
+        background-color: var(--light-background);
     }
 }
 
 html[data-theme="light"] .tooltip-css {
-    background-color: var(--light-background);
     border: 1px solid var(--light-border);
+    background-color: var(--light-background);
 }
 
 :where([data-ag-theme-mode="light"]) {

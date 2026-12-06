@@ -1,12 +1,12 @@
 .cell-not-button {
-    border-radius: inherit;
-    border: inherit;
-    padding: inherit;
     font-size: inherit;
     font-weight: inherit;
-    background-color: inherit;
+    padding: inherit;
     cursor: inherit;
     transition: inherit;
+    border: inherit;
+    border-radius: inherit;
+    background-color: inherit;
 }
 
 .cell-not-button:hover {

@@ -2,27 +2,27 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 1rem;
     padding: 1rem;
+    gap: 1rem;
 }
 
 .item {
     display: flex;
     flex-direction: column;
-    text-align: center;
-    min-width: 200px;
     width: 500px;
+    min-width: 200px;
     max-width: 500px;
     max-height: 375px;
     padding: 1rem;
-    gap: 1rem;
+    text-align: center;
     border-radius: 8px;
     background-color: var(--dark-card);
+    gap: 1rem;
 }
 
 .link {
-    color: var(--dark-text);
     text-decoration: underline;
+    color: var(--dark-text);
 }
 
 .link:hover {
@@ -30,8 +30,8 @@
 }
 
 .image {
-    object-fit: contain;
     min-height: 0;
+    object-fit: contain;
 }
 
 .contact-grid {
