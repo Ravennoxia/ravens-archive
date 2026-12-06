@@ -1,3 +1,5 @@
+// noinspection SpellCheckingInspection
+
 export const TAMA_COLUMN_NAMES = {
     "original": ["OG", "Original"],
     "osuMesu": ["OsuMesu", "Osutchi & Mesutchi"],

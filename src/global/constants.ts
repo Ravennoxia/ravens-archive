@@ -14,7 +14,7 @@ export const ROUTE_TITLES = {
     [ROUTES.tamaTimeline]: "Tamagotchi Device Timeline",
     [ROUTES.uniOutfitPlanner]: "Uni Outfit Planner",
     [ROUTES.uniRoomPlanner]: "Uni Room Planner",
-    [ROUTES.digimonTable]: "Digimon Sprites",
+    [ROUTES.digimonTable]: "Digimon Sprites *WIP*",
     [ROUTES.bitzeeTable]: "Bitzee Magicals Sprites"
 }
 

@@ -3,10 +3,10 @@ import "../../../global/Global.css"
 import "../../../global/AGGridTable.css"
 import "../DigimonTable.css"
 import * as React from "react"
-import {useState} from "react"
 import useTooltip from "../../../global/useTooltip.ts"
 import ReactDOM from "react-dom"
 import {getPortalRoot} from "../../../global/functions.ts"
+import {useAnimation} from "../../../global/useAnimation.ts"
 
 interface DigiAnimatedRendererParams extends ICellRendererParams {
     animationsPaused: boolean
@@ -14,7 +14,6 @@ interface DigiAnimatedRendererParams extends ICellRendererParams {
 }
 
 function DigimonAnimatedRenderer(params: DigiAnimatedRendererParams) {
-    const [imageIndex, setImageIndex] = useState(0)
     const {
         showTooltip,
         tooltipPosition,
@@ -28,22 +27,13 @@ function DigimonAnimatedRenderer(params: DigiAnimatedRendererParams) {
         gridDiv: params.eGridCell?.closest(".ag-root-wrapper")
     })
 
+    const {frame} = useAnimation()
     const version = params.data.versions.find((v: { device: string }) => v.device === params.deviceVersion)
-    const tooltipContent = version?.devices.join(", ") || ""
     const images = version?.sprites ?? []
-    const currentImage = params.animationsPaused ? images[1] : images[imageIndex]
-
-    React.useEffect(() => {
-        if (images.length > 1 && !params.animationsPaused) {
-            const interval = setInterval(() => {
-                setImageIndex(prev => (prev + 1) % images.length)
-            }, 500)
-            return () => clearInterval(interval)
-        }
-    }, [images.length, params.animationsPaused])
-
+    const currentImage = images[frame % images.length]
 
     const portalRoot = getPortalRoot()
+    const tooltipContent = version?.devices.join(", ") || ""
     const displayTooltip = showTooltip && tooltipContent.length > 0
 
     return (

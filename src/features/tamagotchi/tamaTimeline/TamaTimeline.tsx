@@ -14,22 +14,20 @@ export default function TamaTimeline({navHeight}: { navHeight: number }) {
 
     useEffect(() => {
         async function fetchData() {
-            try {
-                const response = await fetch(import.meta.env.BASE_URL + "tamagotchi-timeline.json")
-                if (!response.ok) {
-                    const errorMessage = `HTTP error! status: ${response.status}`
-                    console.error("Failed to fetch data:", errorMessage)
-                    return
-                }
-                const data: TamaTimelineItem[] = await response.json()
-                const processedRows = getEventRows(data)
-                setYearOfEvents(groupEventsByYear(processedRows))
-            } catch (e) {
-                console.error("An unexpected error occurred while fetching data:", e)
+            const response = await fetch(import.meta.env.BASE_URL + "tamagotchi-timeline.json")
+            if (!response.ok) {
+                const errorMessage = `HTTP error! status: ${response.status}`
+                console.error("Failed to fetch data:", errorMessage)
+                return
             }
+            const data: TamaTimelineItem[] = await response.json()
+            const processedRows = getEventRows(data)
+            setYearOfEvents(groupEventsByYear(processedRows))
         }
 
-        fetchData().then()
+        fetchData().catch((error: unknown) => {
+            console.error("An unexpected error occurred while fetching data:", error)
+        })
     }, [])
 
     return (
@@ -106,13 +104,15 @@ export default function TamaTimeline({navHeight}: { navHeight: number }) {
                                 </div>
                                 <div className={"timeline-row"} style={{height: "1rem"}}>
                                     <div className={"row-item"}/>
-                                    <div className={"timeline-line"} style={
-                                        rowIndex === rowsForThisYear.length - 1 ?
-                                            {
-                                                borderBottomLeftRadius: "5px",
-                                                borderBottomRightRadius: "5px"
-                                            } : undefined
-                                    }/>
+                                    <div
+                                        className={"timeline-line"}
+                                        style={
+                                            rowIndex === rowsForThisYear.length - 1 ?
+                                                {
+                                                    borderBottomLeftRadius: "5px",
+                                                    borderBottomRightRadius: "5px"
+                                                } : undefined
+                                        }/>
                                     <div className={"row-item"}/>
                                 </div>
                                 {rowIndex === rowsForThisYear.length - 1 && (

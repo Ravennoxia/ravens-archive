@@ -93,33 +93,51 @@ export default function App() {
                     setAnimationsPaused={setAnimationsPaused}
                 />
                 <Routes>
-                    <Route path={ROUTES.home} element={
-                        <HomePage/>
-                    }
+                    <Route
+                        path={ROUTES.home}
+                        element={
+                            <HomePage/>
+                        }
                     />
-                    <Route path={ROUTES.tamaTable} element={
-                        <TamaTable displayFilters={displayFilters} themeMode={themeMode} isPhone={isPhone}/>
-                    }
+                    <Route
+                        path={ROUTES.tamaTable}
+                        element={
+                            <TamaTable displayFilters={displayFilters}
+                                       themeMode={themeMode}
+                                       isPhone={isPhone}/>
+                        }
                     />
-                    <Route path={ROUTES.tamaTimeline} element={
-                        <TamaTimeline navHeight={navHeight}/>
-                    }
+                    <Route
+                        path={ROUTES.tamaTimeline}
+                        element={
+                            <TamaTimeline navHeight={navHeight}/>
+                        }
                     />
-                    <Route path={ROUTES.uniOutfitPlanner} element={
-                        <UniOutfitPlanner urlBase={baseName}/>
-                    }
+                    <Route
+                        path={ROUTES.uniOutfitPlanner}
+                        element={
+                            <UniOutfitPlanner urlBase={baseName}/>
+                        }
                     />
-                    <Route path={ROUTES.uniRoomPlanner} element={
-                        <UniRoomPlanner urlBase={baseName}/>
-                    }
+                    <Route
+                        path={ROUTES.uniRoomPlanner}
+                        element={
+                            <UniRoomPlanner urlBase={baseName}/>
+                        }
                     />
-                    <Route path={ROUTES.digimonTable} element={
-                        <DigimonTable themeMode={themeMode} isPhone={isPhone} animationsPaused={animationsPaused}/>
-                    }
+                    <Route
+                        path={ROUTES.digimonTable}
+                        element={
+                            <DigimonTable themeMode={themeMode}
+                                          isPhone={isPhone}
+                                          animationsPaused={animationsPaused}/>
+                        }
                     />
-                    <Route path={ROUTES.bitzeeTable} element={
-                        <BitzeeTable themeMode={themeMode}/>
-                    }
+                    <Route
+                        path={ROUTES.bitzeeTable}
+                        element={
+                            <BitzeeTable themeMode={themeMode}/>
+                        }
                     />
                 </Routes>
             </div>
