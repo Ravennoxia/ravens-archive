@@ -51,7 +51,7 @@ export default function UniOutfitPlanner({urlBase}: { urlBase: string }) {
             }
         }
 
-        fetchData().then()
+        void fetchData()
     }, [urlBase])
 
     function isInvalidCombo() {

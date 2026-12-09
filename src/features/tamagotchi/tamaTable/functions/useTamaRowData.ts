@@ -36,7 +36,7 @@ export function useTamaData() {
             }
         }
 
-        fetchData().then()
+        void fetchData()
     }, [])
 
     return rowData
