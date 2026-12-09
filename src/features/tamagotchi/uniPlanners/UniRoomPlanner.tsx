@@ -36,7 +36,7 @@ export default function UniRoomPlanner({urlBase}: { urlBase: string }) {
             }
         }
 
-        fetchData().then()
+        void fetchData()
     }, [urlBase])
 
     useEffect(() => {

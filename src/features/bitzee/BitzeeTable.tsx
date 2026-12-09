@@ -101,7 +101,7 @@ export default function BitzeeTable({themeMode}: { themeMode: string }) {
             }
         }
 
-        fetchData().catch()
+        void fetchData()
     }, [])
 
     return (
