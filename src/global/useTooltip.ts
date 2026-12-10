@@ -2,10 +2,11 @@ import * as React from "react"
 import {type RefObject, useCallback, useEffect, useRef, useState} from "react"
 
 interface TooltipProps {
-    elementForListeners: HTMLElement,
+    elementForListeners?: HTMLElement,
     horizontalCenter: boolean,
     gridDiv?: Element | Window | typeof globalThis | null,
-    isHeader?: boolean
+    isHeader?: boolean,
+    positionKey?: unknown
 }
 
 interface TooltipReturn {
@@ -14,7 +15,7 @@ interface TooltipReturn {
     targetRef: RefObject<HTMLElement | null>
     tooltipRef: RefObject<HTMLDivElement | null>
     handleMouseEnter: React.MouseEventHandler<HTMLElement>
-    handleMouseLeave: React.MouseEventHandler<HTMLElement>
+    handleMouseLeave: () => void
 }
 
 export default function useTooltip(
@@ -22,7 +23,8 @@ export default function useTooltip(
         elementForListeners,
         horizontalCenter,
         gridDiv = globalThis,
-        isHeader = false
+        isHeader = false,
+        positionKey
     }: TooltipProps): TooltipReturn {
     const [intentToShowTooltip, setIntentToShowTooltip] = useState(false)
     const [showTooltip, setShowTooltip] = useState(false)
@@ -129,7 +131,7 @@ export default function useTooltip(
                 cancelAnimationFrame(rafIdRef.current)
             }
         }
-    }, [intentToShowTooltip, calculatePosition])
+    }, [intentToShowTooltip, calculatePosition, positionKey])
 
     useEffect(() => {
         return () => {

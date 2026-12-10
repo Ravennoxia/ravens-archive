@@ -12,7 +12,7 @@ export default defineConfig(({command}) => {
                 open: true
             })
         ],
-        base: isProduction ? "/tamagotchi-resources/" : "/",
+        base: isProduction ? "/ravens-archive/" : "/",
         build: {
             chunkSizeWarningLimit: 1000,
             rollupOptions: {

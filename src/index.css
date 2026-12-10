@@ -22,6 +22,7 @@
 
     --separator: #9f9f9f;
     --red: #e60000;
+    --control-border-radius: 8px;
     color-scheme: light dark;
 
     font-synthesis: none;
@@ -67,7 +68,7 @@ button {
     cursor: pointer;
     transition: border-color 0.25s;
     border: 1px solid transparent;
-    border-radius: 8px;
+    border-radius: var(--control-border-radius);
     background-color: var(--dark-button);
 }
 

@@ -1,10 +1,8 @@
 import type {ICellRendererParams} from "ag-grid-community"
 import * as React from "react"
 import {useMemo} from "react"
-import ReactDOM from "react-dom"
-import useTooltip from "../../../../global/useTooltip.ts"
+import GridCellTooltip from "../../../../global/GridCellTooltip.tsx"
 import "../../../../global/AGGridTable.css"
-import {getPortalRoot} from "../../../../global/functions.ts"
 import "../../../../global/Global.css"
 import "../TamaTable.css"
 import type {TamaVersionData} from "../../tamaTypes.ts"
@@ -15,19 +13,6 @@ export interface MyCellParams extends ICellRendererParams {
 }
 
 function TamaCellRenderer(params: MyCellParams) {
-    const {
-        showTooltip,
-        tooltipPosition,
-        targetRef,
-        tooltipRef,
-        handleMouseEnter,
-        handleMouseLeave
-    } = useTooltip({
-        elementForListeners: params.eGridCell,
-        horizontalCenter: false,
-        gridDiv: params.eGridCell?.closest(".ag-root-wrapper")
-    })
-
     const tooltipContent = useMemo(() => {
         if (!params.data?.versions || !params.deviceVersion) {
             return ""
@@ -42,17 +27,8 @@ function TamaCellRenderer(params: MyCellParams) {
         return ""
     }, [params.data, params.deviceVersion])
 
-    const portalRoot = getPortalRoot()
-    const displayTooltip = showTooltip && tooltipContent.length > 0
-
     return (
-        <button
-            ref={targetRef as React.Ref<HTMLButtonElement>}
-            className={"cell-not-button"}
-            style={{display: "flex"}}
-            onMouseEnter={handleMouseEnter}
-            onMouseLeave={handleMouseLeave}
-        >
+        <GridCellTooltip cell={params.eGridCell} content={tooltipContent} horizontalCenter={false} nowrap={false}>
             {params.value && (
                 <img
                     className={"tama-image-small"}
@@ -60,23 +36,7 @@ function TamaCellRenderer(params: MyCellParams) {
                     alt={params.value}
                 />
             )}
-            {portalRoot && ReactDOM.createPortal(
-                <div
-                    ref={tooltipRef}
-                    className={"tooltip-css"}
-                    style={{
-                        top: tooltipPosition.top,
-                        left: tooltipPosition.left,
-                        visibility: displayTooltip ? "visible" : "hidden",
-                        opacity: displayTooltip ? 1 : 0,
-                        pointerEvents: displayTooltip ? "auto" : "none"
-                    }}
-                >
-                    {tooltipContent}
-                </div>
-                , portalRoot
-            )}
-        </button>
+        </GridCellTooltip>
     )
 }
 

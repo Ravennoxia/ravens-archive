@@ -1,3 +1,4 @@
+import {fetchJson} from "../../../global/functions.ts"
 import {useEffect, useRef, useState} from "react"
 import {Tabs, TabsContent, TabsList, TabsTrigger} from "@radix-ui/react-tabs"
 import {ToggleGroup, ToggleGroupItem} from "@radix-ui/react-toggle-group"
@@ -36,16 +37,13 @@ export default function UniOutfitPlanner({urlBase}: { urlBase: string }) {
     useEffect(() => {
         async function fetchData() {
             try {
-                const responseHead = await fetch(urlBase + "uni-assets/head.json")
-                setHeadItems(await responseHead.json())
-                const responseFace = await fetch(urlBase + "uni-assets/face.json")
-                setFaceItems(await responseFace.json())
-                const responseBody = await fetch(urlBase + "uni-assets/body.json")
-                setBodyItems(await responseBody.json())
-                const responseBack = await fetch(urlBase + "uni-assets/back.json")
-                setBackItems(await responseBack.json())
-                const responseTama = await fetch(urlBase + "uni-assets/tama.json")
-                setTamas(await responseTama.json())
+                await Promise.all([
+                    fetchJson<UniItem[]>(urlBase + "uni-assets/head.json").then(setHeadItems),
+                    fetchJson<UniItem[]>(urlBase + "uni-assets/face.json").then(setFaceItems),
+                    fetchJson<UniItem[]>(urlBase + "uni-assets/body.json").then(setBodyItems),
+                    fetchJson<UniItem[]>(urlBase + "uni-assets/back.json").then(setBackItems),
+                    fetchJson<UniItem[]>(urlBase + "uni-assets/tama.json").then(setTamas)
+                ])
             } catch (e) {
                 console.error("An unexpected error occurred while fetching data:", e)
             }

@@ -1,5 +1,26 @@
 // noinspection SpellCheckingInspection
 
+export const PARADISE_FIELDS = [
+    "Land", "Water", "Sky", "Forest", "Tropical", "Ice", "Cosmic", "Paradise", "Tama"
+] as const
+
+export const PARADISE_DEVICE_FIELDS = {
+    All: PARADISE_FIELDS,
+    "Land / Water / Sky": ["Land", "Water", "Sky"],
+    "Jade Forest": ["Land", "Water", "Forest"],
+    "Tropics / Glacier": ["Forest", "Tropical", "Ice"],
+    "Neon Planets": ["Cosmic", "Paradise", "Tama"]
+} satisfies Record<string, readonly (typeof PARADISE_FIELDS[number])[]>
+
+export const PARADISE_STAGE_FILTER_OPTIONS = {
+    baby: "Baby",
+    kid: "Kid",
+    young: "Young",
+    adult: "Adult",
+    bbmarutchi: "BBMarutchi",
+    secret: "Secret"
+} as const
+
 export const TAMA_COLUMN_NAMES = {
     "original": ["OG", "Original"],
     "osuMesu": ["OsuMesu", "Osutchi & Mesutchi"],

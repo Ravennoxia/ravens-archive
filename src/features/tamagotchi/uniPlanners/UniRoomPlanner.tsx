@@ -1,3 +1,4 @@
+import {fetchJson} from "../../../global/functions.ts"
 import {useEffect, useRef, useState} from "react"
 import {Tabs, TabsContent, TabsList, TabsTrigger} from "@radix-ui/react-tabs"
 import {DisplayItemRoom, Gallery, SelectedItem} from "./common/PlannerComponents.tsx"
@@ -23,14 +24,12 @@ export default function UniRoomPlanner({urlBase}: { urlBase: string }) {
     useEffect(() => {
         async function fetchData() {
             try {
-                const responseRoom = await fetch(urlBase + "uni-assets/room.json")
-                setRoomItems(await responseRoom.json())
-                const responseFurniture = await fetch(urlBase + "uni-assets/furniture.json")
-                setFurnitureItems(await responseFurniture.json())
-                const responseToys = await fetch(urlBase + "uni-assets/item.json")
-                setToyItems(await responseToys.json())
-                const responsePets = await fetch(urlBase + "uni-assets/pet.json")
-                setPetItems(await responsePets.json())
+                await Promise.all([
+                    fetchJson<UniItem[]>(urlBase + "uni-assets/room.json").then(setRoomItems),
+                    fetchJson<UniItem[]>(urlBase + "uni-assets/furniture.json").then(setFurnitureItems),
+                    fetchJson<UniItem[]>(urlBase + "uni-assets/item.json").then(setToyItems),
+                    fetchJson<UniItem[]>(urlBase + "uni-assets/pet.json").then(setPetItems)
+                ])
             } catch (e) {
                 console.error("An unexpected error occurred while fetching data:", e)
             }

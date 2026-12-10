@@ -1,3 +1,4 @@
+import {fetchJson} from "../../../global/functions.ts"
 import {type CSSProperties, useEffect, useRef, useState} from "react"
 import "./TamaTimeline.css"
 import {CheckIcon} from "@radix-ui/react-icons"
@@ -14,13 +15,7 @@ export default function TamaTimeline({navHeight}: { navHeight: number }) {
 
     useEffect(() => {
         async function fetchData() {
-            const response = await fetch(import.meta.env.BASE_URL + "tamagotchi-timeline.json")
-            if (!response.ok) {
-                const errorMessage = `HTTP error! status: ${response.status}`
-                console.error("Failed to fetch data:", errorMessage)
-                return
-            }
-            const data: TamaTimelineItem[] = await response.json()
+            const data = await fetchJson<TamaTimelineItem[]>(import.meta.env.BASE_URL + "tamagotchi-timeline.json")
             const processedRows = getEventRows(data)
             setYearOfEvents(groupEventsByYear(processedRows))
         }

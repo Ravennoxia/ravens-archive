@@ -1,0 +1,409 @@
+.paradise-galleries {
+    --paradise-grid-scale: 2;
+    display: grid;
+    overflow-x: hidden;
+    overflow-y: auto;
+    align-content: start;
+    flex: 1;
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    padding-block-end: var(--gallery-gap);
+}
+
+.paradise-credit {
+    flex: none;
+    text-align: right;
+}
+
+.paradise-galleries img {
+    image-rendering: pixelated;
+}
+
+.paradise-field-rows {
+    display: grid;
+    box-sizing: border-box;
+    width: max-content;
+    min-width: 0;
+    max-width: 100%;
+    grid-template-columns: max-content max-content;
+    gap: var(--gallery-gap) 0.75rem;
+    padding-inline: 5px;
+}
+
+.paradise-galleries > .paradise-field-rows {
+    margin-inline: auto;
+    margin-block-start: var(--gallery-gap);
+}
+
+.paradise-field-group {
+    display: grid;
+    align-items: center;
+    grid-template-columns: subgrid;
+    grid-column: 1 / -1;
+}
+
+.paradise-field-heading {
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    width: max-content;
+    margin: 0;
+    justify-self: end;
+    gap: var(--gallery-gap);
+}
+
+.paradise-field-rows.paradise-fields-stacked {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.paradise-fields-stacked .paradise-field-group {
+    grid-template-rows: auto auto;
+    justify-items: center;
+    row-gap: var(--gallery-gap);
+}
+
+.paradise-fields-stacked .paradise-field-heading {
+    justify-self: center;
+}
+
+.paradise-gallery {
+    overflow: visible;
+    box-sizing: border-box;
+    width: max-content;
+    min-width: 0;
+    max-width: 100%;
+    margin: 0;
+    padding: 0 5px;
+    list-style: none;
+    border-block-width: 0;
+}
+
+.paradise-panels {
+    padding-block-end: var(--gallery-gap);
+}
+
+.paradise-panel-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--gallery-gap);
+    padding-block-start: var(--gallery-gap);
+    padding-inline: 5px;
+}
+
+.paradise-panel-tab {
+    padding: 0.25rem 0.75rem;
+    color: inherit;
+    background-color: var(--gallery-background-color);
+    border-end-start-radius: 0;
+    border-end-end-radius: 0;
+}
+
+.paradise-panel-tab[aria-expanded="false"] {
+    border-color: var(--gallery-background-color);
+    background-color: transparent;
+    border-block-end-color: transparent;
+}
+
+.paradise-panel-tab[aria-expanded="true"] {
+    border-color: var(--link);
+    border-block-end-color: var(--gallery-background-color);
+}
+
+.paradise-frame-setting {
+    align-items: center;
+    flex-wrap: nowrap;
+    min-width: 0;
+    gap: 5px;
+}
+
+.paradise-frame-setting button {
+    line-height: 1;
+    display: grid;
+    flex: none;
+    width: 1.75rem;
+    height: 1.75rem;
+    padding: 0;
+    place-items: center;
+}
+
+.paradise-frame-setting output {
+    min-width: 2ch;
+}
+
+.paradise-frame-setting input {
+    width: 500px;
+    min-width: 0;
+    max-width: 100%;
+}
+
+.paradise-filters-panel,
+.paradise-color-panel,
+.paradise-tama-panel,
+.paradise-eyes-panel {
+    background-color: var(--gallery-background-color);
+    padding-block: var(--gallery-gap);
+}
+
+.paradise-color-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--gallery-gap);
+}
+
+.paradise-color-option {
+    font-size: 0.875rem;
+    display: grid;
+    align-content: end;
+    text-align: center;
+    justify-items: center;
+    gap: var(--gallery-gap);
+}
+
+.paradise-color-option > .gallery-item.paradise-eye-tile {
+    width: max(64px, calc(32px * var(--paradise-grid-scale)));
+    height: max(64px, calc(32px * var(--paradise-grid-scale)));
+}
+
+.gallery-item.paradise-palette-tile {
+    display: flex;
+    align-items: stretch;
+    padding: 0;
+    border: 2px solid transparent;
+}
+
+.paradise-palette-tile span {
+    flex: 1;
+}
+
+.paradise-eyes-layout {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--gallery-gap) 1.5rem;
+}
+
+.paradise-eye-reset {
+    display: grid;
+    flex: none;
+    width: 8rem;
+    justify-items: center;
+    gap: var(--gallery-gap);
+}
+
+.paradise-selected-eye-name {
+    font-size: 0.875rem;
+    font-weight: bold;
+    line-height: 1.2;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+    block-size: 2.4em;
+}
+
+.gallery-item.paradise-eye-tile {
+    position: relative;
+    overflow: hidden;
+    width: calc(32px * var(--paradise-grid-scale));
+    height: calc(32px * var(--paradise-grid-scale));
+}
+
+.gallery-item.paradise-character-tile {
+    position: relative;
+    overflow: hidden;
+    width: calc(64px * var(--paradise-grid-scale));
+    height: calc(64px * var(--paradise-grid-scale));
+}
+
+.paradise-default-eyes {
+    flex: none;
+    box-sizing: border-box;
+    padding: 0;
+    border: 2px solid transparent;
+    background-image: linear-gradient(
+            135deg,
+            transparent calc(50% - 3px),
+            var(--gallery-background-color) calc(50% - 3px) calc(50% + 3px),
+            transparent calc(50% + 3px)
+    );
+}
+
+.paradise-eye-tile > .paradise-sprite {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(var(--paradise-grid-scale));
+}
+
+.paradise-character-tile > .paradise-sprite {
+    transform: scale(var(--paradise-grid-scale));
+}
+
+.paradise-eye-tile > .paradise-eye-select,
+.paradise-character-tile > .paradise-eye-select {
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: inherit;
+    background-color: transparent;
+    inset: 0;
+}
+
+.paradise-eye-select[aria-pressed="true"],
+.paradise-palette-tile[aria-pressed="true"],
+.paradise-default-eyes[aria-pressed="true"] {
+    border-color: var(--link);
+}
+
+.paradise-eye-select:focus-visible {
+    outline-offset: -4px;
+}
+
+.paradise-sprite {
+    position: relative;
+    overflow: hidden;
+    width: 64px;
+    height: 64px;
+}
+
+.paradise-sprite.paradise-standalone-sprite {
+    width: 32px;
+    height: 32px;
+}
+
+.paradise-sprite img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: none;
+    object-position: left top;
+}
+
+.paradise-field-heading img {
+    object-fit: contain;
+}
+
+.paradise-missing-sprite {
+    font-size: 0.75rem;
+    padding: 4px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.paradise-inspection {
+    padding: 0.75rem;
+    background-color: var(--gallery-background-color);
+    container: paradise-download / inline-size;
+}
+
+.paradise-inspection > p {
+    margin: 0;
+}
+
+.paradise-inspection-content {
+    display: grid;
+    align-items: center;
+    grid-template-columns: minmax(12rem, 1fr) repeat(2, minmax(13rem, 1fr));
+    gap: 1rem;
+}
+
+@container paradise-download (width < 40rem) {
+    .paradise-inspection-content {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.paradise-inspection-preview {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.paradise-inspection-preview > .gallery-item.paradise-character-tile {
+    background-color: transparent;
+}
+
+.paradise-inspection-data {
+    display: grid;
+    margin: 0;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 0.25rem 0.75rem;
+}
+
+.paradise-inspection-data dt {
+    font-weight: bold;
+}
+
+.paradise-inspection-data dd {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0;
+    gap: 0.25rem 0.75rem;
+}
+
+.paradise-inspection-value {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--gallery-gap);
+}
+
+.paradise-inspection-icon {
+    display: inline-block;
+    overflow: hidden;
+    flex: none;
+    width: 16px;
+    height: 16px;
+}
+
+.paradise-inspection-icon img {
+    display: block;
+    max-width: none;
+    transform-origin: top left;
+    object-fit: none;
+    object-position: left top;
+}
+
+.paradise-inspection-data img {
+    image-rendering: auto;
+}
+
+.paradise-inspection-swatch {
+    box-sizing: border-box;
+    width: 16px;
+    height: 16px;
+    border: 1px solid currentColor;
+    border-radius: 4px;
+}
+
+.paradise-inspection-download {
+    display: grid;
+    align-items: center;
+    min-width: 0;
+    grid-template-columns: max-content minmax(0, 1fr);
+    justify-items: center;
+    gap: 0.5rem;
+}
+
+.paradise-inspection-download > :not(label, .paradise-frame-setting) {
+    grid-column: 1 / -1;
+}
+
+.paradise-inspection-download > label {
+    justify-self: start;
+}
+
+.paradise-inspection-download .paradise-frame-setting {
+    width: 100%;
+}
+
+.paradise-download-button {
+    line-height: 1.2;
+    color: inherit;
+}

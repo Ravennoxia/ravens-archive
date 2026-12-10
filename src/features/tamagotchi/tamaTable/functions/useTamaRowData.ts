@@ -1,3 +1,4 @@
+import {fetchJson} from "../../../../global/functions.ts"
 import {useEffect, useState} from "react"
 import {populateSpriteProperties} from "./tamaTableFunctions.ts"
 import type {AllTamaData, TamaRow} from "../../tamaTypes.ts"
@@ -9,14 +10,7 @@ export function useTamaData() {
     useEffect(() => {
         async function fetchData() {
             try {
-                const response = await fetch(import.meta.env.BASE_URL + "tamagotchi-data.json")
-                if (!response.ok) {
-                    const errorMessage = `HTTP error! status: ${response.status}`
-                    console.error("Failed to fetch data:", errorMessage)
-                    setRowData([])
-                    return
-                }
-                const data: AllTamaData = await response.json()
+                const data = await fetchJson<AllTamaData>(import.meta.env.BASE_URL + "tamagotchi-data.json")
                 const transformedData: TamaRow[] = Object.entries(data).map(([name, charData]) => {
                     const versionsArray = charData.versions || []
                     const partialTamaRow: Partial<TamaRow> = {

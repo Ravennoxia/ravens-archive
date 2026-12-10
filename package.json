@@ -1,13 +1,14 @@
 {
-    "name": "tamagotchi-resources",
+    "name": "ravens-archive",
     "private": false,
     "version": "0.0.1",
     "type": "module",
-    "homepage": "https://ravennoxia.github.io/tamagotchi-resources",
+    "homepage": "https://ravennoxia.github.io/ravens-archive/",
     "scripts": {
         "dev": "vite",
         "build": "tsc -b && vite build && copy .\\dist\\index.html .\\dist\\404.html",
         "lint": "eslint .",
+        "test": "node --test tests/paradise.test.mjs",
         "preview": "vite preview",
         "predeploy": "npm run build",
         "deploy": "gh-pages -d dist"

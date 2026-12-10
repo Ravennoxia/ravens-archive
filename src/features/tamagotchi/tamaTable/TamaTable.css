@@ -12,19 +12,6 @@
     image-rendering: pixelated;
 }
 
-.filter-grid {
-    display: grid;
-    text-align: left;
-    grid-template-columns: auto 1fr;
-    gap: 0 1rem;
-}
-
-.filter-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0 1rem;
-}
-
 .search-input-wrapper {
     position: relative;
     max-width: 208px;

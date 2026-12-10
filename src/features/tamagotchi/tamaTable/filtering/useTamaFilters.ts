@@ -1,5 +1,5 @@
 import {type ChangeEvent, useCallback, useState} from "react"
-import {checkFilterPasses, isNoneSelected, isPartialSelection, updateFilters} from "../functions/tamaTableFunctions.ts"
+import {checkFilterPasses, isNoneSelected, isPartialSelection, updateFilters} from "../../tamaFilterFunctions.ts"
 import type {IRowNode} from "ag-grid-community"
 import type {TamaRow, TamaVersionData} from "../../tamaTypes.ts"
 import {
