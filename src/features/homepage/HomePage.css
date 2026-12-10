@@ -40,16 +40,6 @@
     gap: 0 0.5rem;
 }
 
-@media (prefers-color-scheme: light) {
-    .item {
-        background-color: var(--light-button);
-    }
-
-    .link {
-        color: var(--light-text);
-    }
-}
-
 html[data-theme="light"] .item {
     background-color: var(--light-button);
 }

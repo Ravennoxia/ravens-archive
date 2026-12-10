@@ -72,24 +72,6 @@
     background-color: var(--dark-background);
 }
 
-@media (prefers-color-scheme: light) {
-    .cell-not-button {
-        color: inherit;
-        background-color: inherit;
-    }
-
-    .gallery,
-    .gallery-background,
-    .cite-planner {
-        --gallery-background-color: var(--light-button);
-    }
-
-    .gallery-item,
-    .gallery-item-background {
-        background-color: var(--light-background);
-    }
-}
-
 html[data-theme="light"] .cell-not-button {
     color: inherit;
     background-color: inherit;

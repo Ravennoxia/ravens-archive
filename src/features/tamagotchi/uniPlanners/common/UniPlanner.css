@@ -153,21 +153,6 @@
     height: auto;
 }
 
-@media (prefers-color-scheme: light) {
-    .display-wrapper {
-        background-color: var(--light-background);
-    }
-
-    .display-item-outfit {
-        background-color: var(--light-button);
-    }
-
-    .display-item-room {
-        background-color: var(--light-button);
-    }
-
-}
-
 html[data-theme="light"] .display-wrapper {
     background-color: var(--light-background);
 }

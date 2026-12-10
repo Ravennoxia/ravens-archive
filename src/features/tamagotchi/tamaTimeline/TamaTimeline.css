@@ -128,40 +128,6 @@
     color: var(--separator);
 }
 
-@media (prefers-color-scheme: light) {
-    .title-sub-text {
-        color: var(--dark-border)
-    }
-
-    .year {
-        background-color: var(--light-background);
-    }
-
-    .even-year {
-        background-color: var(--light-button);
-    }
-
-    .card {
-        background-color: var(--light-button);
-    }
-
-    .card a {
-        color: var(--light-text)
-    }
-
-    .card a:hover {
-        color: var(--link-hover);
-    }
-
-    .even-year-card {
-        background-color: var(--light-background);
-    }
-
-    .card-sub-text {
-        color: var(--dark-border)
-    }
-}
-
 html[data-theme="light"] .title-sub-text {
     color: var(--dark-border)
 }

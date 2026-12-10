@@ -55,13 +55,6 @@
     }
 }
 
-@media (prefers-color-scheme: light) {
-    .search-field {
-        color: var(--light-text);
-        background-color: var(--light-button);
-    }
-}
-
 html[data-theme="light"] .search-field {
     color: var(--light-text);
     background-color: var(--light-button);

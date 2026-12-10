@@ -156,33 +156,6 @@
     }
 }
 
-@media (prefers-color-scheme: light) {
-    .nav-css {
-        background-color: var(--light-background);
-    }
-
-    .nav-content {
-        border: 1px solid var(--light-border);
-        background-color: var(--light-background);
-    }
-
-    .nav-content a {
-        color: var(--light-text);
-    }
-
-    .nav-content a:hover {
-        color: var(--link-hover);
-    }
-
-    .separator {
-        background-color: var(--light-border);
-    }
-
-    .switch-thumb {
-        background-color: var(--light-background);
-    }
-}
-
 html[data-theme="light"] .nav-css {
     background-color: var(--light-background);
 }
