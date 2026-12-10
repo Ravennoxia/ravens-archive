@@ -11,7 +11,7 @@
         "test": "node --test tests/paradise.test.mjs",
         "preview": "vite preview",
         "predeploy": "npm run build",
-        "deploy": "gh-pages -d dist"
+        "deploy": "gh-pages -d dist --add --before-add ./scripts/prune-pages.mjs"
     },
     "dependencies": {
         "@dnd-kit/core": "^6.3.1",

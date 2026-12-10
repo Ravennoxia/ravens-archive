@@ -8,6 +8,7 @@ import {
     getFaceFrameOptions,
     getFieldGroups,
     getInspection,
+    getPoseLayers,
     getPoseSprite,
     getSelectedDevice,
     getSpriteFolder,
@@ -291,16 +292,16 @@ test("PNG export draws layers in order with the original frame offsets and nativ
         document: {createElement: name => name === "canvas" ? canvas : link},
         Image: mockImage()
     })
-    await downloadParadiseSprite("body_original_eyes_field", [
-        {url: "body_field.png", height: 32, x: 0, y: 0, sourceX: 64, recolor: true},
-        {url: "mouth_field.png", height: 16, x: -1, y: 7, sourceX: 32, recolor: true},
-        {url: "eyes_field.png", height: 16, x: 1, y: 5}
-    ], undefined, 32)
+    await downloadParadiseSprite("body_original_eyes_field", getPoseLayers({
+        body: {url: "body_field.png", height: 32, x: 0, y: 0, sourceX: 64, recolor: true},
+        mouth: {url: "mouth_field.png", height: 16, x: -1, y: 7, sourceX: 32, recolor: true},
+        eyes: {url: "eyes_field.png", height: 16, x: 1, y: 5, sourceX: 0, recolor: false}
+    }), undefined, 32)
     assert.deepEqual([canvas.width, canvas.height], [32, 32])
     assert.deepEqual(calls, [
         ["body_field.png", 64, 0, 32, 32, 0, 0, 32, 32],
-        ["mouth_field.png", 32, 0, 32, 16, -1, 7, 32, 16],
-        ["eyes_field.png", 0, 0, 32, 16, 1, 5, 32, 16]
+        ["eyes_field.png", 0, 0, 32, 16, 1, 5, 32, 16],
+        ["mouth_field.png", 32, 0, 32, 16, -1, 7, 32, 16]
     ])
     assert.equal(link.download, "body_original_eyes_field.png")
     assert.equal(link.href, "data:image/png")
