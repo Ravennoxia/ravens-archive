@@ -173,6 +173,10 @@ export function getPoseSprite(character: ParadiseCharacter, kind: "tama" | "fiel
     }
 }
 
+export function getPoseLayers<T>({body, eyes, mouth}: { body: T, eyes: T | null, mouth: T | null }) {
+    return [body, eyes, mouth].filter(layer => layer !== null)
+}
+
 export function getSelectedDevice(selectedFields: readonly string[]) {
     return Object.entries(PARADISE_DEVICE_FIELDS).find(([, fields]) =>
         fields.length === selectedFields.length && fields.every(field => selectedFields.includes(field))

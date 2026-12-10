@@ -39,6 +39,7 @@ import {
     getFaceFrameOptions,
     getFieldGroups,
     getInspection,
+    getPoseLayers,
     getPoseSprite,
     getSelectedDevice,
     getSpriteFolder,
@@ -759,15 +760,16 @@ function ParadiseDownloadPreview({
     const [downloading, setDownloading] = useState(false)
     const [downloadFailed, setDownloadFailed] = useState(false)
     const sprite = getPoseSprite(body, kind, pose, spriteUrl, eyeFolder, faceFrames)
-    const {poses, size, folder, eyeSource, eyes, mouth} = sprite
+    const {poses, size, folder, eyeSource, eyes} = sprite
     const label = kind === "field" ? "Field" : "Tama"
 
     async function handleDownload() {
-        const layers = [sprite.body, mouth, eyes].filter(layer => layer !== null)
+        const layers = getPoseLayers(sprite)
         setDownloading(true)
         setDownloadFailed(false)
         try {
-            const filename = `${folder}_${getAssetSlug(color)}_${eyes ? eyeSource : "none"}${kind === "field" ? "_field" : ""}`
+            const frameNumbers = [sprite.body, sprite.eyes, sprite.mouth].map(layer => layer ? layer.frame + 1 : 0)
+            const filename = [folder, getAssetSlug(color), eyes ? eyeSource : "none", kind, ...frameNumbers].join("_")
             await downloadParadiseSprite(filename, layers, palette, size)
         } catch {
             setDownloadFailed(true)
@@ -983,11 +985,11 @@ function ParadiseTileSprite({character, kind, pose, palette, pick, selectedEyeSp
     const centeredEyes = eyePreview ? eyes : null
     const bodyLeft = -(centeredEyes?.x ?? 0)
     const bodyTop = centeredEyes ? 16 - centeredEyes.y : 0
-    const layers = [
-        {...body, ...bodyFrame},
-        mouth && {...mouth, ...mouthFrame},
-        eyes && {...eyes, src: eyes.url}
-    ]
+    const layers = getPoseLayers({
+        body: {...body, ...bodyFrame},
+        eyes: eyes && {...eyes, src: eyes.url},
+        mouth: mouth && {...mouth, ...mouthFrame}
+    })
 
     return (
         <div
@@ -999,7 +1001,7 @@ function ParadiseTileSprite({character, kind, pose, palette, pick, selectedEyeSp
             {standaloneSprite ? (
                 <img src={standaloneSprite} alt={""} width={32} height={32} loading={"lazy"}/>
             ) : (
-                layers.map(layer => layer && (
+                layers.map(layer => (
                     <img
                         key={layer.name}
                         src={layer.src}
