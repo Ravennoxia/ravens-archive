@@ -41,13 +41,6 @@
     }
 }
 
-@media (prefers-color-scheme: light) {
-    .tooltip-css {
-        border: 1px solid var(--light-border);
-        background-color: var(--light-background);
-    }
-}
-
 html[data-theme="light"] .tooltip-css {
     border: 1px solid var(--light-border);
     background-color: var(--light-background);
