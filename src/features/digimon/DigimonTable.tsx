@@ -1,3 +1,4 @@
+import {fetchJson} from "../../global/functions.ts"
 import "./DigimonTable.css"
 import {useEffect, useRef, useState} from "react"
 import {AgGridReact} from "ag-grid-react"
@@ -17,12 +18,7 @@ export default function DigimonTable({themeMode, isPhone, animationsPaused}: {
 
     useEffect(() => {
         async function fetchData() {
-            const response = await fetch(import.meta.env.BASE_URL + "digimon-data.json")
-            if (!response.ok) {
-                // noinspection ExceptionCaughtLocallyJS
-                throw new Error(response.status.toString())
-            }
-            const data: AllDigiData = await response.json()
+            const data = await fetchJson<AllDigiData>(import.meta.env.BASE_URL + "digimon-data.json")
             const transformedData: DigiRow[] = Object.entries(data).map(([, charData]) => {
                 return {
                     name: charData.name,

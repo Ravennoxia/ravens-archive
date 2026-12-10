@@ -15,7 +15,7 @@ export default function HomePage() {
                         <div>If we are in the same server, feel free to @ me or DM me</div>
                         <div>Github:</div>
                         <div>
-                            <a href={"https://github.com/Ravennoxia/tamagotchi-resources/issues"}
+                            <a href={"https://github.com/Ravennoxia/ravens-archive/issues"}
                                target="_blank"
                                rel="noopener noreferrer">link</a>
                         </div>
@@ -27,7 +27,7 @@ export default function HomePage() {
                     </ul>
                 </div>
             </div>
-            <div className={"item"}>
+            <div hidden>
                 <div style={{fontWeight: "bold"}}>Planned Features</div>
                 <ul style={{textAlign: "left"}}>
                     <li>Compilation of external tama resources</li>
@@ -54,6 +54,16 @@ export default function HomePage() {
                     className={"image"}
                     src={import.meta.env.BASE_URL + "pages/tama-timeline.png"}
                     alt={ROUTE_TITLES[ROUTES.tamaTimeline]}
+                />
+            </div>
+            <div className={"item"}>
+                <Link to={ROUTES.paradise} className={"link"}>
+                    {ROUTE_TITLES[ROUTES.paradise]}
+                </Link>
+                <img
+                    className={"image"}
+                    src={import.meta.env.BASE_URL + "pages/paradise-online-lab.png"}
+                    alt={ROUTE_TITLES[ROUTES.paradise]}
                 />
             </div>
             <div className={"item"}>

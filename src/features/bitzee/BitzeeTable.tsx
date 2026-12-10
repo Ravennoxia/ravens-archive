@@ -1,3 +1,4 @@
+import {fetchJson} from "../../global/functions.ts"
 import {AgGridReact} from "ag-grid-react"
 import {useCallback, useEffect, useRef, useState} from "react"
 import type {ColDef, GridOptions, GridReadyEvent} from "ag-grid-community"
@@ -76,12 +77,7 @@ export default function BitzeeTable({themeMode}: { themeMode: string }) {
     useEffect(() => {
         async function fetchData() {
             try {
-                const response = await fetch(import.meta.env.BASE_URL + "bitzee-magicals.json")
-                if (!response.ok) {
-                    // noinspection ExceptionCaughtLocallyJS
-                    throw new Error(response.status.toString())
-                }
-                const data: AllBitzeeData = await response.json()
+                const data = await fetchJson<AllBitzeeData>(import.meta.env.BASE_URL + "bitzee-magicals.json")
                 const transformedData: BitzeeRow[] = Object.entries(data).map(([name, charData]) => {
                     return {
                         name: name,

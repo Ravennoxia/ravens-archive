@@ -1,0 +1,214 @@
+[
+    {
+        "name": "Original",
+        "colors": []
+    },
+    {
+        "name": "Red",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#FFC2C5FF",
+            "#FF8E8CFF",
+            "#FF6563FF",
+            "#FF8E8CFF",
+            "#FF6563FF",
+            "#DE3531FF"
+        ]
+    },
+    {
+        "name": "Hot Pink",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#FFBAE6FF",
+            "#FF82B5FF",
+            "#FF5994FF",
+            "#FF82B5FF",
+            "#FF5994FF",
+            "#D65184FF"
+        ]
+    },
+    {
+        "name": "Purple",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#EFBEFFFF",
+            "#DE8AFFFF",
+            "#AD61F7FF",
+            "#DE8AFFFF",
+            "#AD61F7FF",
+            "#8431DEFF"
+        ]
+    },
+    {
+        "name": "Indigo",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#D6D2FFFF",
+            "#B5B6FFFF",
+            "#949AFFFF",
+            "#B5B6FFFF",
+            "#7375EFFF",
+            "#5A61D6FF"
+        ]
+    },
+    {
+        "name": "Blue",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#ADEBFFFF",
+            "#73CEFFFF",
+            "#4AA6FFFF",
+            "#73C6FFFF",
+            "#4AA6FFFF",
+            "#218AE6FF"
+        ]
+    },
+    {
+        "name": "Teal",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#CEF7F7FF",
+            "#ADEFEFFF",
+            "#8CD7D6FF",
+            "#ADEFEFFF",
+            "#8CD7D6FF",
+            "#5ABAB5FF"
+        ]
+    },
+    {
+        "name": "Green",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#E6FFA5FF",
+            "#ADEB7BFF",
+            "#7BDB3AFF",
+            "#ADEB7BFF",
+            "#7BDB3AFF",
+            "#5AB621FF"
+        ]
+    },
+    {
+        "name": "Yellow",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#FFFBDEFF",
+            "#FFF394FF",
+            "#FFEB52FF",
+            "#FFF3ADFF",
+            "#FFEB52FF",
+            "#F7CA31FF"
+        ]
+    },
+    {
+        "name": "Orange",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#FFE7C5FF",
+            "#FFD28CFF",
+            "#FFA663FF",
+            "#FFD28CFF",
+            "#FFA663FF",
+            "#F78631FF"
+        ]
+    },
+    {
+        "name": "Light Pink",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#FFE3F7FF",
+            "#FFD2EFFF",
+            "#FFB2E6FF",
+            "#FFBAE6FF",
+            "#FF82B5FF",
+            "#FF5994FF"
+        ]
+    },
+    {
+        "name": "Lavender",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#E6E3FFFF",
+            "#D6D2FFFF",
+            "#B5B6FFFF",
+            "#D6D2FFFF",
+            "#B5B6FFFF",
+            "#949AFFFF"
+        ]
+    },
+    {
+        "name": "Sky Blue",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#D6F3FFFF",
+            "#ADEBFFFF",
+            "#73CEFFFF",
+            "#ADEBFFFF",
+            "#73CEFFFF",
+            "#4AA6FFFF"
+        ]
+    },
+    {
+        "name": "Light Green",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#E6FFC5FF",
+            "#D6FFA5FF",
+            "#ADEB7BFF",
+            "#D6FFA5FF",
+            "#ADEB7BFF",
+            "#7BDB3AFF"
+        ]
+    },
+    {
+        "name": "Light Yellow",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#FFFFEFFF",
+            "#FFFBDEFF",
+            "#FFF394FF",
+            "#FFFBDEFF",
+            "#FFF394FF",
+            "#FFEB52FF"
+        ]
+    },
+    {
+        "name": "White",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#FFFFFFFF",
+            "#FFFFFFFF",
+            "#E6E7E6FF",
+            "#FFFFFFFF",
+            "#FFF7F7FF",
+            "#E6DFDEFF"
+        ]
+    },
+    {
+        "name": "Gray",
+        "colors": [
+            "#00FF00FF",
+            "#000063FF",
+            "#E6E7F7FF",
+            "#CECEE6FF",
+            "#A5A6BDFF",
+            "#CECEE6FF",
+            "#A5A6BDFF",
+            "#8486A5FF"
+        ]
+    }
+]

@@ -2,10 +2,18 @@
     position: sticky;
     z-index: 999;
     top: 0;
-    display: flex;
+    display: grid;
     align-items: center;
     padding: 1rem;
     background-color: var(--dark-background);
+    grid-template-columns: minmax(0, 1fr) fit-content(40%) minmax(0, 1fr);
+    gap: 5px;
+}
+
+.nav-controls {
+    display: flex;
+    align-items: center;
+    min-width: 0;
     gap: 5px;
 }
 
@@ -49,15 +57,53 @@
 
 .title-css {
     overflow: hidden;
-    margin-left: auto;
+    min-width: 0;
+    text-align: center;
     white-space: nowrap;
     text-overflow: ellipsis;
+}
+
+.nav-size-setting {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    min-width: 0;
+    gap: 5px;
+    margin-inline-start: 0.75rem;
+}
+
+.nav-paradise-summary {
+    min-width: 0;
+    margin-inline-start: 0.75rem;
+    overflow-wrap: anywhere;
+}
+
+.nav-size-setting input {
+    width: clamp(3rem, 10vw, 6rem);
+    margin: 0;
+}
+
+.nav-menu-toggle,
+.nav-reset-page {
+    display: grid;
+    box-sizing: border-box;
+    width: 3.5rem;
+    height: 2.5rem;
+    padding: 0;
+    place-content: center;
+}
+
+.nav-reset-page {
+    font-size: 0.75rem;
+    line-height: 1.1;
+    flex-shrink: 0;
+    margin-inline-end: 0.5rem;
 }
 
 .switch-parent {
     display: flex;
     align-items: center;
-    margin-left: auto;
+    justify-self: end;
     gap: 5px;
 }
 
@@ -97,6 +143,12 @@
 @media screen and (max-width: 600px) {
     .nav-css {
         padding: 5px;
+        grid-template-columns: minmax(0, 1fr) auto;
+    }
+
+    .title-css {
+        grid-column: 1 / -1;
+        grid-row: 2;
     }
 
     .nav-content {

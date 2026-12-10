@@ -11,6 +11,7 @@ import {
 } from "react"
 import {useDraggable, useDroppable} from "@dnd-kit/core"
 import {CSS} from "@dnd-kit/utilities"
+import "../../../../global/Global.css"
 import "./UniPlanner.css"
 import {ToggleGroupItem} from "@radix-ui/react-toggle-group"
 import {handleRemoveItem} from "./PlannerFunctions.tsx"

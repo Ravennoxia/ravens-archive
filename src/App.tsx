@@ -9,9 +9,12 @@ import BitzeeTable from "./features/bitzee/BitzeeTable.tsx"
 import HomePage from "./features/homepage/HomePage.tsx"
 import UniOutfitPlanner from "./features/tamagotchi/uniPlanners/UniOutfitPlanner.tsx"
 import UniRoomPlanner from "./features/tamagotchi/uniPlanners/UniRoomPlanner.tsx"
+import Paradise from "./features/tamagotchi/paradise/paradise.tsx"
+import {useStoredSetting} from "./global/useStoredSetting.ts"
 import DigimonTable from "./features/digimon/DigimonTable.tsx"
 
-const baseName = import.meta.env.PROD ? "/tamagotchi-resources/" : "/"
+const baseName = import.meta.env.BASE_URL
+const defaultParadiseZoom = 2
 
 export default function App() {
     const navRef = useRef<HTMLDivElement>(null)
@@ -19,6 +22,9 @@ export default function App() {
     const [isPhone, setIsPhone] = useState<boolean>(window.innerWidth < PHONE_BREAKPOINT)
     const [themeMode, setThemeMode] = useState<string>("dark")
     const [displayFilters, setDisplayFilters] = useState<boolean>(false)
+    const [paradiseGridScale, setParadiseGridScale] = useStoredSetting<number>("paradise.zoom", defaultParadiseZoom, value =>
+        value === 1 || value === 3 ? value : defaultParadiseZoom)
+    const [paradiseSelectionSummary, setParadiseSelectionSummary] = useState("")
     const [animationsPaused, setAnimationsPaused] = useState<boolean>(false)
     const [isDarkMode, setIsDarkMode] = useState(() => {
         const savedMode = localStorage.getItem("theme")
@@ -87,6 +93,9 @@ export default function App() {
                 <Navigation
                     navRef={navRef}
                     setDisplayFilters={setDisplayFilters}
+                    paradiseGridScale={paradiseGridScale}
+                    paradiseSelectionSummary={paradiseSelectionSummary}
+                    onParadiseGridScaleChange={setParadiseGridScale}
                     isDarkMode={isDarkMode}
                     setIsDarkMode={setIsDarkMode}
                     animationsPaused={animationsPaused}
@@ -123,6 +132,16 @@ export default function App() {
                         path={ROUTES.uniRoomPlanner}
                         element={
                             <UniRoomPlanner urlBase={baseName}/>
+                        }
+                    />
+                    <Route
+                        path={ROUTES.paradise}
+                        element={
+                            <Paradise
+                                gridScale={paradiseGridScale}
+                                onResetZoom={() => setParadiseGridScale(defaultParadiseZoom)}
+                                onSelectionSummaryChange={setParadiseSelectionSummary}
+                            />
                         }
                     />
                     <Route

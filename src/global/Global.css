@@ -18,14 +18,90 @@
     outline: inherit;
 }
 
+.filter-grid {
+    display: grid;
+    text-align: left;
+    grid-template-columns: auto 1fr;
+    gap: 0 1rem;
+}
+
+.filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+}
+
+.gallery,
+.gallery-background,
+.cite-planner {
+    background-color: var(--gallery-background-color);
+    --gallery-background-color: var(--dark-button);
+    --gallery-gap: 5px;
+}
+
+.cite-planner {
+    font-size: 0.9rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    padding-right: 5px;
+    gap: 2px;
+}
+
+.gallery {
+    display: flex;
+    overflow-y: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    border-top: 5px solid var(--gallery-background-color);
+    border-bottom: 5px solid var(--gallery-background-color);
+    gap: var(--gallery-gap);
+}
+
+.gallery-item {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    border-radius: var(--control-border-radius);
+}
+
+.gallery-item,
+.gallery-item-background {
+    background-color: var(--dark-background);
+}
+
 @media (prefers-color-scheme: light) {
     .cell-not-button {
         color: inherit;
         background-color: inherit;
+    }
+
+    .gallery,
+    .gallery-background,
+    .cite-planner {
+        --gallery-background-color: var(--light-button);
+    }
+
+    .gallery-item,
+    .gallery-item-background {
+        background-color: var(--light-background);
     }
 }
 
 html[data-theme="light"] .cell-not-button {
     color: inherit;
     background-color: inherit;
+}
+
+html[data-theme="light"] .gallery,
+html[data-theme="light"] .gallery-background,
+html[data-theme="light"] .cite-planner {
+    --gallery-background-color: var(--light-button);
+}
+
+html[data-theme="light"] .gallery-item,
+html[data-theme="light"] .gallery-item-background {
+    background-color: var(--light-background);
 }
