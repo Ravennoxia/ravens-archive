@@ -1,5 +1,5 @@
-import {existsSync} from "node:fs"
-import {resolve} from "node:path"
+import {copyFileSync, existsSync, readdirSync} from "node:fs"
+import {resolve, sep} from "node:path"
 import {fileURLToPath} from "node:url"
 
 // npm run deploy loads this hook through gh-pages --before-add.
@@ -11,9 +11,13 @@ export default async function prunePages(git) {
     }
 
     await git.exec("ls-files", "-z")
+    const buildFiles = new Set(readdirSync(buildDirectory, {recursive: true, withFileTypes: true})
+        .filter(entry => entry.isFile())
+        .map(entry => resolve(entry.parentPath, entry.name).slice(buildDirectory.length).split(sep).join("/")))
     const staleFiles = git.output.split("\0").filter(file =>
-        file && !file.split("/").includes("..") && !existsSync(resolve(buildDirectory, file))
+        file && !file.split("/").includes("..") && !buildFiles.has(file)
     )
+    const staleNames = new Set(staleFiles.map(file => file.toLowerCase()))
 
     // Keep each Git invocation well below the Windows command-line limit.
     const batches = []
@@ -35,4 +39,11 @@ export default async function prunePages(git) {
     await batches.reduce((pending, files) => pending.then(async () => {
         await git.exec("--literal-pathspecs", "rm", "-f", "--", ...files)
     }), Promise.resolve())
+
+    // On Windows, removing an old spelling can also remove the newly copied file.
+    for (const file of buildFiles) {
+        if (staleNames.has(file.toLowerCase())) {
+            copyFileSync(resolve(buildDirectory, file), resolve(git.cwd, file))
+        }
+    }
 }
