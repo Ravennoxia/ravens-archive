@@ -1,11 +1,25 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>
+                            fetch("/ravens-archive/build-version.txt", {cache: "no-store"})
+                                .then(response => response.ok ? response.text() : "")
+                                .then(version => {
+                                    if (!/^\d{13}$/.test(version) || version <= "1797342879689") return
+                                    const url = new URL(location.href)
+                                    const requestedVersion = url.searchParams.get("build")
+                                    if (requestedVersion && requestedVersion >= version) return
+                                    url.searchParams.set("build", version)
+                                    location.replace(url.href)
+                                })
+                                .catch(() => {})
+                        </script>
+
     <meta charset="UTF-8"/>
     <link href="/ravens-archive/weeptchi.png" rel="icon" type="image/png"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>Raven's Archive</title>
-  <script type="module" crossorigin src="/ravens-archive/assets/index-DVzqKtQv.js"></script>
+  <script type="module" crossorigin src="/ravens-archive/assets/index-B80lzd5M.js"></script>
   <link rel="modulepreload" crossorigin href="/ravens-archive/assets/ag-grid-community-BkpMOuT2.js">
   <link rel="stylesheet" crossorigin href="/ravens-archive/assets/index-BCobH7uL.css">
 </head>
