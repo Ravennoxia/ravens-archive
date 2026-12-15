@@ -88,8 +88,10 @@ export default function OnlineLab({gridScale, onResetZoom, onSelectionSummaryCha
     onResetZoom: () => void
     onSelectionSummaryChange: (summary: string) => void
 }) {
-    const {data: characters, failed: loadFailed} = useJson<ParadiseCharacter[]>(paradiseUrl + "tamagotchi.json")
-    const {data: palettes = [], failed: paletteLoadFailed} = useJson<ParadisePalette[]>(paradiseUrl + "palettes.json")
+    const buildVersion = import.meta.env.VITE_BUILD_VERSION
+    const dataVersion = buildVersion ? `?v=${buildVersion}` : ""
+    const {data: characters, failed: loadFailed} = useJson<ParadiseCharacter[]>(paradiseUrl + "tamagotchi.json" + dataVersion)
+    const {data: palettes = [], failed: paletteLoadFailed} = useJson<ParadisePalette[]>(paradiseUrl + "palettes.json" + dataVersion)
     const [selectedFields, setSelectedFields] = useStoredSetting("paradise.fields", [...PARADISE_FIELDS] as string[],
         value => restoreOptions(value, PARADISE_FIELDS, [...PARADISE_FIELDS]))
     const [selectedStages, setSelectedStages] = useStoredSetting<string[]>("paradise.stages", [PARADISE_STAGE_FILTER_OPTIONS.adult],
