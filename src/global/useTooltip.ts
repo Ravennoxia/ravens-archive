@@ -1,6 +1,8 @@
 import * as React from "react"
 import {type RefObject, useCallback, useEffect, useRef, useState} from "react"
 
+let dismissActiveTooltip: (() => void) | undefined
+
 interface TooltipProps {
     elementForListeners?: HTMLElement,
     horizontalCenter: boolean,
@@ -67,36 +69,43 @@ export default function useTooltip(
         return false
     }, [horizontalCenter, isHeader, gridContainer])
 
+    const handleMouseLeave = useCallback(function dismissTooltip() {
+        cancelAnimationFrame(rafIdRef.current)
+        if (dismissActiveTooltip === dismissTooltip) dismissActiveTooltip = undefined
+        setIntentToShowTooltip(false)
+        setShowTooltip(false)
+    }, [])
+
+    const requestTooltip = useCallback(() => {
+        if (dismissActiveTooltip !== handleMouseLeave) {
+            dismissActiveTooltip?.()
+            dismissActiveTooltip = handleMouseLeave
+        }
+        setIntentToShowTooltip(true)
+    }, [handleMouseLeave])
+
     const handleMouseEnter = useCallback((event: React.MouseEvent<HTMLElement>) => {
         event.stopPropagation()
-        setIntentToShowTooltip(true)
-    }, [])
-
-    const handleMouseLeave = useCallback(() => {
-        setIntentToShowTooltip(false)
-        setShowTooltip(false)
-    }, [])
+        requestTooltip()
+    }, [requestTooltip])
 
     const handleTouchStart = useCallback(() => {
-        setIntentToShowTooltip(false)
-        setShowTooltip(false)
+        dismissActiveTooltip?.()
     }, [])
 
     const handleTouchMove = useCallback(() => {
-        setIntentToShowTooltip(false)
-        setShowTooltip(false)
+        handleMouseLeave()
         setIsDragging(true)
-    }, [])
+    }, [handleMouseLeave])
 
     const handleTouchEnd = useCallback(() => {
         if (isDragging) {
             setIsDragging(false)
-            setIntentToShowTooltip(false)
-            setShowTooltip(false)
+            handleMouseLeave()
         } else {
-            setIntentToShowTooltip(true)
+            requestTooltip()
         }
-    }, [isDragging])
+    }, [isDragging, handleMouseLeave, requestTooltip])
 
     useEffect(() => {
         if (!elementForListeners) {
@@ -118,6 +127,7 @@ export default function useTooltip(
             cancelAnimationFrame(rafIdRef.current)
         }
         rafIdRef.current = requestAnimationFrame(() => {
+            if (dismissActiveTooltip !== handleMouseLeave) return
             const positionCalculated = calculatePosition()
             if (positionCalculated) {
                 setShowTooltip(true)
@@ -128,15 +138,16 @@ export default function useTooltip(
                 cancelAnimationFrame(rafIdRef.current)
             }
         }
-    }, [intentToShowTooltip, calculatePosition, positionKey])
+    }, [intentToShowTooltip, calculatePosition, positionKey, handleMouseLeave])
 
     useEffect(() => {
         return () => {
+            if (dismissActiveTooltip === handleMouseLeave) dismissActiveTooltip = undefined
             if (rafIdRef.current) {
                 cancelAnimationFrame(rafIdRef.current)
             }
         }
-    }, [])
+    }, [handleMouseLeave])
 
     return {
         showTooltip,
