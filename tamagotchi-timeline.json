@@ -1538,5 +1538,105 @@
         "hasOther": true,
         "link": "https://tamagotchi.fandom.com/wiki/Jurassic_World_Tamagotchi",
         "image": "JurassicWorldNano_SpinosaurusShell.png"
+    },
+    {
+        "id": "my-melody-and-kuromi-tamagotchi-international",
+        "region": "asia",
+        "name": "My Melody & Kuromi",
+        "text": "Based on sanrio characters",
+        "releaseDate": "2025-10-25",
+        "hasOther": true,
+        "link": "https://tamagotchi.fandom.com/wiki/My_Melody_%26_Kuromi_Tamagotchi",
+        "image": "MyMelody_Shell.webp"
+    },
+    {
+        "id": "blue-locktchi-tamagotchi-international",
+        "region": "asia",
+        "name": "Blue Locktchi",
+        "text": "Based on manga",
+        "releaseDate": "2026-02-11",
+        "hasOther": false,
+        "link": "https://tamagotchi.fandom.com/wiki/Blue_Locktchi",
+        "image": "BlueLocktchi_BlackShell.webp"
+    },
+    {
+        "id": "my-melody-and-kuromi-tamagotchi-international",
+        "region": "international",
+        "name": "My Melody & Kuromi",
+        "text": "Based on sanrio characters",
+        "releaseDate": "2026-02-11",
+        "hasOther": true,
+        "link": "https://tamagotchi.fandom.com/wiki/My_Melody_%26_Kuromi_Tamagotchi",
+        "image": "Kuromi_Shell.webp"
+    },
+    {
+        "id": "pompompurin-tamagotchi-international",
+        "region": "asia",
+        "name": "Pompompurin",
+        "text": "Based on sanrio characters",
+        "releaseDate": "2026-04-11",
+        "hasOther": true,
+        "link": "https://tamagotchi.fandom.com/wiki/Pompompurin_Tamagotchi",
+        "image": "Pompompurin_CaramelPuddingShell.webp"
+    },
+    {
+        "id": "pompompurin-tamagotchi-international",
+        "region": "international",
+        "name": "Pompompurin",
+        "text": "Based on sanrio characters",
+        "releaseDate": "2026-04-11",
+        "hasOther": true,
+        "link": "https://tamagotchi.fandom.com/wiki/Pompompurin_Tamagotchi",
+        "image": "Pompompurin_MagicalPinkShell.webp"
+    },
+    {
+        "id": "mametchi-memories-tamagotchi-international",
+        "region": "asia",
+        "name": "Mametchi Memories",
+        "text": "Raise Mametchi across generations",
+        "releaseDate": "2026-08-11",
+        "hasOther": true,
+        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Nano_Colorful:_Mametchi_Memories",
+        "image": "MametchiMemories_30thYellowShell.webp"
+    },
+    {
+        "id": "petit-curetchi-tamagotchi-international",
+        "region": "asia",
+        "name": "Petit Curetchi",
+        "text": "Based on anime",
+        "releaseDate": "2026-10-20",
+        "hasOther": false,
+        "link": "https://tamagotchi.fandom.com/wiki/Petit_Curetchi",
+        "image": "PetitCuretchi_PastelPink.webp"
+    },
+    {
+        "id": "mametchi-memories-tamagotchi-international",
+        "region": "international",
+        "name": "Mametchi Memories",
+        "text": "Raise Mametchi across generations",
+        "releaseDate": "2026-10-20",
+        "hasOther": true,
+        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Nano_Colorful:_Mametchi_Memories",
+        "image": "MametchiMemories_30thBlueShell.webp"
+    },
+    {
+        "id": "my-lab-tamagotchi-international",
+        "region": "asia",
+        "name": "Paradise My Lab",
+        "text": "First worldwide Deka",
+        "releaseDate": "2026-11-07",
+        "hasOther": true,
+        "link": "https://tamagotchi.fandom.com/wiki/My_Lab_Tamagotchi",
+        "image": "MyLab.jpg"
+    },
+    {
+        "id": "my-lab-tamagotchi-international",
+        "region": "international",
+        "name": "Paradise My Lab",
+        "text": "First worldwide Deka",
+        "releaseDate": "2026-12-01",
+        "hasOther": true,
+        "link": "https://tamagotchi.fandom.com/wiki/My_Lab_Tamagotchi",
+        "image": "MyLab.jpg"
     }
 ]
