@@ -64,7 +64,7 @@ export default function DigimonTable({themeMode, isPhone, animationsPaused}: {
                     />
                 </AnimationProvider>
             </div>
-            <cite style={{textAlign: "right"}}>Images and information are from{" "}
+            <cite className={"cite-planner"}>Images and information are from{" "}
                 <a href={"https://humulos.com/digimon/"} target="_blank" rel="noopener noreferrer">
                     Digitama Hatchery (Humulos)
                 </a>

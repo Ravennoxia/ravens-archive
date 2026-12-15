@@ -1,4 +1,4 @@
-import {type ReactNode, useEffect, useMemo, useRef, useState} from "react"
+import {type ReactNode, useEffect, useMemo, useState} from "react"
 import {AnimationContext} from "./useAnimation"
 
 interface AnimationProviderProps {
@@ -7,28 +7,22 @@ interface AnimationProviderProps {
 }
 
 export function AnimationProvider({children, isPaused}: AnimationProviderProps) {
-    const [frame, setFrame] = useState(0)
-    const intervalRef = useRef<ReturnType<typeof window.setInterval> | null>(null)
+    const [animatedFrame, setAnimatedFrame] = useState(isPaused ? 1 : 0)
+    const [previousPaused, setPreviousPaused] = useState(isPaused)
+    if (isPaused !== previousPaused) {
+        setPreviousPaused(isPaused)
+        if (isPaused) setAnimatedFrame(1)
+    }
 
     useEffect(() => {
-        if (isPaused) {
-            if (intervalRef.current) {
-                window.clearInterval(intervalRef.current)
-                intervalRef.current = null
-            }
-            setFrame(1)
-        } else {
-            intervalRef.current = window.setInterval(() => {
-                setFrame((prev => (prev + 1) % 2))
-            }, 500)
-        }
-        return () => {
-            if (intervalRef.current) {
-                window.clearInterval(intervalRef.current)
-            }
-        }
+        if (isPaused) return
+        const interval = window.setInterval(() => {
+            setAnimatedFrame(prev => (prev + 1) % 2)
+        }, 500)
+        return () => window.clearInterval(interval)
     }, [isPaused])
 
+    const frame = isPaused ? 1 : animatedFrame
     const contextValue = useMemo(() => ({frame}), [frame])
 
     return (

@@ -113,10 +113,7 @@ export default function useTooltip(
     }, [elementForListeners, handleTouchEnd, handleTouchMove, handleTouchStart])
 
     useEffect(() => {
-        if (!intentToShowTooltip) {
-            setShowTooltip(false)
-            return
-        }
+        if (!intentToShowTooltip) return
         if (rafIdRef.current) {
             cancelAnimationFrame(rafIdRef.current)
         }

@@ -1,0 +1,66 @@
+{
+  "colors": [
+    "red",
+    "orange",
+    "yellow",
+    "green",
+    "turquoise",
+    "blue",
+    "purple",
+    "pink",
+    "grey",
+    "white"
+  ],
+  "motionVariants": [
+    {
+      "index": 3,
+      "potionName": "DANCING POTION",
+      "icon": "potions/dancing.png"
+    },
+    {
+      "index": 2,
+      "potionName": "RUNNING POTION",
+      "icon": "potions/running.png"
+    },
+    {
+      "index": 0,
+      "potionName": "STARE POTION",
+      "icon": "potions/stare.png"
+    },
+    {
+      "index": 1,
+      "potionName": "SLEEPY POTION",
+      "icon": "potions/sleepy.png"
+    },
+    {
+      "index": 4,
+      "potionName": "PLAYFUL POTION",
+      "icon": "potions/playful.png"
+    }
+  ],
+  "toys": [
+    "pole",
+    "panda-car",
+    "doll",
+    "hot-air-balloon",
+    "fountain",
+    "swing",
+    "obstacle-course",
+    "coffee-cup-ride",
+    "ferris-wheel",
+    "waterfall"
+  ],
+  "iconEntries": {
+    "fountain": "03",
+    "pole": "01",
+    "hot-air-balloon": "03",
+    "obstacle-course": "02",
+    "coffee-cup-ride": "02",
+    "ferris-wheel": "05",
+    "doll": "02",
+    "panda-car": "02",
+    "waterfall": "05",
+    "swing": "05"
+  },
+  "previewTickMs": 50
+}

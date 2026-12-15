@@ -67,6 +67,16 @@ export default function HomePage() {
                 />
             </div>
             <div className={"item"}>
+                <Link to={ROUTES.myLabCraftRoom} className={"link"}>
+                    {ROUTE_TITLES[ROUTES.myLabCraftRoom]}
+                </Link>
+                <img
+                    className={"image"}
+                    src={import.meta.env.BASE_URL + "pages/my-lab-crarft-room.png"}
+                    alt={ROUTE_TITLES[ROUTES.myLabCraftRoom]}
+                />
+            </div>
+            <div className={"item"}>
                 <Link to={ROUTES.uniOutfitPlanner} className={"link"}>
                     {ROUTE_TITLES[ROUTES.uniOutfitPlanner]}
                 </Link>

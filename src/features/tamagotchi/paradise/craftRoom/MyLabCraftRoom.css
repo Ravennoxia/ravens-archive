@@ -1,0 +1,320 @@
+.my-lab-page {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+}
+
+fieldset.my-lab-swatches,
+fieldset.my-lab-tile-gallery {
+    border: 0;
+    margin-inline: 0;
+    min-inline-size: 0;
+    padding-inline: 0;
+}
+
+.my-lab-content {
+    overflow-y: auto;
+    flex: 1;
+    min-height: 0;
+}
+
+.my-lab-craft-room {
+    display: grid;
+    padding: 1rem;
+    --my-lab-stage-width: min(384px, 100%);
+    justify-items: center;
+    gap: 1rem;
+}
+
+.my-lab-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    padding-block-start: 1rem;
+}
+
+.my-lab-tabs [aria-selected="true"] {
+    border-color: var(--link);
+}
+
+.my-lab-controls {
+    display: flex;
+    align-items: end;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.my-lab-controls label {
+    display: grid;
+    gap: 0.25rem;
+}
+
+.my-lab-controls select {
+    font: inherit;
+    padding: 0.5rem;
+    border-radius: var(--control-border-radius);
+}
+
+.my-lab-stage {
+    display: grid;
+    width: var(--my-lab-stage-width);
+    border: 1px solid var(--separator);
+    border-radius: var(--control-border-radius);
+    aspect-ratio: 192 / 208;
+    place-items: center;
+}
+
+.my-lab-stage canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+.my-lab-frame-slider {
+    width: var(--my-lab-stage-width);
+    margin: 0;
+    accent-color: var(--link);
+}
+
+.my-lab-decor {
+    border: 0;
+    aspect-ratio: 1;
+    isolation: isolate;
+}
+
+.my-lab-decor img {
+    width: 100%;
+    grid-area: 1 / 1;
+    image-rendering: pixelated;
+}
+
+.my-lab-craft-room.my-lab-decor-layout {
+    padding: 0 0 1rem;
+    container-type: inline-size;
+    row-gap: 0;
+}
+
+.my-lab-decor-layout > button {
+    margin-block-start: 1rem;
+}
+
+.my-lab-tile-gallery.gallery {
+    overflow: visible;
+    max-width: 100%;
+    background-color: transparent;
+    --my-lab-tile-size: 88px;
+    border-block: 0;
+}
+
+.my-lab-decor-galleries.gallery {
+    flex-wrap: nowrap;
+    justify-content: center;
+    width: 100%;
+    gap: var(--my-lab-tile-size);
+}
+
+.my-lab-decor-galleries > section {
+    display: grid;
+    overflow-x: auto;
+    min-width: 0;
+    max-width: 100%;
+    grid-template-columns: max-content;
+}
+
+@container (width < 1370px) {
+    .my-lab-decor-galleries.gallery {
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 0;
+    }
+}
+
+.my-lab-decor-slot {
+    display: flex;
+    gap: var(--gallery-gap);
+}
+
+.my-lab-swatches {
+    display: flex;
+    justify-content: center;
+    gap: 3px;
+    padding-block: 6px;
+}
+
+.my-lab-swatches button {
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border-color: var(--separator);
+}
+
+.my-lab-swatches button[aria-pressed="true"] {
+    border-color: currentColor;
+    box-shadow: inset 0 0 0 2px var(--gallery-background-color);
+}
+
+.my-lab-tile-gallery .gallery-item {
+    flex: none;
+    box-sizing: border-box;
+    width: var(--my-lab-tile-size);
+    height: var(--my-lab-tile-size);
+    background-color: var(--gallery-background-color);
+}
+
+html[data-theme="light"] .my-lab-tile-gallery .gallery-item {
+    background-color: var(--light-button);
+}
+
+.my-lab-decor-category {
+    font-size: 1rem;
+    align-content: center;
+    margin: 0;
+    padding: 0.25rem;
+    justify-items: center;
+}
+
+.my-lab-decor-category img {
+    max-width: 48px;
+    max-height: 48px;
+    image-rendering: pixelated;
+}
+
+.my-lab-tile.gallery-item {
+    font-size: 0.75rem;
+    line-height: 1.15;
+    padding: 2px;
+    justify-items: center;
+}
+
+.my-lab-decor-thumbnail {
+    position: relative;
+    overflow: hidden;
+}
+
+.my-lab-decor-thumbnail img {
+    position: absolute;
+    width: 96px;
+    image-rendering: pixelated;
+}
+
+.my-lab-tile[aria-pressed="true"] {
+    border-color: var(--link);
+}
+
+.my-lab-toy-gallery {
+    width: 100%;
+    min-width: 0;
+}
+
+.my-lab-toy-gallery > .my-lab-tile-gallery + .my-lab-tile-gallery {
+    margin-block-start: 6px;
+}
+
+.my-lab-outside-toys .my-lab-tile-gallery {
+    --my-lab-tile-size: 100px;
+}
+
+.my-lab-outside-toys {
+    --my-lab-stage-width: min(272px, 100%);
+}
+
+.my-lab-outside-toys .my-lab-stage {
+    border: 0;
+    aspect-ratio: 136 / 190;
+}
+
+.my-lab-playback {
+    display: grid;
+    align-items: center;
+    box-sizing: border-box;
+    max-width: 100%;
+    grid-template-columns: minmax(0, 272px) auto;
+    gap: 0.75rem;
+}
+
+.my-lab-playback-preview {
+    display: grid;
+    gap: 0.5rem;
+}
+
+.my-lab-playback-controls {
+    align-items: stretch;
+    flex-direction: column;
+}
+
+.my-lab-playback-controls > button,
+.my-lab-playback-dropdown summary {
+    display: grid;
+    box-sizing: border-box;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    place-items: center;
+}
+
+.my-lab-playback-dropdown {
+    position: relative;
+}
+
+.my-lab-playback-dropdown summary {
+    font-size: 0.875rem;
+    list-style: none;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-radius: var(--control-border-radius);
+    background-color: var(--dark-button);
+}
+
+.my-lab-playback-dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.my-lab-playback-dropdown summary:hover,
+.my-lab-playback-options button[aria-pressed="true"] {
+    border-color: var(--link);
+}
+
+.my-lab-playback-options {
+    position: absolute;
+    z-index: 1;
+    display: grid;
+    min-width: 7rem;
+    padding: 4px;
+    border: 1px solid var(--separator);
+    border-radius: var(--control-border-radius);
+    background-color: var(--dark-background);
+    inset-inline-start: 0;
+    gap: 2px;
+}
+
+@media (max-width: 500px) {
+    .my-lab-playback {
+        padding-inline-end: calc(7rem + 10px - 44px);
+    }
+}
+
+.my-lab-playback-options button {
+    min-height: 44px;
+    padding: 0.25rem 0.5rem;
+}
+
+html[data-theme="light"] .my-lab-playback-dropdown summary {
+    background-color: var(--light-button);
+}
+
+html[data-theme="light"] .my-lab-playback-options {
+    background-color: var(--light-background);
+}
+
+.my-lab-toy-icon {
+    display: block;
+    image-rendering: pixelated;
+}
+
+.my-lab-status {
+    text-align: center;
+}

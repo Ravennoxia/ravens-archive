@@ -1,7 +1,14 @@
 .planner {
     display: flex;
     overflow-y: hidden;
+    flex: 1;
     flex-direction: column;
+    min-height: 0;
+    background-color: var(--dark-button);
+}
+
+.planner > .cite-planner:first-of-type {
+    margin-top: auto;
 }
 
 .display-wrapper {
@@ -116,6 +123,7 @@
 
 .tabs-container {
     overflow: hidden;
+    background-color: var(--dark-background);
 }
 
 .all-tabs {
@@ -153,7 +161,12 @@
     height: auto;
 }
 
-html[data-theme="light"] .display-wrapper {
+html[data-theme="light"] .planner {
+    background-color: var(--light-button);
+}
+
+html[data-theme="light"] .display-wrapper,
+html[data-theme="light"] .tabs-container {
     background-color: var(--light-background);
 }
 
@@ -164,4 +177,3 @@ html[data-theme="light"] .display-item-outfit {
 html[data-theme="light"] .display-item-room {
     background-color: var(--light-button);
 }
-

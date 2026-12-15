@@ -82,9 +82,9 @@ button:focus-visible {
 }
 
 html[data-theme="light"] {
-    color-scheme: light;
     color: var(--light-text);
     background-color: var(--light-background);
+    color-scheme: light;
     scrollbar-color: #8b8b8b #fcfcfc;
 }
 

@@ -1,6 +1,7 @@
 import {type Dispatch, type RefObject, type SetStateAction} from "react"
 import * as htmlToImage from "html-to-image"
 import type {UniPreviewItem} from "../../tamaTypes.ts"
+import {downloadCanvasPng} from "../../../../global/download.ts"
 
 function getBoundingBoxOfImages(container: HTMLElement) {
     let minX = 100
@@ -53,11 +54,7 @@ export function downloadImage(imageRef: RefObject<HTMLElement | null>, fileName:
                     0, 0,
                     boundingBox.width, boundingBox.height
                 )
-                const dataUrl = croppedCanvas.toDataURL("image/png")
-                const link = document.createElement("a")
-                link.download = fileName + ".png"
-                link.href = dataUrl
-                link.click()
+                downloadCanvasPng(croppedCanvas, fileName)
             })
             .catch((e) => {
                 console.error("Could not download image: ", e)

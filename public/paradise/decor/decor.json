@@ -1,0 +1,197 @@
+{
+  "canvasSize": [
+    96,
+    96
+  ],
+  "baseFile": "planet.png",
+  "colorOrder": [
+    "red",
+    "orange",
+    "yellow",
+    "green",
+    "turquoise",
+    "blue",
+    "purple",
+    "pink",
+    "grey",
+    "white"
+  ],
+  "drawOrder": [
+    "planet",
+    "head",
+    "face",
+    "body"
+  ],
+  "decor": [
+    {
+      "name": "Homemade Bonnet",
+      "slug": "homemade-bonnet",
+      "slot": "head",
+      "files": {
+        "grey": "homemade-bonnet/grey.png",
+        "red": "homemade-bonnet/red.png",
+        "pink": "homemade-bonnet/pink.png",
+        "purple": "homemade-bonnet/purple.png",
+        "blue": "homemade-bonnet/blue.png",
+        "turquoise": "homemade-bonnet/turquoise.png",
+        "green": "homemade-bonnet/green.png",
+        "yellow": "homemade-bonnet/yellow.png",
+        "orange": "homemade-bonnet/orange.png",
+        "white": "homemade-bonnet/white.png"
+      }
+    },
+    {
+      "name": "Homemade Knit Hat",
+      "slug": "homemade-knit-hat",
+      "slot": "head",
+      "files": {
+        "grey": "homemade-knit-hat/grey.png",
+        "red": "homemade-knit-hat/red.png",
+        "pink": "homemade-knit-hat/pink.png",
+        "purple": "homemade-knit-hat/purple.png",
+        "blue": "homemade-knit-hat/blue.png",
+        "turquoise": "homemade-knit-hat/turquoise.png",
+        "green": "homemade-knit-hat/green.png",
+        "yellow": "homemade-knit-hat/yellow.png",
+        "orange": "homemade-knit-hat/orange.png",
+        "white": "homemade-knit-hat/white.png"
+      }
+    },
+    {
+      "name": "Homemade Scarf",
+      "slug": "homemade-scarf",
+      "slot": "body",
+      "files": {
+        "grey": "homemade-scarf/grey.png",
+        "red": "homemade-scarf/red.png",
+        "pink": "homemade-scarf/pink.png",
+        "purple": "homemade-scarf/purple.png",
+        "blue": "homemade-scarf/blue.png",
+        "turquoise": "homemade-scarf/turquoise.png",
+        "green": "homemade-scarf/green.png",
+        "yellow": "homemade-scarf/yellow.png",
+        "orange": "homemade-scarf/orange.png",
+        "white": "homemade-scarf/white.png"
+      }
+    },
+    {
+      "name": "Homemade Wig",
+      "slug": "homemade-wig",
+      "slot": "head",
+      "files": {
+        "grey": "homemade-wig/grey.png",
+        "red": "homemade-wig/red.png",
+        "pink": "homemade-wig/pink.png",
+        "purple": "homemade-wig/purple.png",
+        "blue": "homemade-wig/blue.png",
+        "turquoise": "homemade-wig/turquoise.png",
+        "green": "homemade-wig/green.png",
+        "yellow": "homemade-wig/yellow.png",
+        "orange": "homemade-wig/orange.png",
+        "white": "homemade-wig/white.png"
+      }
+    },
+    {
+      "name": "Homemade Glasses",
+      "slug": "homemade-glasses",
+      "slot": "face",
+      "files": {
+        "grey": "homemade-glasses/grey.png",
+        "red": "homemade-glasses/red.png",
+        "pink": "homemade-glasses/pink.png",
+        "purple": "homemade-glasses/purple.png",
+        "blue": "homemade-glasses/blue.png",
+        "turquoise": "homemade-glasses/turquoise.png",
+        "green": "homemade-glasses/green.png",
+        "yellow": "homemade-glasses/yellow.png",
+        "orange": "homemade-glasses/orange.png",
+        "white": "homemade-glasses/white.png"
+      }
+    },
+    {
+      "name": "Homemade Beard",
+      "slug": "homemade-beard",
+      "slot": "face",
+      "files": {
+        "grey": "homemade-beard/grey.png",
+        "red": "homemade-beard/red.png",
+        "pink": "homemade-beard/pink.png",
+        "purple": "homemade-beard/purple.png",
+        "blue": "homemade-beard/blue.png",
+        "turquoise": "homemade-beard/turquoise.png",
+        "green": "homemade-beard/green.png",
+        "yellow": "homemade-beard/yellow.png",
+        "orange": "homemade-beard/orange.png",
+        "white": "homemade-beard/white.png"
+      }
+    },
+    {
+      "name": "Homemade Pacifier",
+      "slug": "homemade-pacifier",
+      "slot": "face",
+      "files": {
+        "grey": "homemade-pacifier/grey.png",
+        "red": "homemade-pacifier/red.png",
+        "pink": "homemade-pacifier/pink.png",
+        "purple": "homemade-pacifier/purple.png",
+        "blue": "homemade-pacifier/blue.png",
+        "turquoise": "homemade-pacifier/turquoise.png",
+        "green": "homemade-pacifier/green.png",
+        "yellow": "homemade-pacifier/yellow.png",
+        "orange": "homemade-pacifier/orange.png",
+        "white": "homemade-pacifier/white.png"
+      }
+    },
+    {
+      "name": "Homemade Bow",
+      "slug": "homemade-bow",
+      "slot": "head",
+      "files": {
+        "grey": "homemade-bow/grey.png",
+        "red": "homemade-bow/red.png",
+        "pink": "homemade-bow/pink.png",
+        "purple": "homemade-bow/purple.png",
+        "blue": "homemade-bow/blue.png",
+        "turquoise": "homemade-bow/turquoise.png",
+        "green": "homemade-bow/green.png",
+        "yellow": "homemade-bow/yellow.png",
+        "orange": "homemade-bow/orange.png",
+        "white": "homemade-bow/white.png"
+      }
+    },
+    {
+      "name": "Homemade Plush",
+      "slug": "homemade-plush",
+      "slot": "body",
+      "files": {
+        "grey": "homemade-plush/grey.png",
+        "red": "homemade-plush/red.png",
+        "pink": "homemade-plush/pink.png",
+        "purple": "homemade-plush/purple.png",
+        "blue": "homemade-plush/blue.png",
+        "turquoise": "homemade-plush/turquoise.png",
+        "green": "homemade-plush/green.png",
+        "yellow": "homemade-plush/yellow.png",
+        "orange": "homemade-plush/orange.png",
+        "white": "homemade-plush/white.png"
+      }
+    },
+    {
+      "name": "Homemade Poo Hat",
+      "slug": "homemade-poo-hat",
+      "slot": "head",
+      "files": {
+        "grey": "homemade-poo-hat/grey.png",
+        "red": "homemade-poo-hat/red.png",
+        "pink": "homemade-poo-hat/pink.png",
+        "purple": "homemade-poo-hat/purple.png",
+        "blue": "homemade-poo-hat/blue.png",
+        "turquoise": "homemade-poo-hat/turquoise.png",
+        "green": "homemade-poo-hat/green.png",
+        "yellow": "homemade-poo-hat/yellow.png",
+        "orange": "homemade-poo-hat/orange.png",
+        "white": "homemade-poo-hat/white.png"
+      }
+    }
+  ]
+}

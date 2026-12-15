@@ -114,7 +114,7 @@ export default function BitzeeTable({themeMode}: { themeMode: string }) {
                         onGridReady={onGridReady}
                     />
                 </div>
-                <cite style={{textAlign: "right"}}>
+                <cite className={"cite-planner"}>
                     Sprites drawn based on manual. Potion colors (WIP) approximated from seeing them in real life.
                 </cite>
             </div>
