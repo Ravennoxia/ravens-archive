@@ -1,11 +1,22 @@
 :root {
     --space-from-line: 20px;
-    --nav-height: 0px
+}
+
+.timeline-page {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+    min-width: 0;
 }
 
 .timeline {
+    flex: 1;
+    overflow: auto;
+}
+
+.timeline > div {
     min-width: 400px;
-    margin-bottom: 2rem;
 }
 
 .title-container {
@@ -42,7 +53,7 @@
     font-weight: bold;
     position: sticky;
     z-index: 998;
-    top: var(--nav-height);
+    top: 0;
     padding: 5px 0;
     text-align: center;
     background-color: var(--dark-background);

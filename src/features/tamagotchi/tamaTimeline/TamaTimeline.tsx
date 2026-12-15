@@ -1,5 +1,5 @@
 import {fetchJson} from "../../../global/functions.ts"
-import {type CSSProperties, useEffect, useRef, useState} from "react"
+import {useEffect, useRef, useState} from "react"
 import "./TamaTimeline.css"
 import {CheckIcon} from "@radix-ui/react-icons"
 import TimelineRowItem from "./TamaTimelineRowItem.tsx"
@@ -9,9 +9,10 @@ type YearOfEvents = {
     [year: number]: TamaTimelineEventRow[]
 }
 
-export default function TamaTimeline({navHeight}: { navHeight: number }) {
+export default function TamaTimeline() {
     const [yearOfEvents, setYearOfEvents] = useState<YearOfEvents>({})
-    const yearRowsContainerRef = useRef<HTMLDivElement>(null)
+    const [creditEvenYear, setCreditEvenYear] = useState(false)
+    const timelineRef = useRef<HTMLDivElement>(null)
 
     useEffect(() => {
         async function fetchData() {
@@ -25,105 +26,142 @@ export default function TamaTimeline({navHeight}: { navHeight: number }) {
         })
     }, [])
 
-    return (
-        <div className={"timeline"}>
-            <cite className={"cite-planner"}>Most images and information are from the <a
-                href={"https://tamagotchi.fandom.com/wiki/Main_Page"} target="_blank" rel="noopener noreferrer">Tamagotchi
-                                                                                                                Wiki</a></cite>
-            <div className={"title-container"}>
-                <div className={"title"} style={{textAlign: "end"}}>
-                    <div className={"title-text"}>Japanese</div>
-                    <div className={"title-sub-text"} style={{justifyContent: "flex-end"}}>or Korean or Asian</div>
-                    <div className={"title-sub-text"} style={{justifyContent: "flex-end"}}>
-                        <CheckIcon className={"check-icon"}/>
-                        <div>- has English release</div>
-                    </div>
-                </div>
-                <div className={"timeline-line"} style={{borderRadius: "5px", margin: "10px", marginBottom: 0}}/>
-                <div className={"title"}>
-                    <div className={"title-text"}>English</div>
-                    <div className={"title-sub-text"}>American or European</div>
-                    <div className={"title-sub-text"}>
-                        <CheckIcon className={"check-icon"}/>
-                        <div>- has Japanese release</div>
-                    </div>
-                </div>
-            </div>
-            {Object.keys(yearOfEvents).sort((a, b) => a.localeCompare(b)).map((yearKey, index, yearsArray) => {
-                const year = Number(yearKey)
-                const rowsForThisYear = yearOfEvents[year]
-                const evenYear = year % 2 === 0
-                const nextYearInTimeline = index < yearsArray.length - 1 ? Number(yearsArray[index + 1]) : null
-                const gapYears: number[] = []
-                if (nextYearInTimeline && nextYearInTimeline > year + 1) {
-                    for (let y = year + 1; y < nextYearInTimeline; y++) {
-                        gapYears.push(y)
-                    }
+    useEffect(() => {
+        const timeline = timelineRef.current
+        if (!timeline) return
+
+        const bands = Array.from(timeline.querySelectorAll(":scope > div, .gap-year"))
+        function updateCreditBackground() {
+            if (!timeline) return
+            const viewport = timeline.getBoundingClientRect()
+            const bottom = viewport.top + timeline.clientHeight
+            for (let index = bands.length - 1; index >= 0; index--) {
+                const band = bands[index]
+                const bounds = band.getBoundingClientRect()
+                if (bounds.top < bottom && bounds.bottom > viewport.top) {
+                    setCreditEvenYear(band.classList.contains("even-year"))
+                    return
                 }
-                return (
-                    <div key={year}
-                         ref={yearRowsContainerRef}
-                         className={evenYear ? "even-year" : undefined}
-                         style={{"--nav-height": `${navHeight}px`} as CSSProperties}
-                    >
-                        <div className={`year ${evenYear ? "even-year" : undefined}`}>
-                            {year}
+            }
+            setCreditEvenYear(false)
+        }
+
+        const resizeObserver = new ResizeObserver(updateCreditBackground)
+        resizeObserver.observe(timeline)
+        for (const band of bands) resizeObserver.observe(band)
+        timeline.addEventListener("scroll", updateCreditBackground, {passive: true})
+        updateCreditBackground()
+        return () => {
+            resizeObserver.disconnect()
+            timeline.removeEventListener("scroll", updateCreditBackground)
+        }
+    }, [yearOfEvents])
+
+    return (
+        <div className={"timeline-page"}>
+            <div className={"timeline"} ref={timelineRef}>
+                <div className={"title-container"}>
+                    <div className={"title"} style={{textAlign: "end"}}>
+                        <div className={"title-text"}>Japanese</div>
+                        <div className={"title-sub-text"} style={{justifyContent: "flex-end"}}>or Korean or Asian</div>
+                        <div className={"title-sub-text"} style={{justifyContent: "flex-end"}}>
+                            <CheckIcon className={"check-icon"}/>
+                            <div>- has English release</div>
                         </div>
-                        {rowsForThisYear.map((row, rowIndex) => (
-                            <div key={"rows-" + year + "-" + rowIndex}>
-                                <div className={"timeline-row"}>
-                                    <div className={"row-item"}>
-                                        {row.asia && (
-                                            <TimelineRowItem
-                                                item={row.asia}
-                                                isLeft={true}
-                                                evenYear={evenYear}
-                                                showMonth={rowIndex === 0 || !isSameMonth(row.asia.releaseDate, rowsForThisYear[rowIndex - 1].asia?.releaseDate)}
-                                            />
-                                        )}
-                                    </div>
-                                    <div className={"timeline-line"} style={{
-                                        borderTopLeftRadius: rowIndex === 0 ? "5px" : undefined,
-                                        borderTopRightRadius: rowIndex == 0 ? "5px" : undefined
-                                    }}/>
-                                    <div className={"row-item"}>
-                                        {row.international && (
-                                            <TimelineRowItem
-                                                item={row.international}
-                                                isLeft={false}
-                                                evenYear={evenYear}
-                                                showMonth={rowIndex === 0 || !isSameMonth(row.international.releaseDate, rowsForThisYear[rowIndex - 1].international?.releaseDate)}
-                                            />
-                                        )}
-                                    </div>
-                                </div>
-                                <div className={"timeline-row"} style={{height: "1rem"}}>
-                                    <div className={"row-item"}/>
-                                    <div
-                                        className={"timeline-line"}
-                                        style={
-                                            rowIndex === rowsForThisYear.length - 1 ?
-                                                {
-                                                    borderBottomLeftRadius: "5px",
-                                                    borderBottomRightRadius: "5px"
-                                                } : undefined
-                                        }/>
-                                    <div className={"row-item"}/>
-                                </div>
-                                {rowIndex === rowsForThisYear.length - 1 && (
-                                    <div style={{height: "5px"}}/>
-                                )}
-                            </div>
-                        ))}
-                        {gapYears.map((gapYear) => (
-                            <div key={`gap-${gapYear}`}
-                                 className={`year ${gapYear % 2 === 0 ? "even-year" : undefined}`}>
-                                {gapYear}
-                            </div>
-                        ))}
                     </div>
-                )
-            })}
+                    <div className={"timeline-line"} style={{borderRadius: "5px", margin: "10px", marginBottom: 0}}/>
+                    <div className={"title"}>
+                        <div className={"title-text"}>English</div>
+                        <div className={"title-sub-text"}>American or European</div>
+                        <div className={"title-sub-text"}>
+                            <CheckIcon className={"check-icon"}/>
+                            <div>- has Japanese release</div>
+                        </div>
+                    </div>
+                </div>
+                {Object.keys(yearOfEvents).sort((a, b) => a.localeCompare(b)).map((yearKey, index, yearsArray) => {
+                    const year = Number(yearKey)
+                    const rowsForThisYear = yearOfEvents[year]
+                    const evenYear = year % 2 === 0
+                    const nextYearInTimeline = index < yearsArray.length - 1 ? Number(yearsArray[index + 1]) : null
+                    const gapYears: number[] = []
+                    if (nextYearInTimeline && nextYearInTimeline > year + 1) {
+                        for (let y = year + 1; y < nextYearInTimeline; y++) {
+                            gapYears.push(y)
+                        }
+                    }
+                    return (
+                        <div key={year}
+                             className={evenYear ? "even-year" : undefined}
+                        >
+                            <div className={`year ${evenYear ? "even-year" : undefined}`}>
+                                {year}
+                            </div>
+                            {rowsForThisYear.map((row, rowIndex) => (
+                                <div key={"rows-" + year + "-" + rowIndex}>
+                                    <div className={"timeline-row"}>
+                                        <div className={"row-item"}>
+                                            {row.asia && (
+                                                <TimelineRowItem
+                                                    item={row.asia}
+                                                    isLeft={true}
+                                                    evenYear={evenYear}
+                                                    showMonth={rowIndex === 0 || !isSameMonth(row.asia.releaseDate, rowsForThisYear[rowIndex - 1].asia?.releaseDate)}
+                                                />
+                                            )}
+                                        </div>
+                                        <div className={"timeline-line"} style={{
+                                            borderTopLeftRadius: rowIndex === 0 ? "5px" : undefined,
+                                            borderTopRightRadius: rowIndex == 0 ? "5px" : undefined
+                                        }}/>
+                                        <div className={"row-item"}>
+                                            {row.international && (
+                                                <TimelineRowItem
+                                                    item={row.international}
+                                                    isLeft={false}
+                                                    evenYear={evenYear}
+                                                    showMonth={rowIndex === 0 || !isSameMonth(row.international.releaseDate, rowsForThisYear[rowIndex - 1].international?.releaseDate)}
+                                                />
+                                            )}
+                                        </div>
+                                    </div>
+                                    <div className={"timeline-row"} style={{height: "1rem"}}>
+                                        <div className={"row-item"}/>
+                                        <div
+                                            className={"timeline-line"}
+                                            style={
+                                                rowIndex === rowsForThisYear.length - 1 ?
+                                                    {
+                                                        borderBottomLeftRadius: "5px",
+                                                        borderBottomRightRadius: "5px"
+                                                    } : undefined
+                                            }/>
+                                        <div className={"row-item"}/>
+                                    </div>
+                                    {rowIndex === rowsForThisYear.length - 1 && (
+                                        <div style={{height: "5px"}}/>
+                                    )}
+                                </div>
+                            ))}
+                            {gapYears.map((gapYear) => (
+                                <div key={`gap-${gapYear}`}
+                                     className={`year gap-year ${gapYear % 2 === 0 ? "even-year" : ""}`}>
+                                    {gapYear}
+                                </div>
+                            ))}
+                        </div>
+                    )
+                })}
+            </div>
+            <cite className={creditEvenYear ? "cite-planner even-year" : "cite-planner"}>
+                <span>
+                    Most images and information are from the{" "}
+                    <a href={"https://tamagotchi.fandom.com/wiki/Main_Page"} target="_blank" rel="noopener noreferrer">
+                        Tamagotchi Wiki
+                    </a>.{" "}
+                    Last updated <time dateTime={"2026-12-15"}>2026-12-15</time>
+                </span>
+            </cite>
         </div>
     )
 }

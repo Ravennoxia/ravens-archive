@@ -19,7 +19,6 @@ const MyLabCraftRoom = lazy(() => import("./features/tamagotchi/paradise/craftRo
 
 export default function App() {
     const navRef = useRef<HTMLDivElement>(null)
-    const [navHeight, setNavHeight] = useState(0)
     const [isPhone, setIsPhone] = useState<boolean>(window.innerWidth < PHONE_BREAKPOINT)
     const [displayFilters, setDisplayFilters] = useState<boolean>(false)
     const [paradiseGridScale, setParadiseGridScale] = useStoredSetting<number>("paradise.zoom", defaultParadiseZoom, value =>
@@ -43,9 +42,6 @@ export default function App() {
         const newIsPhone = window.innerWidth < PHONE_BREAKPOINT
         if (newIsPhone !== isPhone) {
             setIsPhone(newIsPhone)
-        }
-        if (navRef.current) {
-            setNavHeight(navRef.current.offsetHeight)
         }
     }, [isPhone])
 
@@ -76,12 +72,6 @@ export default function App() {
             mediaQuery.removeEventListener("change", handleSystemThemeChange)
         }
     }, [isDarkMode])
-
-    useEffect(() => {
-        if (navRef.current) {
-            setNavHeight(navRef.current.offsetHeight)
-        }
-    }, [])
 
     return (
         <BrowserRouter basename={baseName}>
@@ -115,7 +105,7 @@ export default function App() {
                     <Route
                         path={ROUTES.tamaTimeline}
                         element={
-                            <TamaTimeline navHeight={navHeight}/>
+                            <TamaTimeline/>
                         }
                     />
                     <Route
