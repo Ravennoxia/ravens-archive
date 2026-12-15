@@ -30,7 +30,7 @@ export default function MyLabCraftRoom() {
                     {" "}and Mameise's work on{" "}
                     <a href="https://mameise.github.io/Paramix-Studio/" target="_blank" rel="noopener noreferrer">
                         Paramix Studio
-                    </a>. Last updated <time dateTime="2026-12-14">2026-12-14</time>
+                    </a>. Last updated <time dateTime="2026-12-15">2026-12-15</time>
                 </span>
             </cite>
         </main>
