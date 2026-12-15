@@ -194,10 +194,16 @@
     gap: var(--gallery-gap) 1.5rem;
 }
 
+.paradise-picker-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--gallery-gap);
+}
+
 .paradise-eye-reset {
     display: grid;
     flex: none;
-    width: 8rem;
+    min-width: 8rem;
     justify-items: center;
     gap: var(--gallery-gap);
 }

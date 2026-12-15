@@ -2,6 +2,7 @@ import {
     type ChangeEvent,
     type CSSProperties,
     type Dispatch,
+    Fragment,
     type ReactNode,
     type SetStateAction,
     useCallback,
@@ -321,7 +322,11 @@ export default function OnlineLab({gridScale, onResetZoom, onSelectionSummaryCha
                                          selectionIsDefault={selection === undefined}
                                          selectedName={selectedEyeName}
                                          hasChoices={eyeCharacters.length > 0}
-                                         onReset={() => setSelection(undefined)}>
+                                         onReset={() => setSelection(undefined)}
+                                         onRandom={() => {
+                                             const eyes = pickRandom(eyeCharacters.map(getSpriteFolder), selectedEyeSprite)
+                                             if (eyes) setSelection({eyes})
+                                         }}>
                         <ParadiseFieldRows characters={eyeCharacters}
                                            selectedFields={eyeFields}
                                            selectedEyeSprite={selectedEyeSprite}
@@ -332,9 +337,14 @@ export default function OnlineLab({gridScale, onResetZoom, onSelectionSummaryCha
                     </ParadisePickerPanel>
                     <ParadisePickerPanel kind={"tama"}
                                          active={openPanel === "tama"}
+                                         selectedName={selectedTama?.name}
                                          selectionIsDefault={selection === undefined}
                                          hasChoices={tamaChoices.length > 0}
-                                         onReset={() => setSelection(undefined)}>
+                                         onReset={() => setSelection(undefined)}
+                                         onRandom={() => {
+                                             const tama = pickRandom(tamaChoices.map(getSpriteFolder), selectedTama && getSpriteFolder(selectedTama))
+                                             if (tama) setSelection({tama})
+                                         }}>
                         <ParadiseFieldRows characters={tamaChoices}
                                            selectedFields={tamaFields}
                                            stackHeadings={stackTamaHeadings}
@@ -399,7 +409,7 @@ export default function OnlineLab({gridScale, onResetZoom, onSelectionSummaryCha
                     <a href={"https://mameise.github.io/Paramix-Studio/"} target={"_blank"} rel={"noopener noreferrer"}>
                         Paramix Studio
                     </a>.{" "}
-                    Last updated <time dateTime={"2026-12-14"}>2026-12-14</time>
+                    Last updated <time dateTime={"2026-12-15"}>2026-12-15</time>
                 </span>
             </cite>
         </>
@@ -422,35 +432,57 @@ function getParadiseSelection(
     return {selectedEyeSprite, selectedTama, inspection}
 }
 
-function ParadisePickerPanel({kind, active, selectionIsDefault, hasChoices, selectedName, onReset, children}: {
+function RandomPickerButton({disabled, onClick}: {disabled: boolean, onClick: () => void}) {
+    return (
+        <button type="button" className="gallery-item paradise-eye-tile"
+                aria-label="Random" title="Random" disabled={disabled} onClick={onClick}>
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+                <rect x="2" y="2" width="16" height="16" rx="3" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+                <circle cx="6" cy="6" r="1.3" fill="currentColor"/>
+                <circle cx="10" cy="10" r="1.3" fill="currentColor"/>
+                <circle cx="14" cy="14" r="1.3" fill="currentColor"/>
+            </svg>
+        </button>
+    )
+}
+
+function pickRandom(choices: string[], current?: string) {
+    const alternatives = [...new Set(choices)].filter(choice => choice !== current)
+    const pool = alternatives.length ? alternatives : choices
+    return pool[Math.floor(Math.random() * pool.length)]
+}
+
+function ParadisePickerPanel({kind, active, selectionIsDefault, hasChoices, selectedName, onReset, onRandom, children}: {
     kind: "eyes" | "tama"
     active: boolean
     selectionIsDefault: boolean
     hasChoices: boolean
     selectedName?: string
     onReset: () => void
+    onRandom: () => void
     children: ReactNode
 }) {
     const isEyes = kind === "eyes"
     const resetLabel = isEyes ? "Default eyes" : "Default Tama"
     const emptyMessage = isEyes ? "No adult eyes match the selected fields." : "No available Tamas match the selected filters."
-    const reset = <button type="button"
+    const controls = <div className="paradise-picker-actions">
+        <button type="button"
                           className={"gallery-item paradise-eye-tile paradise-default-eyes"}
                           aria-label={resetLabel}
                           aria-pressed={selectionIsDefault}
                           title={resetLabel}
-                          onClick={() => onReset()}/>
+                          onClick={onReset}/>
+        <RandomPickerButton disabled={!hasChoices} onClick={onRandom}/>
+    </div>
 
     return (
         <section className={isEyes ? "paradise-eyes-panel" : "paradise-tama-panel"} id={`paradise-${kind}-panel`}
                  aria-labelledby={`paradise-${kind}-tab`} hidden={!active}>
             {active && <div className={"paradise-eyes-layout"}>
-                {isEyes ? (
-                    <div className={"paradise-eye-reset"}>
-                        <output className={"paradise-selected-eye-name"}>{selectedName}</output>
-                        {reset}
-                    </div>
-                ) : reset}
+                <div className={"paradise-eye-reset"}>
+                        <output className={"paradise-selected-eye-name"}>{!selectionIsDefault && selectedName}</output>
+                    {controls}
+                </div>
                 {hasChoices ? children : <output className={"padding-css"}>{emptyMessage}</output>}
             </div>}
         </section>
@@ -471,7 +503,8 @@ function ParadiseColorOptions({palettes, selectedPalette, loadFailed, onSelect}:
             {palettes.map(palette => {
                 const original = palette.colors.length === 0
                 return (
-                    <div className={"paradise-color-option"} key={palette.name}>
+                    <Fragment key={palette.name}>
+                    <div className={"paradise-color-option"}>
                         <span>{palette.name}</span>
                         <button type="button"
                                 className={original ? "gallery-item paradise-eye-tile paradise-default-eyes" : "gallery-item paradise-eye-tile paradise-palette-tile"}
@@ -488,6 +521,16 @@ function ParadiseColorOptions({palettes, selectedPalette, loadFailed, onSelect}:
                             }).map(([slot, color]) => color && <span key={slot} style={{backgroundColor: color}}/>)}
                         </button>
                     </div>
+                    {original && <div className="paradise-color-option">
+                        <output>{selectedPalette?.name}</output>
+                        <RandomPickerButton
+                                disabled={!palettes.some(option => option.colors.length)}
+                                onClick={() => {
+                                    const name = pickRandom(palettes.filter(option => option.colors.length).map(option => option.name), selectedPalette?.name)
+                                    if (name) onSelect(name)
+                                }}/>
+                    </div>}
+                    </Fragment>
                 )
             })}
         </div>
