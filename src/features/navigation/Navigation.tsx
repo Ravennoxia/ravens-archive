@@ -5,6 +5,7 @@ import {
     NavigationMenuContent,
     NavigationMenuItem,
     NavigationMenuLink,
+    NavigationMenuList,
     NavigationMenuSub,
     NavigationMenuTrigger
 } from "@radix-ui/react-navigation-menu"
@@ -52,63 +53,72 @@ export default function Navigation(
         <Toolbar ref={navRef} className={"nav-css"}>
             <div className={"nav-controls"}>
                 <NavigationMenu>
-                    <NavigationMenuItem style={{listStyle: "none"}}>
-                        <NavigationMenuTrigger className={"nav-menu-toggle"}>
-                            <HamburgerMenuIcon/>
-                        </NavigationMenuTrigger>
-                        <NavigationMenuContent className={"nav-content"}>
-                            <NavigationMenuLink asChild>
-                                <Link to={ROUTES.home}>
-                                    Homepage
-                                </Link>
-                            </NavigationMenuLink>
-                            <Separator className={"separator"}/>
-                            <NavigationMenuSub style={{display: "contents"}}>
-                                <div className={"nav-sub-label"}>Tamagotchi:</div>
-                                <NavigationMenuLink asChild className={"nav-sub-item"}>
-                                    <Link to={ROUTES.tamaTable}>
-                                        {ROUTE_TITLES[ROUTES.tamaTable]}
+                    <NavigationMenuList className="nav-menu-list">
+                        <NavigationMenuItem>
+                            <NavigationMenuTrigger className="nav-menu-toggle" aria-label="Navigation menu"
+                                                   onClick={event => {
+                                                       if (event.currentTarget.ariaExpanded === "true") event.preventDefault()
+                                                   }}>
+                                <HamburgerMenuIcon/>
+                            </NavigationMenuTrigger>
+                            <NavigationMenuContent className={"nav-content"}>
+                                <NavigationMenuLink asChild>
+                                    <Link to={ROUTES.home}>
+                                        Homepage
                                     </Link>
                                 </NavigationMenuLink>
-                                <Separator className={"separator nav-sub-item"}/>
-                                <NavigationMenuLink asChild className={"nav-sub-item"}>
-                                    <Link to={ROUTES.tamaTimeline}>
-                                        {ROUTE_TITLES[ROUTES.tamaTimeline]}
+                                <Separator className={"separator"}/>
+                                <NavigationMenuSub style={{display: "contents"}}>
+                                    <div className={"nav-sub-label"}>Tamagotchi:</div>
+                                    <NavigationMenuLink asChild className={"nav-sub-item"}>
+                                        <Link to={ROUTES.tamaTable}>
+                                            {ROUTE_TITLES[ROUTES.tamaTable]}
+                                        </Link>
+                                    </NavigationMenuLink>
+                                    <Separator className={"separator nav-sub-item"}/>
+                                    <NavigationMenuLink asChild className={"nav-sub-item"}>
+                                        <Link to={ROUTES.tamaTimeline}>
+                                            {ROUTE_TITLES[ROUTES.tamaTimeline]}
+                                        </Link>
+                                    </NavigationMenuLink>
+                                    <Separator className={"separator nav-sub-item"}/>
+                                    <section className="nav-sub-item nav-group" aria-label="Paradise">
+                                        <div className="nav-sub-label">Paradise:</div>
+                                        <NavigationMenuLink asChild className="nav-sub-item">
+                                            <Link to={ROUTES.paradise}>Online Lab</Link>
+                                        </NavigationMenuLink>
+                                        <Separator className="separator nav-sub-item"/>
+                                        <NavigationMenuLink asChild className="nav-sub-item">
+                                            <Link to={ROUTES.myLabCraftRoom}>My Lab Craft Room</Link>
+                                        </NavigationMenuLink>
+                                    </section>
+                                    <Separator className="separator nav-sub-item"/>
+                                    <section className="nav-sub-item nav-group" aria-label="Uni">
+                                        <div className="nav-sub-label">Uni:</div>
+                                        <NavigationMenuLink asChild className="nav-sub-item">
+                                            <Link to={ROUTES.uniOutfitPlanner}>Outfit Planner</Link>
+                                        </NavigationMenuLink>
+                                        <Separator className="separator nav-sub-item"/>
+                                        <NavigationMenuLink asChild className="nav-sub-item">
+                                            <Link to={ROUTES.uniRoomPlanner}>Room Planner</Link>
+                                        </NavigationMenuLink>
+                                    </section>
+                                </NavigationMenuSub>
+                                <Separator className={"separator"}/>
+                                <NavigationMenuLink asChild>
+                                    <Link to={ROUTES.digimonTable}>
+                                        {ROUTE_TITLES[ROUTES.digimonTable]}
                                     </Link>
                                 </NavigationMenuLink>
-                                <Separator className={"separator nav-sub-item"}/>
-                                <NavigationMenuLink asChild className={"nav-sub-item"}>
-                                    <Link to={ROUTES.paradise}>
-                                        {ROUTE_TITLES[ROUTES.paradise]}
+                                <Separator className={"separator"}/>
+                                <NavigationMenuLink asChild>
+                                    <Link to={ROUTES.bitzeeTable}>
+                                        {ROUTE_TITLES[ROUTES.bitzeeTable]}
                                     </Link>
                                 </NavigationMenuLink>
-                                <Separator className={"separator nav-sub-item"}/>
-                                <NavigationMenuLink asChild className={"nav-sub-item"}>
-                                    <Link to={ROUTES.uniOutfitPlanner}>
-                                        {ROUTE_TITLES[ROUTES.uniOutfitPlanner]}
-                                    </Link>
-                                </NavigationMenuLink>
-                                <Separator className={"separator nav-sub-item"}/>
-                                <NavigationMenuLink asChild className={"nav-sub-item"}>
-                                    <Link to={ROUTES.uniRoomPlanner}>
-                                        {ROUTE_TITLES[ROUTES.uniRoomPlanner]}
-                                    </Link>
-                                </NavigationMenuLink>
-                            </NavigationMenuSub>
-                            <Separator className={"separator"}/>
-                            <NavigationMenuLink asChild>
-                                <Link to={ROUTES.digimonTable}>
-                                    {ROUTE_TITLES[ROUTES.digimonTable]}
-                                </Link>
-                            </NavigationMenuLink>
-                            <Separator className={"separator"}/>
-                            <NavigationMenuLink asChild>
-                                <Link to={ROUTES.bitzeeTable}>
-                                    {ROUTE_TITLES[ROUTES.bitzeeTable]}
-                                </Link>
-                            </NavigationMenuLink>
-                        </NavigationMenuContent>
-                    </NavigationMenuItem>
+                            </NavigationMenuContent>
+                        </NavigationMenuItem>
+                    </NavigationMenuList>
                 </NavigationMenu>
                 {showAnimations && (
                     <ToolbarButton onClick={handleAnimationToggle}>

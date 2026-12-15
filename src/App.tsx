@@ -1,5 +1,5 @@
 import "./App.css"
-import {useCallback, useEffect, useRef, useState} from "react"
+import {lazy, Suspense, useCallback, useEffect, useRef, useState} from "react"
 import Navigation from "./features/navigation/Navigation.tsx"
 import {BrowserRouter, Route, Routes} from "react-router"
 import {PHONE_BREAKPOINT, ROUTES} from "./global/constants.ts"
@@ -9,18 +9,18 @@ import BitzeeTable from "./features/bitzee/BitzeeTable.tsx"
 import HomePage from "./features/homepage/HomePage.tsx"
 import UniOutfitPlanner from "./features/tamagotchi/uniPlanners/UniOutfitPlanner.tsx"
 import UniRoomPlanner from "./features/tamagotchi/uniPlanners/UniRoomPlanner.tsx"
-import Paradise from "./features/tamagotchi/paradise/paradise.tsx"
 import {useStoredSetting} from "./global/useStoredSetting.ts"
 import DigimonTable from "./features/digimon/DigimonTable.tsx"
 
 const baseName = import.meta.env.BASE_URL
 const defaultParadiseZoom = 2
+const OnlineLab = lazy(() => import("./features/tamagotchi/paradise/onlineLab/OnlineLab.tsx"))
+const MyLabCraftRoom = lazy(() => import("./features/tamagotchi/paradise/craftRoom/MyLabCraftRoom.tsx"))
 
 export default function App() {
     const navRef = useRef<HTMLDivElement>(null)
     const [navHeight, setNavHeight] = useState(0)
     const [isPhone, setIsPhone] = useState<boolean>(window.innerWidth < PHONE_BREAKPOINT)
-    const [themeMode, setThemeMode] = useState<string>("dark")
     const [displayFilters, setDisplayFilters] = useState<boolean>(false)
     const [paradiseGridScale, setParadiseGridScale] = useStoredSetting<number>("paradise.zoom", defaultParadiseZoom, value =>
         value === 1 || value === 3 ? value : defaultParadiseZoom)
@@ -37,6 +37,8 @@ export default function App() {
         return globalThis.matchMedia("(prefers-color-scheme: dark)").matches
     })
 
+    const themeMode = isDarkMode ? "dark" : "light"
+
     const handleResize = useCallback(() => {
         const newIsPhone = window.innerWidth < PHONE_BREAKPOINT
         if (newIsPhone !== isPhone) {
@@ -48,17 +50,11 @@ export default function App() {
     }, [isPhone])
 
     useEffect(() => {
-        if (isDarkMode) {
-            setThemeMode("dark")
-        } else {
-            setThemeMode("light")
-        }
-
         window.addEventListener("resize", handleResize)
         return () => {
             window.removeEventListener("resize", handleResize)
         }
-    }, [isDarkMode, handleResize])
+    }, [handleResize])
 
     useEffect(() => {
         const mediaQuery = globalThis.matchMedia("(prefers-color-scheme: dark)")
@@ -137,11 +133,21 @@ export default function App() {
                     <Route
                         path={ROUTES.paradise}
                         element={
-                            <Paradise
-                                gridScale={paradiseGridScale}
-                                onResetZoom={() => setParadiseGridScale(defaultParadiseZoom)}
-                                onSelectionSummaryChange={setParadiseSelectionSummary}
-                            />
+                            <Suspense fallback={<output>Loading Paradise Online Lab…</output>}>
+                                <OnlineLab
+                                    gridScale={paradiseGridScale}
+                                    onResetZoom={() => setParadiseGridScale(defaultParadiseZoom)}
+                                    onSelectionSummaryChange={setParadiseSelectionSummary}
+                                />
+                            </Suspense>
+                        }
+                    />
+                    <Route
+                        path={ROUTES.myLabCraftRoom}
+                        element={
+                            <Suspense fallback={<output>Loading My Lab Craft Room…</output>}>
+                                <MyLabCraftRoom/>
+                            </Suspense>
                         }
                     />
                     <Route

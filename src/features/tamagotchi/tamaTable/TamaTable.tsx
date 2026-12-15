@@ -101,7 +101,7 @@ export default function TamaTable({displayFilters, themeMode, isPhone}: {
                 {isPhone &&
                     <strong style={{textAlign: "right"}}>This site is best viewed in landscape mode</strong>
                 }
-                <cite style={{textAlign: "right"}}>Images and information are from the <a
+                <cite className={"cite-planner"}>Images and information are from the <a
                     href={"https://tamagotchi.fandom.com/wiki/Main_Page"} target="_blank" rel="noopener noreferrer">Tamagotchi
                                                                                                                     Wiki</a></cite>
             </div>

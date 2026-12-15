@@ -27,7 +27,7 @@ export default function TamaTimeline({navHeight}: { navHeight: number }) {
 
     return (
         <div className={"timeline"}>
-            <cite className={"cite-timeline"}>Most images and information are from the <a
+            <cite className={"cite-planner"}>Most images and information are from the <a
                 href={"https://tamagotchi.fandom.com/wiki/Main_Page"} target="_blank" rel="noopener noreferrer">Tamagotchi
                                                                                                                 Wiki</a></cite>
             <div className={"title-container"}>

@@ -1,0 +1,296 @@
+{
+  "fieldPoses": [
+    {
+      "bodyFrame": 0,
+      "eyes": {
+        "frame": 0,
+        "position": [
+          0,
+          9
+        ]
+      },
+      "mouth": {
+        "frame": 0,
+        "position": [
+          0,
+          10
+        ]
+      }
+    },
+    {
+      "bodyFrame": 1,
+      "eyes": {
+        "frame": 0,
+        "position": [
+          0,
+          9
+        ]
+      },
+      "mouth": {
+        "frame": 4,
+        "position": [
+          0,
+          10
+        ]
+      }
+    },
+    {
+      "bodyFrame": 2,
+      "eyes": {
+        "frame": 3,
+        "position": [
+          0,
+          10
+        ]
+      },
+      "mouth": {
+        "frame": 2,
+        "position": [
+          0,
+          11
+        ]
+      }
+    },
+    {
+      "bodyFrame": 3,
+      "eyes": {
+        "frame": 2,
+        "position": [
+          0,
+          9
+        ]
+      },
+      "mouth": {
+        "frame": 6,
+        "position": [
+          0,
+          10
+        ]
+      }
+    },
+    {
+      "bodyFrame": 4,
+      "eyes": {
+        "frame": 0,
+        "position": [
+          0,
+          10
+        ]
+      },
+      "mouth": {
+        "frame": 0,
+        "position": [
+          0,
+          11
+        ]
+      }
+    },
+    {
+      "bodyFrame": 5,
+      "eyes": {
+        "frame": 0,
+        "position": [
+          0,
+          9
+        ]
+      },
+      "mouth": {
+        "frame": 4,
+        "position": [
+          0,
+          10
+        ]
+      }
+    },
+    {
+      "bodyFrame": 6,
+      "eyes": {
+        "frame": 1,
+        "position": [
+          0,
+          11
+        ]
+      },
+      "mouth": {
+        "frame": 0,
+        "position": [
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "bodyFrame": 7,
+      "eyes": {
+        "frame": 0,
+        "position": [
+          0,
+          11
+        ]
+      },
+      "mouth": {
+        "frame": 1,
+        "position": [
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "bodyFrame": 8,
+      "eyes": {
+        "frame": 6,
+        "position": [
+          -1,
+          9
+        ]
+      },
+      "mouth": {
+        "frame": 7,
+        "position": [
+          0,
+          10
+        ]
+      }
+    },
+    {
+      "bodyFrame": 9,
+      "eyes": {
+        "frame": 6,
+        "position": [
+          -1,
+          9
+        ]
+      },
+      "mouth": {
+        "frame": 11,
+        "position": [
+          0,
+          10
+        ]
+      }
+    },
+    {
+      "bodyFrame": 10,
+      "eyes": {
+        "frame": 9,
+        "position": [
+          -1,
+          10
+        ]
+      },
+      "mouth": {
+        "frame": 9,
+        "position": [
+          0,
+          11
+        ]
+      }
+    },
+    {
+      "bodyFrame": 11,
+      "eyes": {
+        "frame": 11,
+        "position": [
+          -1,
+          9
+        ]
+      },
+      "mouth": {
+        "frame": 10,
+        "position": [
+          0,
+          10
+        ]
+      }
+    },
+    {
+      "bodyFrame": 12,
+      "eyes": {
+        "frame": 6,
+        "position": [
+          -1,
+          10
+        ]
+      },
+      "mouth": {
+        "frame": 7,
+        "position": [
+          0,
+          11
+        ]
+      }
+    },
+    {
+      "bodyFrame": 13,
+      "eyes": {
+        "frame": 6,
+        "position": [
+          -1,
+          9
+        ]
+      },
+      "mouth": {
+        "frame": 11,
+        "position": [
+          0,
+          10
+        ]
+      }
+    },
+    {
+      "bodyFrame": 14,
+      "eyes": {
+        "frame": 8,
+        "position": [
+          -1,
+          8
+        ]
+      },
+      "mouth": {
+        "frame": 13,
+        "position": [
+          0,
+          9
+        ]
+      }
+    },
+    {
+      "bodyFrame": 15,
+      "eyes": {
+        "frame": 6,
+        "position": [
+          -1,
+          12
+        ]
+      },
+      "mouth": {
+        "frame": 7,
+        "position": [
+          0,
+          13
+        ]
+      }
+    },
+    {
+      "bodyFrame": 16,
+      "eyes": null,
+      "mouth": null
+    },
+    {
+      "bodyFrame": 17,
+      "eyes": null,
+      "mouth": null
+    },
+    {
+      "bodyFrame": 18,
+      "eyes": null,
+      "mouth": null
+    },
+    {
+      "bodyFrame": 19,
+      "eyes": null,
+      "mouth": null
+    }
+  ]
+}

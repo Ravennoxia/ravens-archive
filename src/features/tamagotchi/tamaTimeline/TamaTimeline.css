@@ -8,14 +8,6 @@
     margin-bottom: 2rem;
 }
 
-.cite-timeline {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-end;
-    padding-right: 5px;
-    gap: 3px;
-}
-
 .title-container {
     display: flex;
     padding: 0.5rem;

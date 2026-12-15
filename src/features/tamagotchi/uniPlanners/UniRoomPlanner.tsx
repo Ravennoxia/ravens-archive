@@ -16,8 +16,7 @@ export default function UniRoomPlanner({urlBase}: { urlBase: string }) {
         furnitureLeft: {item: null, x: 32, y: 75},
         furnitureRight: {item: null, x: 96, y: 75},
         item: {item: null, x: 32, y: 90},
-        furnitureGarden: {item: null, x: 32, y: 80},
-        pet: {item: null, x: 96, y: 96}
+        furnitureGarden: {item: null, x: 32, y: 80}
     })
     const imageRef = useRef<HTMLDivElement>(null)
 
@@ -38,30 +37,8 @@ export default function UniRoomPlanner({urlBase}: { urlBase: string }) {
         void fetchData()
     }, [urlBase])
 
-    useEffect(() => {
-        const selectedGardenFurniture = selectedItems.furnitureGarden.item
-        if (selectedGardenFurniture?.pet) {
-            const matchingPet = petItems.find(petItem =>
-                petItem.name === selectedGardenFurniture.pet
-            )
-            if (matchingPet) {
-                setSelectedItems(prev => ({
-                    ...prev,
-                    pet: {...prev.pet, item: matchingPet}
-                }))
-            } else {
-                setSelectedItems(prev => ({
-                    ...prev,
-                    pet: {...prev.pet, item: null}
-                }))
-            }
-        } else {
-            setSelectedItems(prev => ({
-                ...prev,
-                pet: {...prev.pet, item: null}
-            }))
-        }
-    }, [selectedItems.furnitureGarden.item, petItems])
+    const petName = selectedItems.furnitureGarden.item?.pet
+    const gardenPet = {item: petName ? petItems.find(pet => pet.name === petName) ?? null : null, x: 96, y: 96}
 
     function isInvalidCombo() {
         const sources = new Set([
@@ -98,7 +75,7 @@ export default function UniRoomPlanner({urlBase}: { urlBase: string }) {
                             />
                             <DisplayItemRoom item={selectedItems.furnitureGarden} urlBase={urlBase} zIndex={51}
                                              positionFunction={getPositionCenter}/>
-                            <DisplayItemRoom item={selectedItems.pet} urlBase={urlBase} zIndex={52}
+                            <DisplayItemRoom item={gardenPet} urlBase={urlBase} zIndex={52}
                                              positionFunction={getPositionCenter}/>
                         </div>
                     </div>
@@ -155,8 +132,8 @@ export default function UniRoomPlanner({urlBase}: { urlBase: string }) {
                     </TabsContent>
                 </Tabs>
             </div>
-            <cite className={"cite-planner"}>Positions are approximated</cite>
-            <cite className={"cite-planner"}>Images and information are from the <a
+            <cite className={"cite-planner cite-planner-filled"}>Positions are approximated</cite>
+            <cite className={"cite-planner cite-planner-filled"}>Images and information are from the <a
                 href={"https://tamagotchi.fandom.com/wiki/Main_Page"} target="_blank" rel="noopener noreferrer">Tamagotchi
                                                                                                                 Wiki</a></cite>
         </div>

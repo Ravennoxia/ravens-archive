@@ -17,11 +17,22 @@
     gap: 5px;
 }
 
+.nav-menu-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
 .nav-content {
     position: absolute;
     z-index: 1000;
     display: flex;
+    overflow-y: auto;
     flex-direction: column;
+    box-sizing: border-box;
+    width: max-content;
+    max-width: calc(100vw - 2rem);
+    max-height: calc(100dvh - 4rem);
     padding: 1rem;
     text-align: left;
     border: 1px solid var(--dark-border);
@@ -44,6 +55,12 @@
 
 .separator[data-orientation="horizontal"] {
     height: 1px;
+}
+
+.nav-group {
+    display: flex;
+    flex-direction: column;
+    gap: inherit;
 }
 
 .nav-sub-label {

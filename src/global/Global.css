@@ -33,7 +33,7 @@
 
 .gallery,
 .gallery-background,
-.cite-planner {
+.cite-planner-filled {
     background-color: var(--gallery-background-color);
     --gallery-background-color: var(--dark-button);
     --gallery-gap: 5px;
@@ -41,11 +41,10 @@
 
 .cite-planner {
     font-size: 0.9rem;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-end;
+    display: block;
+    flex: none;
     padding-right: 5px;
-    gap: 2px;
+    text-align: right;
 }
 
 .gallery {
@@ -79,7 +78,7 @@ html[data-theme="light"] .cell-not-button {
 
 html[data-theme="light"] .gallery,
 html[data-theme="light"] .gallery-background,
-html[data-theme="light"] .cite-planner {
+html[data-theme="light"] .cite-planner-filled {
     --gallery-background-color: var(--light-button);
 }
 
