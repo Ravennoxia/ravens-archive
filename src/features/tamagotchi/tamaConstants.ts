@@ -21,6 +21,9 @@ export const PARADISE_STAGE_FILTER_OPTIONS = {
     secret: "Secret"
 } as const
 
+export const TAMA_SPRITE_CELL_SIZE = 72
+export const TAMA_SPRITE_GRID_SIZE = TAMA_SPRITE_CELL_SIZE + 2
+
 export const TAMA_COLUMN_NAMES = {
     "original": ["OG", "Original"],
     "osuMesu": ["OsuMesu", "Osutchi & Mesutchi"],
@@ -228,6 +231,18 @@ export const TAMA_DEVICE_NAMES = {
     "uniFT": "Uni Fairy Tale Library",
     "uniPP": "Uni PokoPea Land",
     "uniDS": "Uni DoriTama School",
+    "uniKL": "Uni Kawaisouni Land",
+    "uniEB": "Uni Esther Bunny World",
+    "uniTJ": "Uni Tamazon Jungle Tour",
+    "uniBD": "Uni Baby's Dream",
+    "uniGS": "Uni GalGal Street",
 
-    "paradise": "Paradise"
+    "paradiseLand": "Land",
+    "paradiseWater": "Water",
+    "paradiseSky": "Sky",
+    "paradiseForest": "Forest",
+    "paradiseTropics": "Tropics",
+    "paradiseGlacier": "Glacier",
+    "paradisePlanets": "Planets",
+    "paradiseMyLab": "My Lab"
 }

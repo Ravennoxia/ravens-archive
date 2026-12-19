@@ -4,11 +4,7 @@ import "../TamaTable.css"
 import * as React from "react"
 import type {TamaRow} from "../../tamaTypes.ts"
 
-interface CombinedImageNameRendererParams extends ICellRendererParams<TamaRow, string | null> {
-    isPhone: boolean;
-}
-
-function TamaNameRenderer(params: CombinedImageNameRendererParams) {
+function TamaNameRenderer(params: ICellRendererParams<TamaRow, string | null>) {
     let nameColor: string = "#696969"
     if (params.data?.gender === "Female") {
         nameColor = "#FF69B4"
@@ -23,22 +19,17 @@ function TamaNameRenderer(params: CombinedImageNameRendererParams) {
             href={params.data?.link}
             target="_blank"
             rel="noopener noreferrer"
-            style={{
-                display: "flex",
-                alignItems: "center"
-            }}
+            className="tama-name-link"
+            title={params.value ?? undefined}
         >
             {image && (
                 <img
                     src={import.meta.env.BASE_URL + "tamagotchi-images/" + image}
-                    alt={params.data?.name}
-                    className={params.isPhone ? "tama-image-tiny" : "tama-image-small"}
-                    style={{margin: "0 5px"}}
+                    alt=""
+                    className="tama-name-portrait"
                 />
             )}
-            <span style={{color: nameColor, textDecoration: "underline", textAlign: "left"}}>
-                {params.value}
-            </span>
+            <span className="tama-name-text" style={{color: nameColor}}>{params.value}</span>
         </a>
     )
 }

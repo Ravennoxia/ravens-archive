@@ -3,7 +3,7 @@ import {useMemo} from "react"
 import TamaNameRenderer from "../renderers/TamaNameRenderer.tsx"
 import {getImageColumnDef} from "./tamaTableFunctions.ts"
 import type {TamaRow} from "../../tamaTypes.ts"
-import {TAMA_ALL_DEVICE_COLUMNS, TAMA_COLUMN_NAMES, TAMA_DEVICE_FILTER_OPTIONS} from "../../tamaConstants.ts"
+import {TAMA_ALL_DEVICE_COLUMNS, TAMA_COLUMN_NAMES, TAMA_DEVICE_FILTER_OPTIONS, TAMA_SPRITE_GRID_SIZE} from "../../tamaConstants.ts"
 
 export function useTamaColumnDefs(isPhone: boolean, selectedDeviceOptions: string[]): ColDef<TamaRow>[] {
     return useMemo(() => {
@@ -11,15 +11,14 @@ export function useTamaColumnDefs(isPhone: boolean, selectedDeviceOptions: strin
             headerName: "Tamagotchi",
             field: "name",
             cellRenderer: TamaNameRenderer,
-            cellRendererParams: {
-                isPhone: isPhone
-            },
             pinned: "left",
             unSortIcon: true,
-            width: isPhone ? 150 : 200,
-            cellStyle: {
-                justifyContent: "left"
-            }
+            initialWidth: isPhone ? TAMA_SPRITE_GRID_SIZE : 138,
+            minWidth: TAMA_SPRITE_GRID_SIZE,
+            maxWidth: 175,
+            resizable: true,
+            headerClass: "tama-name-header",
+            cellClass: "tama-name-cell"
         }
         const dynamicColumns = TAMA_ALL_DEVICE_COLUMNS.filter(col =>
             (col.type === "blackAndWhite" && selectedDeviceOptions.includes(TAMA_DEVICE_FILTER_OPTIONS.blackAndWhite)) ||
