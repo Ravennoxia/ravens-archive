@@ -85,6 +85,15 @@
                 "stage": "Baby",
                 "gender": "Female",
                 "sprite": "marutchi15th.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Child",
+                "gender": "Other",
+                "sprite": "Marutchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -432,11 +441,15 @@
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest",
+                    "paradisePlanets"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "mametchi_neutral.png"
+                "sprite": "Mametchi_neutral.webp"
             }
         ]
     },
@@ -501,6 +514,25 @@
                 "stage": "Adult",
                 "gender": "Male",
                 "sprite": "ginjirotchismart.png"
+            },
+            {
+                "version": "uni",
+                "devices": [
+                    "uniTJ"
+                ],
+                "stage": "Adult",
+                "gender": "Male",
+                "sprite": "Ginjirotchi_Uni_sprite.webp"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Ginjirotchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -791,11 +823,17 @@
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier",
+                    "paradisePlanets"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "kuchipatchi_paradise.png"
+                "sprite": "Kuchipatchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -1031,6 +1069,15 @@
                 "stage": "Adult",
                 "gender": "Male",
                 "sprite": "oyajitchi_sprite_96friends.png"
+            },
+            {
+                "version": "uni",
+                "devices": [
+                    "uniPP"
+                ],
+                "stage": "Adult",
+                "gender": "Male",
+                "sprite": "PeanutsOyajitchi_Uni_sprite.webp"
             }
         ]
     },
@@ -1300,11 +1347,15 @@
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest",
+                    "paradisePlanets"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "mimitchi_paradise_mini_sprite.png"
+                "sprite": "Mimitchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -1361,11 +1412,15 @@
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest",
+                    "paradisePlanets"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "pochitchi_paradise_sprite_eat.png"
+                "sprite": "Pochitchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -1454,6 +1509,15 @@
                 "stage": "Adult",
                 "gender": "Other",
                 "sprite": "hashizoutchi_sprite_1.png"
+            },
+            {
+                "version": "uni",
+                "devices": [
+                    "uniTJ"
+                ],
+                "stage": "Adult",
+                "gender": "Male",
+                "sprite": "Hashizotchi_Uni_sprite.webp"
             }
         ]
     },
@@ -1563,7 +1627,7 @@
     },
     "Zatchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Zatchi",
-        "image": "zatchi_tah.png",
+        "image": "Zatchi_Paradise.webp",
         "gender": "Other",
         "versions": [
             {
@@ -1575,6 +1639,15 @@
                 "stage": "Adult",
                 "gender": "Other",
                 "sprite": "zatchi_sprite.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Zatchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -1760,11 +1833,13 @@
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "kiwitchi_paradise_small_sprite.png"
+                "sprite": "Kiwitchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -3429,6 +3504,15 @@
                 "stage": "Adult",
                 "gender": "Female",
                 "sprite": "memetchiunisprite.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Memetchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -3752,10 +3836,19 @@
                 "stage": "Adult",
                 "gender": "Male",
                 "sprite": "gozarutchismartsprite_1.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Gozarutchi_Paradise_sprite.webp"
             }
         ]
     },
-    "Violetchi": {
+    "Furawatchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Violetchi",
         "image": "furawatchi_jp.png",
         "gender": "Female",
@@ -3915,11 +4008,15 @@
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest",
+                    "paradisePlanets"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "furawatchi_paradise_small_sprite.png"
+                "sprite": "Furawatchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -5451,6 +5548,24 @@
                 "stage": "Adult",
                 "gender": "Female",
                 "sprite": "makiko_smart_sprite.png"
+            },
+            {
+                "version": "uni",
+                "devices": [
+                    "uniTJ"
+                ],
+                "stage": "Adult",
+                "gender": "Female",
+                "sprite": "Makiko_Uni_sprite.webp"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Makiko_Paradise_sprite.webp"
             }
         ]
     },
@@ -5652,11 +5767,14 @@
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "sebiretchi_paradise_sprite_refuse.png"
+                "sprite": "Sebiretchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -6268,7 +6386,7 @@
             }
         ]
     },
-    "Ura Young Violetchi": {
+    "Ura Young Furawatchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Ura_Young_Violetchi",
         "image": "ura_young_violetchi.png",
         "gender": "Female",
@@ -6370,7 +6488,7 @@
             }
         ]
     },
-    "Ura Violetchi": {
+    "Ura Furawatchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Ura_Violetchi",
         "image": "ura-violetchi_jp.png",
         "gender": "Female",
@@ -7139,6 +7257,15 @@
                 "stage": "Adult",
                 "gender": "Female",
                 "sprite": "chamametchi_smart_sprite.png"
+            },
+            {
+                "version": "uni",
+                "devices": [
+                    "uniBD"
+                ],
+                "stage": "Adult",
+                "gender": "Female",
+                "sprite": "MsChama_Uni_sprite.webp"
             }
         ]
     },
@@ -7315,6 +7442,15 @@
                 "stage": "Adult",
                 "gender": "Male",
                 "sprite": "kuromametchi_uni_sprite.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Kuromametchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -7392,6 +7528,15 @@
                 ],
                 "stage": "Pet",
                 "gender": "Male",
+                "sprite": "bagubagutchiidlsprite.png"
+            },
+            {
+                "version": "uni",
+                "devices": [
+                    "uniTJ"
+                ],
+                "stage": "Pet",
+                "gender": "Other",
                 "sprite": "bagubagutchiidlsprite.png"
             }
         ]
@@ -8141,6 +8286,15 @@
                 "stage": "Parent",
                 "gender": "Other",
                 "sprite": "planetchi_sprite.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Planetchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -8338,7 +8492,7 @@
             }
         ]
     },
-    "Mamavioletchi": {
+    "Mamafurawatchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Mamavioletchi",
         "image": "mamavioletchi.png",
         "gender": "Female",
@@ -9329,6 +9483,15 @@
                 "stage": "Adult",
                 "gender": "Female",
                 "sprite": "grippatchi_tamago_sprite.png"
+            },
+            {
+                "version": "uni",
+                "devices": [
+                    "uniTJ"
+                ],
+                "stage": "Adult",
+                "gender": "Female",
+                "sprite": "Goripatchi_Uni_sprite.webp"
             }
         ]
     },
@@ -9625,6 +9788,15 @@
                 "stage": "Adult",
                 "gender": "Female",
                 "sprite": "lovelitchi_uni_sprite.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Lovelitchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -9743,6 +9915,15 @@
                 "stage": "Adult",
                 "gender": "Female",
                 "sprite": "melodytchi_uni_sprite.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Melodytchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -10350,6 +10531,15 @@
                 "stage": "Adult",
                 "gender": "Female",
                 "sprite": "moriritchi_uni_sprite.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Moriritchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -10773,6 +10963,15 @@
                 "stage": "Adult",
                 "gender": "Female",
                 "sprite": "id-l-ps_himespetchi_2.png"
+            },
+            {
+                "version": "uni",
+                "devices": [
+                    "uniTJ"
+                ],
+                "stage": "Adult",
+                "gender": "Female",
+                "sprite": "Himespetchi_Uni_sprite.webp"
             }
         ]
     },
@@ -12498,6 +12697,15 @@
                 "stage": "Adult",
                 "gender": "Male",
                 "sprite": "smartotchi_sprite.png"
+            },
+            {
+                "version": "uni",
+                "devices": [
+                    "uniTJ"
+                ],
+                "stage": "Adult",
+                "gender": "Male",
+                "sprite": "Smartchi_Uni_sprite.webp"
             }
         ]
     },
@@ -14308,6 +14516,15 @@
                 "stage": "Adult",
                 "gender": "Male",
                 "sprite": "shykutchiunisprite.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Shykutchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -14343,6 +14560,15 @@
                 "stage": "Adult",
                 "gender": "Female",
                 "sprite": "neliatchiunisprite.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Neliatchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -14419,6 +14645,15 @@
                 "stage": "Adult",
                 "gender": "Male",
                 "sprite": "weeptchiunisprite.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Weeptchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -14495,6 +14730,15 @@
                 "stage": "Adult",
                 "gender": "Female",
                 "sprite": "milktchiunisprite.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Milktchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -15136,11 +15380,14 @@
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "tustustchi_paradise_sprite_talk.png"
+                "sprite": "Tustustchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -15173,6 +15420,15 @@
                 "stage": "Adult",
                 "gender": "Other",
                 "sprite": "unimarutchiunisprite.png"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Unimarutchi_Paradise_sprite.webp"
             }
         ]
     },
@@ -15237,102 +15493,6 @@
                 "stage": "Adult",
                 "gender": "Female",
                 "sprite": "bubbletchiunisprite.png"
-            }
-        ]
-    },
-    "Tamagotchi Comrade Angel": {
-        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Comrades",
-        "image": "angel_moaitchi_uni_sprite_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "uni",
-                "devices": [
-                    "uniAngel"
-                ],
-                "stage": "Pet",
-                "gender": "Other",
-                "sprite": "angel_moaitchi_uni_sprite_1.png"
-            }
-        ]
-    },
-    "Tamagotchi Comrade Devil": {
-        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Comrades",
-        "image": "devil_moaitchi_uni_sprite_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "uni",
-                "devices": [
-                    "uniMonster"
-                ],
-                "stage": "Pet",
-                "gender": "Other",
-                "sprite": "devil_moaitchi_uni_sprite_1.png"
-            }
-        ]
-    },
-    "Hello Kitty Harapparatchi": {
-        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Uni/Character_list",
-        "image": "hello_kitty_harapparatchi_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "uni",
-                "devices": [
-                    "uniSanrio"
-                ],
-                "stage": "Pet",
-                "gender": "Other",
-                "sprite": "hello_kitty_harapparatchi_1.png"
-            }
-        ]
-    },
-    "Fairy Tale Doyakentchi": {
-        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Uni/Character_list",
-        "image": "fairytaledoyakentchi_uni_sprite_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "uni",
-                "devices": [
-                    "uniFT"
-                ],
-                "stage": "Pet",
-                "gender": "Other",
-                "sprite": "fairytaledoyakentchi_uni_sprite_1.png"
-            }
-        ]
-    },
-    "Mr. Dog": {
-        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Uni/Character_list",
-        "image": "mrdog_uni_sprite_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "uni",
-                "devices": [
-                    "uniPP"
-                ],
-                "stage": "Pet",
-                "gender": "Other",
-                "sprite": "mrdog_uni_sprite_1.png"
-            }
-        ]
-    },
-    "Pet Uni DoriTama": {
-        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Uni/Character_list",
-        "image": "doritamaschoolpetidlesprite_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "uni",
-                "devices": [
-                    "uniDS"
-                ],
-                "stage": "Pet",
-                "gender": "Other",
-                "sprite": "doritamaschoolpetidlesprite_1.png"
             }
         ]
     },
@@ -15448,963 +15608,3233 @@
             }
         ]
     },
+    "Bangsinotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Bangsinotchi",
+        "image": "Bangsinotchi_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "uni",
+                "devices": [
+                    "uniGS"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Bangsinotchi_Uni_sprite.webp"
+            }
+        ]
+    },
+    "Tamagotchi Comrade Angel": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Comrades",
+        "image": "angel_moaitchi_uni_sprite_1.png",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "uni",
+                "devices": [
+                    "uniAngel"
+                ],
+                "stage": "Pet",
+                "gender": "Other",
+                "sprite": "angel_moaitchi_uni_sprite_1.png"
+            }
+        ]
+    },
+    "Tamagotchi Comrade Devil": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Comrades",
+        "image": "devil_moaitchi_uni_sprite_1.png",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "uni",
+                "devices": [
+                    "uniMonster"
+                ],
+                "stage": "Pet",
+                "gender": "Other",
+                "sprite": "devil_moaitchi_uni_sprite_1.png"
+            }
+        ]
+    },
+    "Hello Kitty Harapparatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Uni/Character_list",
+        "image": "hello_kitty_harapparatchi_1.png",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "uni",
+                "devices": [
+                    "uniSanrio"
+                ],
+                "stage": "Pet",
+                "gender": "Other",
+                "sprite": "hello_kitty_harapparatchi_1.png"
+            }
+        ]
+    },
+    "Fairy Tale Doyakentchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Uni/Character_list",
+        "image": "fairytaledoyakentchi_uni_sprite_1.png",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "uni",
+                "devices": [
+                    "uniFT"
+                ],
+                "stage": "Pet",
+                "gender": "Other",
+                "sprite": "fairytaledoyakentchi_uni_sprite_1.png"
+            }
+        ]
+    },
+    "Mr. Dog": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Uni/Character_list",
+        "image": "mrdog_uni_sprite_1.png",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "uni",
+                "devices": [
+                    "uniPP"
+                ],
+                "stage": "Pet",
+                "gender": "Other",
+                "sprite": "mrdog_uni_sprite_1.png"
+            }
+        ]
+    },
+    "Pet Uni DoriTama": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Uni/Character_list",
+        "image": "doritamaschoolpetidlesprite_1.png",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "uni",
+                "devices": [
+                    "uniDS"
+                ],
+                "stage": "Pet",
+                "gender": "Other",
+                "sprite": "doritamaschoolpetidlesprite_1.png"
+            }
+        ]
+    },
+    "Pet Uni KAWAISOUNI!": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Uni/Character_list",
+        "image": "KaiwaisouniPetDog_Sprite.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "uni",
+                "devices": [
+                    "uniKL"
+                ],
+                "stage": "Pet",
+                "gender": "Other",
+                "sprite": "KaiwaisouniPetDog_Sprite.webp"
+            }
+        ]
+    },
+    "Pet Uni Esther Bunny": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Uni/Character_list",
+        "image": "EstherBunnyTurtlePet.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "uni",
+                "devices": [
+                    "uniEB"
+                ],
+                "stage": "Pet",
+                "gender": "Other",
+                "sprite": "EstherBunnyTurtlePet.webp"
+            }
+        ]
+    },
+    "Baby Beartchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Beartchi#Baby_Beartchi",
+        "image": "BabyBeartchi_Neutral_Uni_sprite.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "uni",
+                "devices": [
+                    "uniBD"
+                ],
+                "stage": "Pet",
+                "gender": "Other",
+                "sprite": "BabyBeartchi_Neutral_Uni_sprite.webp"
+            }
+        ]
+    },
+    "Pet Uni GalGal": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tamagotchi_Uni/Character_list",
+        "image": "GalGalStreet_Pet.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "uni",
+                "devices": [
+                    "uniGS"
+                ],
+                "stage": "Pet",
+                "gender": "Other",
+                "sprite": "GalGalStreet_Pet.webp"
+            }
+        ]
+    },
     "Babymarutchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Babymarutchi",
-        "image": "babymarutchi.png",
+        "image": "Babymarutchi.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier",
+                    "paradisePlanets"
                 ],
                 "stage": "Baby",
                 "gender": "Other",
-                "sprite": "babymarutchi_neutral.png"
+                "sprite": "Babymarutchi_neutral.webp"
             }
         ]
     },
     "Land Kid": {
         "link": "https://tamagotchi.fandom.com/wiki/Land_Kid",
-        "image": "land_kid.png",
+        "image": "Land_Kid.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Child",
                 "gender": "Other",
-                "sprite": "landkid_small_sprite.png"
+                "sprite": "Landkid_sprite.webp"
             }
         ]
     },
     "Water Kid": {
         "link": "https://tamagotchi.fandom.com/wiki/Water_Kid",
-        "image": "water_kid.png",
+        "image": "Water_Kid.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Child",
                 "gender": "Other",
-                "sprite": "waterkid_small_sprite.png"
+                "sprite": "WaterKid_Paradise_sprite.webp"
             }
         ]
     },
     "Sky Kid": {
         "link": "https://tamagotchi.fandom.com/wiki/Sky_Kid",
-        "image": "sky_kid.png",
+        "image": "Sky_Kid.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Child",
                 "gender": "Other",
-                "sprite": "skykid_small_sprite.png"
+                "sprite": "SkyKid_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Forest Kid": {
+        "link": "https://tamagotchi.fandom.com/wiki/Forest_Kid",
+        "image": "ForestKidParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Child",
+                "gender": "Other",
+                "sprite": "ForestKid_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tropical Kid": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tropical_Kid",
+        "image": "TropicalKidParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Child",
+                "gender": "Other",
+                "sprite": "TropicalKid_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Frozen Kid": {
+        "link": "https://tamagotchi.fandom.com/wiki/Frozen_Kid",
+        "image": "FrozenKidParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Child",
+                "gender": "Other",
+                "sprite": "FrozenKid_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Galaxy Kid": {
+        "link": "https://tamagotchi.fandom.com/wiki/Galaxy_Kid",
+        "image": "Galaxy_Kid_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Child",
+                "gender": "Other",
+                "sprite": "GalaxyKid_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Newtama Kid": {
+        "link": "https://tamagotchi.fandom.com/wiki/Newtama_Kid",
+        "image": "Newtama_Kid_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Child",
+                "gender": "Other",
+                "sprite": "NewtamaKid_Paradise_sprite.webp"
             }
         ]
     },
     "Roar Young": {
         "link": "https://tamagotchi.fandom.com/wiki/Roar_Young",
-        "image": "roar_young.png",
+        "image": "Roar_young.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Teen",
                 "gender": "Other",
-                "sprite": "roaryoung_paradise_sprite_mouth_open.png"
+                "sprite": "Roaryoung_idle_sprite.webp"
             }
         ]
     },
     "Toddle Young": {
         "link": "https://tamagotchi.fandom.com/wiki/Toddle_Young",
-        "image": "toddle_young.png",
+        "image": "Toddle_Young.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Teen",
                 "gender": "Other",
-                "sprite": "toddleyoung_paradise_sprite_mouth_open.png"
+                "sprite": "ToddleYoung_Paradise_sprite.webp"
             }
         ]
     },
     "Lick Young": {
         "link": "https://tamagotchi.fandom.com/wiki/Lick_Young",
-        "image": "lick_young_1.png",
+        "image": "Lick_Young.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Teen",
                 "gender": "Other",
-                "sprite": "lick_young_1.png"
+                "sprite": "LickYoung_Paradise_sprite.webp"
             }
         ]
     },
     "Sprout Young": {
         "link": "https://tamagotchi.fandom.com/wiki/Sprout_Young",
-        "image": "sprout_young_1.png",
+        "image": "Sprout_Young.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Teen",
                 "gender": "Other",
-                "sprite": "sprout_young_1.png"
+                "sprite": "SproutYoung_Paradise_sprite.webp"
             }
         ]
     },
     "Glide Young": {
         "link": "https://tamagotchi.fandom.com/wiki/Glide_Young",
-        "image": "glide_young_1.png",
+        "image": "Glide_Young.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Teen",
                 "gender": "Other",
-                "sprite": "glide_young_1.png"
+                "sprite": "GlideYoung_Paradise_sprite.webp"
             }
         ]
     },
     "Leap Young": {
         "link": "https://tamagotchi.fandom.com/wiki/Leap_Young",
-        "image": "leap_young_1.png",
+        "image": "Leap_Young.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Teen",
                 "gender": "Other",
-                "sprite": "leap_young_1.png"
+                "sprite": "LeapYoung_Paradise_sprite.webp"
             }
         ]
     },
     "Paddle Young": {
         "link": "https://tamagotchi.fandom.com/wiki/Paddle_Young",
-        "image": "paddle_young_1.png",
+        "image": "Paddle_Young.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Teen",
                 "gender": "Other",
-                "sprite": "paddle_young_1.png"
+                "sprite": "PaddleYoung_Paradise_sprite.webp"
             }
         ]
     },
     "Float Young": {
         "link": "https://tamagotchi.fandom.com/wiki/Float_Young",
-        "image": "float_young_1.png",
+        "image": "Float_Young.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Teen",
                 "gender": "Other",
-                "sprite": "float_young_1.png"
+                "sprite": "FloatYoung_Paradise_sprite.webp"
             }
         ]
     },
     "Flap Young": {
         "link": "https://tamagotchi.fandom.com/wiki/Flap_Young",
-        "image": "flap_young_paradise_artwork_1.png",
+        "image": "Flap_Young_Paradise_Artwork.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Teen",
                 "gender": "Other",
-                "sprite": "flap_young_paradise_artwork_1.png"
+                "sprite": "FlapYoung_Paradise_sprite.webp"
             }
         ]
     },
     "Chirp Young": {
         "link": "https://tamagotchi.fandom.com/wiki/Chirp_Young",
-        "image": "chirp_young_paradise_artwork_1.png",
+        "image": "Chirp_Young_Paradise_Artwork.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Teen",
                 "gender": "Other",
-                "sprite": "chirp_young_paradise_artwork_1.png"
+                "sprite": "ChirpYoung_Paradise_sprite.webp"
             }
         ]
     },
     "Bumble Young": {
         "link": "https://tamagotchi.fandom.com/wiki/Bumble_Young",
-        "image": "bumble_young_1.png",
+        "image": "Bumble_Young.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Teen",
                 "gender": "Other",
-                "sprite": "bumble_young_1.png"
+                "sprite": "BumbleYoung_Paradise_sprite.webp"
             }
         ]
     },
     "Rocky Young": {
         "link": "https://tamagotchi.fandom.com/wiki/Rocky_Young",
-        "image": "rocky_young_1.png",
+        "image": "Rocky_Young.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Teen",
                 "gender": "Other",
-                "sprite": "rocky_young_1.png"
+                "sprite": "RockyYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Forest Roar Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Roar_Young#Forest_Variant",
+        "image": "ForestRoarYoungParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "ForestRoarYoung_Paradise_sprite.webp"
+            },
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "ForestRoarYoung_new_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Forest Toddle Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Toddle_Young#Forest_Variant",
+        "image": "ForestToddleYoungParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "ForestToddleYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Forest Chirp Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Chirp_Young#Forest_Variant",
+        "image": "ForestChirpYoungParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "ForestChirpYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Forest Sprout Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Sprout_Young#Forest_Variant",
+        "image": "ForestSproutYoungParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "ForestSproutYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tropical Roar Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Roar_Young#Tropical_Variant",
+        "image": "TropicalRoarYoungParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "TropicalRoarYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tropical Toddle Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Toddle_Young#Tropical_Variant",
+        "image": "TropicalToddleYoungParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "TropicalToddleYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tropical Lick Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Lick_Young#Tropical_Variant",
+        "image": "image(20261219-163724).webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "image(20261219-163737).png"
+            }
+        ]
+    },
+    "Tropical Sprout Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Sprout_Young#Tropical_Variant",
+        "image": "TropicalSproutYoungParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "TropicalSproutYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Frozen Roar Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Roar_Young#Frozen_Variant",
+        "image": "FrozenRoarYoungParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "FrozenRoarYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Frozen Glide Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Glide_Young#Frozen_Variant",
+        "image": "FrozenGlideYoungParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "FrozenGlideYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Frozen Toddle Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Toddle_Young#Frozen_Variant",
+        "image": "FrozenToddleYoungParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "FrozenToddleYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Frozen Float Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Float_Young#Frozen_Variant",
+        "image": "FrozenFloatYoungParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "FrozenFloatYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Piko Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Piko_Young",
+        "image": "Piko_Young_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "PikoYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Slithr Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Slithr_Young",
+        "image": "Slithr_Young_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "SlithrYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Orbit Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Orbit_Young",
+        "image": "Orbit_Young_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "OrbitYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Mech Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Mech_Young",
+        "image": "Mech_Young_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "MechYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Land Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Land_Young",
+        "image": "Land_Young_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "LandYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Water Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Water_Young",
+        "image": "Water_Young_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "WaterYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Sky Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Sky_Young",
+        "image": "Sky_Young_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "SkyYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Forest Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Forest_Young",
+        "image": "Forest_Young_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "ForestYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Curl Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Curl_Young",
+        "image": "Curl_Young_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "CurlYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Sparkl Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Sparkl_Young",
+        "image": "Sparkl_Young_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "SparklYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Fluffy Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Fluffy_Young",
+        "image": "Fluffy_Young_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "FluffyYoung_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tama Young": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tama_Young",
+        "image": "Tama_Young_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Teen",
+                "gender": "Other",
+                "sprite": "TamaYoung_Paradise_sprite.webp"
             }
         ]
     },
     "Meowtchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Meowtchi",
-        "image": "meowtchi.png",
+        "image": "Meowtchi.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest",
+                    "paradisePlanets"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "meowtchi_neutral_sprite.png"
+                "sprite": "Meowtchi_Neutral_Sprite.webp"
             }
         ]
     },
     "Gumax": {
         "link": "https://tamagotchi.fandom.com/wiki/Gumax",
-        "image": "gumax_paradise.png",
+        "image": "Gumax_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "gumax_paradise_mini_sprite.png"
+                "sprite": "Gumax_Paradise_sprite.webp"
             }
         ]
     },
     "Ratchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Ratchi",
-        "image": "ratchi_paradise.png",
+        "image": "Ratchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "rattchi_paradise_mini_sprite.png"
+                "sprite": "RatchiSpriteParadise.webp"
             }
         ]
     },
     "Molmotchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Molmotchi",
-        "image": "molmotchi_paradise.png",
+        "image": "Molmotchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest",
+                    "paradisePlanets"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "molmotchi_paradise_sprite_talk.png"
+                "sprite": "Molmotchi_Paradise_sprite.webp"
             }
         ]
     },
     "Sheeptchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Sheeptchi",
-        "image": "sheeptchi_paradise.png",
+        "image": "Sheeptchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "sheeptchi_paradise_sprite_happy.png"
+                "sprite": "Sheeptchi_Paradise_sprite.webp"
             }
         ]
     },
     "Leopatchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Leopatchi",
-        "image": "leopatchi_paradise.png",
+        "image": "Leopatchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "leopatchi_paradise_sprite_talk.png"
+                "sprite": "Leopatchi_Paradise_sprite.webp"
             }
         ]
     },
     "Elizardotchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Elizardotchi",
-        "image": "elizardotchi_paradise.png",
+        "image": "Elizardotchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "elizardotchi_paradise_sprite_talk.png"
+                "sprite": "Elizardotchi_Paradise_sprite.webp"
             }
         ]
     },
     "Heavytchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Heavytchi",
-        "image": "heavytchi_paradise.png",
+        "image": "Heavytchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "heavytchi_paradise_sprite_shock.png"
+                "sprite": "Heavytchi_Paradise_sprite.webp"
             }
         ]
     },
     "Potsunentchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Potsunentchi",
-        "image": "potsunentchi_paradise.png",
+        "image": "Potsunentchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "potsunentchi_paradise_sprite_eat.png"
+                "sprite": "Potsunentchi_Paradise_sprite.webp"
             }
         ]
     },
     "Shigemi-san": {
         "link": "https://tamagotchi.fandom.com/wiki/Shigemi-san",
-        "image": "shigemisan_paradise.png",
+        "image": "Shigemisan_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "shigemisan_paradise_sprite_talk.png"
+                "sprite": "Shigemi-san_Paradise_sprite.webp"
             }
         ]
     },
     "Chodracotchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Chodracotchi",
-        "image": "chodracotchi_paradise_1.png",
+        "image": "Chodracotchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "chodracotchi_paradise_1.png"
+                "sprite": "Chodracotchi_Paradise_sprite.webp"
             }
         ]
     },
     "Irukatchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Irukatchi",
-        "image": "irukatchi_paradise.png",
+        "image": "Irukatchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest",
+                    "paradisePlanets"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "irukatchi_paradise_sprite.png"
+                "sprite": "Irukatchi_Paradise_Sprite.webp"
             }
         ]
     },
     "Kametchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Kametchi",
-        "image": "kametchi_paradise_1.png",
+        "image": "Kametchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "kametchi_paradise_1.png"
-            }
-        ]
-    },
-    "Beavertchi": {
-        "link": "https://tamagotchi.fandom.com/wiki/Beavertchi",
-        "image": "beavertchi_paradise_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "paradise",
-                "devices": [
-                    "paradise"
-                ],
-                "stage": "Adult",
-                "gender": "Other",
-                "sprite": "beavertchi_paradise_1.png"
+                "sprite": "Kametchi_Paradise_sprite.webp"
             }
         ]
     },
     "Kujiratchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Kujiratchi",
-        "image": "kujiratchi_paradise_1.png",
+        "image": "Kujiratchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "kujiratchi_paradise_1.png"
-            }
-        ]
-    },
-    "Axolopatchi": {
-        "link": "https://tamagotchi.fandom.com/wiki/Axolopatchi",
-        "image": "axolopatchi_paradise_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "paradise",
-                "devices": [
-                    "paradise"
-                ],
-                "stage": "Adult",
-                "gender": "Other",
-                "sprite": "axolopatchi_paradise_1.png"
-            }
-        ]
-    },
-    "Imoritchi": {
-        "link": "https://tamagotchi.fandom.com/wiki/Imoritchi",
-        "image": "imoritchi_paradise_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "paradise",
-                "devices": [
-                    "paradise"
-                ],
-                "stage": "Adult",
-                "gender": "Other",
-                "sprite": "imoritchi_paradise_1.png"
-            }
-        ]
-    },
-    "Kawazutchi": {
-        "link": "https://tamagotchi.fandom.com/wiki/Kawazutchi",
-        "image": "kawazutchi_paradise_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "paradise",
-                "devices": [
-                    "paradise"
-                ],
-                "stage": "Adult",
-                "gender": "Other",
-                "sprite": "kawazutchi_paradise_1.png"
+                "sprite": "Kujiratchi_Paradise_sprite.webp"
             }
         ]
     },
     "Uruotchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Uruotchi",
-        "image": "uruotchi_paradise_1.png",
+        "image": "Uruotchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "uruotchi_paradise_1.png"
+                "sprite": "Uruotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Axolopatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Axolopatchi",
+        "image": "Axolopatchi_paradise.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest",
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Axolopatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Imoritchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Imoritchi",
+        "image": "Imoritchi_paradise.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Imoritchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Kawazutchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Kawazutchi",
+        "image": "Kawazutchi_paradise.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest",
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "KawazutchiSprite.webp"
+            }
+        ]
+    },
+    "Beavertchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Beavertchi",
+        "image": "Beavertchi_paradise.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Beavertchi_Paradise_sprite.webp"
             }
         ]
     },
     "Tachutchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Tachutchi",
-        "image": "tachutchi_paradise_1.png",
+        "image": "Tachutchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "tachutchi_paradise_1.png"
+                "sprite": "Tachutchi_Paradise_sprite.webp"
             }
         ]
     },
     "Sharktchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Sharktchi",
-        "image": "sharktchi_paradise_1.png",
+        "image": "Sharktchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "sharktchi_paradise_1.png"
+                "sprite": "Sharktchi_Paradise_sprite.webp"
             }
         ]
     },
     "Ankotchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Ankotchi",
-        "image": "ankotchi_paradise_1.png",
+        "image": "Ankotchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "ankotchi_paradise_1.png"
+                "sprite": "Ankotchi_Paradise_sprite.webp"
             }
         ]
     },
     "Otototchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Otototchi",
-        "image": "otototchi_paradise_1.png",
+        "image": "Otototchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "otototchi_paradise_1.png"
+                "sprite": "Otototchi_Paradise_sprite.webp"
             }
         ]
     },
     "Kuraratchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Kuraratchi",
-        "image": "kuraratchi_paradise_1.png",
+        "image": "Kuraratchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "kuraratchi_paradise_1.png"
+                "sprite": "Kuraratchi_Paradise_sprite.webp"
             }
         ]
     },
     "Mendakotchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Mendakotchi",
-        "image": "mendakotchi_paradise_1.png",
+        "image": "Mendakotchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest",
+                    "paradisePlanets"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "mendakotchi_paradise_1.png"
+                "sprite": "Mendakotchi_Paradise_sprite.webp"
             }
         ]
     },
     "Amefuratchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Amefuratchi",
-        "image": "amefuratchi_paradise_1.png",
+        "image": "Amefuratchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "amefuratchi_paradise_1.png"
+                "sprite": "Amefuratchi_Paradise_sprite.webp"
             }
         ]
     },
     "Gusokutchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Gusokutchi",
-        "image": "gusokutchi_paradise_1.png",
+        "image": "Gusokutchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "gusokutchi_paradise_1.png"
+                "sprite": "Gusokutchi_Paradise_sprite.webp"
             }
         ]
     },
     "Mermarintchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Mermarintchi",
-        "image": "mermarintchi_paradise_1.png",
+        "image": "Mermarintchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "mermarintchi_paradise_1.png"
+                "sprite": "Mermarintchi_Paradise_sprite.webp"
             }
         ]
     },
     "Horhotchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Horhotchi",
-        "image": "horhotchi_paradise.png",
+        "image": "Horhotchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradisePlanets"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "horhotchi_small_sprite.png"
+                "sprite": "Horhotchi_Paradise_sprite.webp"
             }
         ]
     },
     "Mongatchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Mongatchi",
-        "image": "mongatchi_paradise_artwork_1.png",
+        "image": "Mongatchi_Paradise_Artwork.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradisePlanets"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "mongatchi_paradise_artwork_1.png"
+                "sprite": "Mongatchi_Paradise_sprite.webp"
             }
         ]
     },
     "Eagletchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Eagletchi",
-        "image": "eagletchi_paradise_1.png",
+        "image": "Eagletchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "eagletchi_paradise_1.png"
+                "sprite": "Eagletchi_Paradise_sprite.webp"
             }
         ]
     },
     "Batchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Batchi",
-        "image": "batchi_paradise_1.png",
+        "image": "Batchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradisePlanets"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "batchi_paradise_1.png"
-            }
-        ]
-    },
-    "Papillotchi": {
-        "link": "https://tamagotchi.fandom.com/wiki/Papillotchi",
-        "image": "papillotchi_paradise_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "paradise",
-                "devices": [
-                    "paradise"
-                ],
-                "stage": "Adult",
-                "gender": "Other",
-                "sprite": "papillotchi_paradise_1.png"
-            }
-        ]
-    },
-    "Kabutotchi": {
-        "link": "https://tamagotchi.fandom.com/wiki/Kabutotchi",
-        "image": "kabutotchi_paradise_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "paradise",
-                "devices": [
-                    "paradise"
-                ],
-                "stage": "Adult",
-                "gender": "Other",
-                "sprite": "kabutotchi_paradise_1.png"
-            }
-        ]
-    },
-    "Tentotchi": {
-        "link": "https://tamagotchi.fandom.com/wiki/Tentotchi",
-        "image": "tentotchi_paradise_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "paradise",
-                "devices": [
-                    "paradise"
-                ],
-                "stage": "Adult",
-                "gender": "Other",
-                "sprite": "tentotchi_paradise_1.png"
-            }
-        ]
-    },
-    "Hatchitchi": {
-        "link": "https://tamagotchi.fandom.com/wiki/Hatchitchi",
-        "image": "hatchitchi_paradise_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "paradise",
-                "devices": [
-                    "paradise"
-                ],
-                "stage": "Adult",
-                "gender": "Other",
-                "sprite": "hatchitchi_paradise_1.png"
-            }
-        ]
-    },
-    "Batatchi": {
-        "link": "https://tamagotchi.fandom.com/wiki/Batatchi",
-        "image": "batatchi_paradise_1.png",
-        "gender": "Other",
-        "versions": [
-            {
-                "version": "paradise",
-                "devices": [
-                    "paradise"
-                ],
-                "stage": "Adult",
-                "gender": "Other",
-                "sprite": "batatchi_paradise_1.png"
+                "sprite": "Batchi_Paradise_sprite.webp"
             }
         ]
     },
     "Peacotchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Peacotchi",
-        "image": "peacotchi_paradise_1.png",
+        "image": "Peacotchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "peacotchi_paradise_1.png"
+                "sprite": "Peacotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Batatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Batatchi",
+        "image": "Batatchi_paradise.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Batatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Papillotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Papillotchi",
+        "image": "Papillotchi_paradise.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Papillotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Kabutotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Kabutotchi",
+        "image": "Kabutotchi_paradise.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Kabutotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tentotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tentotchi",
+        "image": "Tentotchi_paradise.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Tentotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Hatchitchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Hatchitchi",
+        "image": "Hatchitchi_paradise.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Hatchitchi_Paradise_sprite.webp"
             }
         ]
     },
     "Gemtchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Gemtchi",
-        "image": "gemtchi_paradise_1.png",
+        "image": "Gemtchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradisePlanets"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "gemtchi_paradise_1.png"
+                "sprite": "Gemtchi_Paradise_sprite.webp"
             }
         ]
     },
     "Oretatchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Oretatchi",
-        "image": "oretatchi_paradise_1.png",
+        "image": "Oretatchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "oretatchi_paradise_1.png"
+                "sprite": "Oretatchi_Paradise_sprite.webp"
             }
         ]
     },
     "Ishikorotchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Ishikorotchi",
-        "image": "ishikorotchi_paradise_1.png",
+        "image": "Ishikorotchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "ishikorotchi_paradise_1.png"
+                "sprite": "Ishikorotchi_Paradise_sprite.webp"
             }
         ]
     },
     "Magmatchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Magmatchi",
-        "image": "magmatchi_paradise_1.png",
+        "image": "Magmatchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "magmatchi_paradise_1.png"
+                "sprite": "Magmatchi_Paradise_sprite.webp"
             }
         ]
     },
     "Yayacorntchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Yayacorntchi",
-        "image": "yayacorntchi_paradise_1.png",
+        "image": "Yayacorntchi_paradise.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky"
                 ],
                 "stage": "Adult",
                 "gender": "Other",
-                "sprite": "yayacorntchi_paradise_1.png"
+                "sprite": "Yayacorntchi_Paradise_sprite.webp"
             }
         ]
     },
     "Bbmarutchi": {
         "link": "https://tamagotchi.fandom.com/wiki/Bbmarutchi",
-        "image": "bbmarutchi_paradise_artwork_1.png",
+        "image": "Bbmarutchi_Paradise_Artwork.webp",
         "gender": "Other",
         "versions": [
             {
                 "version": "paradise",
                 "devices": [
-                    "paradise"
+                    "paradiseLand",
+                    "paradiseWater",
+                    "paradiseSky",
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
                 ],
-                "stage": "Other",
+                "stage": "Adult",
                 "gender": "Other",
-                "sprite": "bbmarutchi_paradise_artwork_1.png"
+                "sprite": "Bbmarutchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Forest Horhotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Horhotchi#Forest_Horhotchi",
+        "image": "ForestHorhotchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "ForestHorhotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Konkotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Konkotchi",
+        "image": "KonkotchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Konkotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tigaotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tigaotchi",
+        "image": "TigaotchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Tigaotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tanoontchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tanoontchi",
+        "image": "TanoontchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Tanoontchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Lessapantchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Lessapantchi",
+        "image": "LessapantchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier",
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Lessapantchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Kanokotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Kanokotchi",
+        "image": "KanokotchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier",
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Kanokotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Suigyutchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Suigyutchi",
+        "image": "SugyutchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Suigyutchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Panbootchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Panbootchi",
+        "image": "PanbootchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Panbootchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Kachitchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Kachitchi",
+        "image": "KachitchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Kachitchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tokipatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tokipatchi",
+        "image": "TokipatchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Tokipatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Sparrotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Sparrotchi",
+        "image": "SparrotchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Sparrotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Shiitaketchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Shiitaketchi",
+        "image": "ShitaketchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Shiitaketchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Peatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Peatchi",
+        "image": "PeatchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Peatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Nappatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Nappatchi",
+        "image": "NappatchiFaceForward.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Nappatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Rushraditchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Rushraditchi",
+        "image": "RushraditchiFaceForward_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest",
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Rushraditchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tatsutchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tatsutchi",
+        "image": "Tatsutchi_Front-Facing_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseForest"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Tatsutchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tropical Meowtchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Meowtchi#Tropical_Meowtchi",
+        "image": "TropicalMeowtchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "TropicalMeowtchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Madillotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Madillotchi",
+        "image": "MadillotchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Madillotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tarantytchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tarantytchi",
+        "image": "TarantytchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Tarantytchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Crocotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Crocotchi",
+        "image": "CrocotchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Crocotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tropical Mametchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Mametchi/Other_Forms#Tropical_Mametchi",
+        "image": "TropicalMametchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "TropicalMametchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Parorotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Parorotchi",
+        "image": "ParorotchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier",
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Parorotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tenatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Tenatchi",
+        "image": "TenatchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier",
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Tenatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Namakemotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Namakemotchi",
+        "image": "NamakemotchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Namakemotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Kuikuitchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Kuikuitchi",
+        "image": "KuikuitchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Kuikuitchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Poizutchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Poizutchi",
+        "image": "PoizutchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Poizutchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Chameleotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Chameleotchi",
+        "image": "Chameleotchi.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Chameleotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Iguanatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Iguanatchi",
+        "image": "IguanatchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Iguanatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Yashikitchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Yashikitchi",
+        "image": "YashikitchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Yashikitchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Tropical Potsunentchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Potsunentchi#Tropical_Potsunentchi",
+        "image": "TropicalPotsunentchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "TropicalPotsunentchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Ananatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Ananatchi",
+        "image": "AnanatchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Ananatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Avovotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Avovotchi",
+        "image": "AvovotchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Avovotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Manapatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Manapatchi",
+        "image": "ManapatchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Manapatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Okojotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Okojotchi",
+        "image": "OkojotchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier",
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Okojotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Wolftchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Wolftchi",
+        "image": "WolftchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Wolftchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Polakumatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Polakumatchi",
+        "image": "PolakumatchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Polakumatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Azaratchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Azaratchi",
+        "image": "AzaratchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Azaratchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Icy Irukatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Irukatchi#Icy_Irukatchi",
+        "image": "ShiroIrukatchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "IcyIrukatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Rakkotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Rakkotchi",
+        "image": "RakkotchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Rakkotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Hoppentchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Hoppentchi",
+        "image": "HoppentchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Hoppentchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Lemmingtchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Lemmingtchi",
+        "image": "LemmingtchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Lemmingtchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Moosetchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Moosetchi",
+        "image": "MoosetchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Moosetchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Raichotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Raichotchi",
+        "image": "RaichotchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Raichotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Yukiusatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Yukiusatchi",
+        "image": "YukiusatchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier",
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Yukiusatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Nerinetchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Nerinetchi",
+        "image": "NerinetchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Nerinetchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Dangouotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Dangouotchi",
+        "image": "DangouotchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Dangouotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Yaytytchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Yaytytchi",
+        "image": "YaytytchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Yaytytchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Yukiraratchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Yukiraratchi",
+        "image": "YukiraratchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Yukiraratchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Hobohorntchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Hobohorntchi",
+        "image": "HobohorntchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseTropics",
+                    "paradiseGlacier"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Hobohorntchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Cosmitchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Cosmitchi",
+        "image": "Cosmitchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Cosmitchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Hoshimortchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Hoshimortchi",
+        "image": "Hoshimortchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Hoshimortchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Uchutchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Uchutchi",
+        "image": "Uchutchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Uchutchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Kumamutchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Kumamutchi",
+        "image": "Kumamutchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Kumamutchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Ukiukitchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Ukiukitchi",
+        "image": "Ukiukitchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Ukiukitchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Pochipotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Pochipotchi",
+        "image": "Pochipotchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Pochipotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Takonyatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Takonyatchi",
+        "image": "Takonyatchi_Paradise.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Takonyatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Kumarstchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Kumarstchi",
+        "image": "Kumarstchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Kumarstchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Hanawatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Hanawatchi",
+        "image": "Hanawatchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Hanawatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Nagarebotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Nagarebotchi",
+        "image": "Nagarebotchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Nagarebotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Quepealetchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Quepealetchi",
+        "image": "Quepealetchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Quepealetchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Mamerobotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Mamerobotchi",
+        "image": "Mamerobotchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Mamerobotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Uchuhikotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Uchuhikotchi",
+        "image": "Uchuhikotchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Uchuhikotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Satelatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Satelatchi",
+        "image": "Satelatchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Satelatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Parabolatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Parabolatchi",
+        "image": "Parabolatchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Parabolatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Mimimimitchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Mimimimitchi",
+        "image": "Mimimimitchi_Paradise_sprite.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradisePlanets"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Mimimimitchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Shyontchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Shyontchi",
+        "image": "ShyontchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Shyontchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "T-retchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/T-retchi",
+        "image": "T-retchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "T-retchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Carbuclutchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Carbuclutchi",
+        "image": "Carbuclutchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Carbuclutchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Plesiotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Plesiotchi",
+        "image": "Plesiotchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Plesiotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Platyputchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Platyputchi",
+        "image": "PlatyputchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Platyputchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Ammonotchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Ammonotchi",
+        "image": "Ammonotchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Ammonotchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Griffintchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Griffintchi",
+        "image": "Griffintchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Griffintchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Ptetchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Ptetchi",
+        "image": "Ptetchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Ptetchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Phoenitchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Phoenitchi",
+        "image": "Phoenitchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Phoenitchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Kokokontchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Kokokontchi",
+        "image": "Kokokontchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Kokokontchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Luvkappatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Luvkappatchi",
+        "image": "Luvkappatchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Luvkappatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Qilintchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Qilintchi",
+        "image": "Qilintchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Qilintchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Koalabutchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Koalabutchi",
+        "image": "KoalabutchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Koalabutchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Gorimatchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Gorimatchi",
+        "image": "GorimatchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Gorimatchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Meertchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Meertchi",
+        "image": "MeertchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Meertchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Yukitytchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Yukitytchi",
+        "image": "Yukitytchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Yukitytchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Mothmothtchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Mothmothtchi",
+        "image": "Mothmothtchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Mothmothtchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Flatoohtchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Flatoohtchi",
+        "image": "Flatoohtchi_Paradise_Artwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Flatoohtchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Omarutchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Omarutchi",
+        "image": "OmarutchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Omarutchi_Paradise_sprite.webp"
+            }
+        ]
+    },
+    "Pooptchi": {
+        "link": "https://tamagotchi.fandom.com/wiki/Pooptchi",
+        "image": "PooptchiParadiseArtwork.webp",
+        "gender": "Other",
+        "versions": [
+            {
+                "version": "paradise",
+                "devices": [
+                    "paradiseMyLab"
+                ],
+                "stage": "Adult",
+                "gender": "Other",
+                "sprite": "Pooptchi_Paradise_sprite.webp"
             }
         ]
     }

@@ -1,14 +1,67 @@
-.tama-image-tiny {
-    width: 25px;
-    height: 25px;
+/* AG Grid applies this class through the name column definition. */
+/*noinspection CssUnusedSymbol*/
+.tama-name-cell {
+    container-type: inline-size;
+}
+
+/*noinspection CssUnusedSymbol*/
+.tama-name-header .ag-header-cell-resize {
+    touch-action: none;
+}
+
+.tama-name-link {
+    display: flex;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+    padding-inline: 5px;
+    gap: 2px;
+}
+
+@supports (width: 100cqi) {
+    .tama-name-link {
+        width: 100cqi;
+    }
+}
+
+.tama-name-portrait {
+    width: 52px;
+    height: 52px;
     object-fit: contain;
     image-rendering: pixelated;
 }
 
-.tama-image-small {
-    width: 50px;
-    height: 50px;
-    object-fit: contain;
+.tama-name-text {
+    display: block;
+    width: max-content;
+    max-width: 100%;
+    overflow: hidden;
+    line-height: 16px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+}
+
+/* AG Grid measures auto-sized columns using cell clones in a temporary form. */
+/*noinspection CssUnusedSymbol*/
+form > .ag-row > .tama-name-cell {
+    container-type: normal;
+}
+
+form > .ag-row > .tama-name-cell .tama-name-link {
+    width: max-content;
+}
+
+.tama-device-sprite-slot {
+    display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    place-items: center;
+    overflow: hidden;
+}
+
+.tama-device-sprite-slot img {
     image-rendering: pixelated;
 }
 

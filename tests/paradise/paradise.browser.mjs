@@ -292,6 +292,41 @@ async function downloadItems(frame) {
     }
 }
 
+async function raisableCharacters(frame) {
+    const header = ".tama-name-header"
+    const sprite = ".tama-device-sprite-slot img"
+    const width = () => find(header)?.getBoundingClientRect().width
+    const originalWidth = frame.width
+
+    await navigate(ROUTES.tamaTable)
+    await until(() => width() === 138, "desktop name column width")
+    const image = await until(() => {
+        const element = find(sprite)
+        return element?.naturalWidth && element.width ? element : null
+    }, "loaded device sprite")
+    const scale = Math.floor(72 / Math.max(image.naturalWidth, image.naturalHeight))
+    assert(image.width === image.naturalWidth * scale && image.height === image.naturalHeight * scale,
+        "Device sprites use whole-number scaling")
+    assert(getComputedStyle(image).imageRendering === "pixelated", "Device sprites use pixelated rendering")
+    assert(find(".cite-planner time")?.dateTime === "2026-12-19", "Raisable Characters credit has an updated date")
+
+    try {
+        await navigate(ROUTES.home)
+        frame.width = "375"
+        await until(() => innerWidth <= 375, "phone viewport")
+        await paint()
+        await navigate(ROUTES.tamaTable)
+        await until(() => width() === 74, "phone name column width")
+        const portrait = await waitFor(".tama-name-portrait")
+        const name = portrait.closest("a").querySelector(".tama-name-text")
+        assert(name.getBoundingClientRect().top >= portrait.getBoundingClientRect().bottom, "Name appears below portrait")
+        find(header + " .ag-header-cell-resize").dispatchEvent(new MouseEvent("dblclick", {bubbles: true}))
+        await until(() => width() > 74 && width() <= 175, "auto-sized name column")
+    } finally {
+        frame.width = originalWidth
+    }
+}
+
 async function run(frame) {
     const results = frame.ownerDocument.querySelector("pre")
     const values = new Map()
@@ -318,6 +353,7 @@ async function run(frame) {
         await runCheck(toys)
         await runCheck(decor)
         await runCheck(downloadItems)
+        await runCheck(raisableCharacters)
         results.textContent += "\nAll browser tests passed"
     } catch (error) {
         results.textContent += "\nFailed: " + error.stack

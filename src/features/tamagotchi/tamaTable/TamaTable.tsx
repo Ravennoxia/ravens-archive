@@ -7,9 +7,18 @@ import TamaFilters from "../TamaFilters.tsx"
 import {useTamaFilters} from "./filtering/useTamaFilters.ts"
 import {useTamaColumnDefs} from "./functions/useTamaColumnDefs.ts"
 import {useTamaData} from "./functions/useTamaRowData.ts"
+import {clampColumnWidth} from "./functions/tamaTableLayout.ts"
 import {Cross1Icon} from "@radix-ui/react-icons"
 import type {TamaRow} from "../tamaTypes.ts"
-import {TAMA_DEVICE_FILTER_OPTIONS, TAMA_GENDER_FILTER_OPTIONS, TAMA_STAGE_FILTER_OPTIONS} from "../tamaConstants.ts"
+import {TAMA_DEVICE_FILTER_OPTIONS, TAMA_GENDER_FILTER_OPTIONS, TAMA_SPRITE_GRID_SIZE, TAMA_STAGE_FILTER_OPTIONS} from "../tamaConstants.ts"
+
+const gridOptions = {
+    enableCellTextSelection: true,
+    accentedSort: true,
+    columnHoverHighlight: true,
+    rowHeight: TAMA_SPRITE_GRID_SIZE,
+    rowBuffer: 30
+}
 
 export default function TamaTable({displayFilters, themeMode, isPhone}: {
     displayFilters: boolean,
@@ -26,6 +35,13 @@ export default function TamaTable({displayFilters, themeMode, isPhone}: {
     } = useTamaFilters()
 
     const gridRef = useRef<AgGridReact<TamaRow>>(null)
+    const nameColumnDrag = useRef<{
+        pointerId: number
+        startX: number
+        startWidth: number
+        minWidth: number
+        maxWidth: number
+    } | null>(null)
     const columnDefs = useTamaColumnDefs(isPhone, selectedDeviceOptions)
     const rowData = useTamaData()
     const [searchText, setSearchText] = useState<string>("")
@@ -37,6 +53,45 @@ export default function TamaTable({displayFilters, themeMode, isPhone}: {
     const handleClearSearch = useCallback(() => {
         setSearchText("")
     }, [])
+
+    function startNameColumnResize(event: React.PointerEvent<HTMLDivElement>) {
+        if (event.button !== 0 || !(event.target instanceof Element)) return
+        const handle = event.target.closest(".tama-name-header .ag-header-cell-resize")
+        if (!handle) return
+
+        const column = gridRef.current?.api.getColumn("name")
+        if (!column) return
+
+        event.preventDefault()
+        event.stopPropagation()
+        nameColumnDrag.current = {
+            pointerId: event.pointerId,
+            startX: event.clientX,
+            startWidth: column.getActualWidth(),
+            minWidth: column.getMinWidth(),
+            maxWidth: column.getMaxWidth()
+        }
+        handle.setPointerCapture(event.pointerId)
+    }
+
+    function resizeNameColumn(event: React.PointerEvent<HTMLDivElement>, finished: boolean) {
+        const drag = nameColumnDrag.current
+        if (drag?.pointerId !== event.pointerId) return
+
+        const requestedWidth = drag.startWidth + event.clientX - drag.startX
+        const newWidth = clampColumnWidth(requestedWidth, drag.minWidth, drag.maxWidth)
+        gridRef.current?.api.setColumnWidths([{key: "name", newWidth}], finished)
+        if (finished) nameColumnDrag.current = null
+    }
+
+    function cancelNameColumnResize(event: React.PointerEvent<HTMLDivElement>) {
+        if (nameColumnDrag.current?.pointerId !== event.pointerId) return
+
+        nameColumnDrag.current = null
+        const api = gridRef.current?.api
+        const column = api?.getColumn("name")
+        if (column) api?.setColumnWidths([{key: "name", newWidth: column.getActualWidth()}], true)
+    }
 
     useEffect(() => {
         if (gridRef.current?.api) {
@@ -81,7 +136,13 @@ export default function TamaTable({displayFilters, themeMode, isPhone}: {
                 </div>
             }
             <div className={"flex-column-1"} data-ag-theme-mode={themeMode}>
-                <div style={{flex: 1}}>
+                <div
+                    style={{flex: 1}}
+                    onPointerDownCapture={startNameColumnResize}
+                    onPointerMove={event => resizeNameColumn(event, false)}
+                    onPointerUp={event => resizeNameColumn(event, true)}
+                    onLostPointerCapture={cancelNameColumnResize}
+                >
                     <AgGridReact<TamaRow>
                         ref={gridRef}
                         rowData={rowData}
@@ -89,21 +150,19 @@ export default function TamaTable({displayFilters, themeMode, isPhone}: {
                         isExternalFilterPresent={isFilterPresent}
                         doesExternalFilterPass={doesFilterPass}
                         quickFilterText={searchText}
-                        gridOptions={{
-                            enableCellTextSelection: true,
-                            accentedSort: true,
-                            columnHoverHighlight: true,
-                            rowHeight: 52,
-                            rowBuffer: 30
-                        }}
+                        gridOptions={gridOptions}
                     />
                 </div>
                 {isPhone &&
                     <strong style={{textAlign: "right"}}>This site is best viewed in landscape mode</strong>
                 }
-                <cite className={"cite-planner"}>Images and information are from the <a
-                    href={"https://tamagotchi.fandom.com/wiki/Main_Page"} target="_blank" rel="noopener noreferrer">Tamagotchi
-                                                                                                                    Wiki</a></cite>
+                <cite className="cite-planner">
+                    Images and information are from the{" "}
+                    <a href="https://tamagotchi.fandom.com/wiki/Main_Page" target="_blank" rel="noopener noreferrer">
+                        Tamagotchi Wiki
+                    </a>.{" "}
+                    Last updated <time dateTime="2026-12-19">2026-12-19</time>
+                </cite>
             </div>
         </div>
     )
