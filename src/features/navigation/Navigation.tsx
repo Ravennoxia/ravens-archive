@@ -13,18 +13,19 @@ import {HamburgerMenuIcon, MoonIcon, PauseIcon, PlayIcon, SunIcon} from "@radix-
 import {Link, useLocation} from "react-router"
 import {Separator} from "@radix-ui/react-separator"
 import "./Navigation.css"
-import {ROUTE_TITLES, ROUTES} from "../../global/constants.ts"
+import {PARADISE_DOWNLOAD_ITEM_LIMIT, ROUTE_TITLES, ROUTES} from "../../global/constants.ts"
 import {Switch, SwitchThumb} from "@radix-ui/react-switch"
 
 export default function Navigation(
     {
         navRef, setDisplayFilters, paradiseGridScale, paradiseSelectionSummary, onParadiseGridScaleChange,
-        isDarkMode, setIsDarkMode, animationsPaused, setAnimationsPaused
+        isDarkMode, setIsDarkMode, animationsPaused, setAnimationsPaused, downloadSelectionCount
     }: {
         navRef: RefObject<HTMLDivElement | null>
         setDisplayFilters: Dispatch<SetStateAction<boolean>>,
         paradiseGridScale: number,
         paradiseSelectionSummary: string,
+        downloadSelectionCount: number,
         onParadiseGridScaleChange: (scale: number) => void,
         isDarkMode: boolean,
         setIsDarkMode: Dispatch<SetStateAction<boolean>>,
@@ -91,6 +92,10 @@ export default function Navigation(
                                         <NavigationMenuLink asChild className="nav-sub-item">
                                             <Link to={ROUTES.myLabCraftRoom}>My Lab Craft Room</Link>
                                         </NavigationMenuLink>
+                                        <Separator className="separator nav-sub-item"/>
+                                        <NavigationMenuLink asChild className="nav-sub-item">
+                                            <Link to={ROUTES.paradiseDownloadItems}>Download Items</Link>
+                                        </NavigationMenuLink>
                                     </section>
                                     <Separator className="separator nav-sub-item"/>
                                     <section className="nav-sub-item nav-group" aria-label="Uni">
@@ -120,6 +125,14 @@ export default function Navigation(
                         </NavigationMenuItem>
                     </NavigationMenuList>
                 </NavigationMenu>
+                {location.pathname === ROUTES.paradiseDownloadItems && (
+                    <>
+                        <ToolbarButton type="submit" form="paradise-download-reset" className="nav-reset-page">
+                            Reset
+                        </ToolbarButton>
+                        <output aria-label="Selected download items">{downloadSelectionCount}/{PARADISE_DOWNLOAD_ITEM_LIMIT}</output>
+                    </>
+                )}
                 {showAnimations && (
                     <ToolbarButton onClick={handleAnimationToggle}>
                         {animationsPaused ? (

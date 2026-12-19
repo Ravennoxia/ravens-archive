@@ -12,6 +12,7 @@ This website houses resources I have created for the Tamagotchi community and li
 * Timeline of Tamagotchi device releases ![Tamagotchi Device Timeline](public/pages/tama-timeline.png)
 * Paradise Online Lab for mixing genetics and showing poses ![Paradise Online Lab](public/pages/paradise-online-lab.png)
 * My Lab Craft Room previewing the appearance of crafted items ![My Lab Craft Room](public/pages/my-lab-crarft-room.png)
+* Paradise Download Items for planning which items to keep on your device ![Paradise Download Items](public/pages/paradise-download-items.png)
 * Outfit planner for Uni accessories ![Uni Outfit Planner](public/pages/uni-outfit-planner.png)
 * Planner for Uni rooms ![Uni Room Planner](public/pages/uni-room-planner.png)
 * Table of Bitzee Magical sprites and their potion recolors (WIP)

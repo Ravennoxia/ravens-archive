@@ -16,6 +16,7 @@ const baseName = import.meta.env.BASE_URL
 const defaultParadiseZoom = 2
 const OnlineLab = lazy(() => import("./features/tamagotchi/paradise/onlineLab/OnlineLab.tsx"))
 const MyLabCraftRoom = lazy(() => import("./features/tamagotchi/paradise/craftRoom/MyLabCraftRoom.tsx"))
+const ParadiseDownloadItems = lazy(() => import("./features/tamagotchi/paradise/downloadItems/ParadiseDownloadItems.tsx"))
 
 export default function App() {
     const navRef = useRef<HTMLDivElement>(null)
@@ -24,6 +25,7 @@ export default function App() {
     const [paradiseGridScale, setParadiseGridScale] = useStoredSetting<number>("paradise.zoom", defaultParadiseZoom, value =>
         value === 1 || value === 3 ? value : defaultParadiseZoom)
     const [paradiseSelectionSummary, setParadiseSelectionSummary] = useState("")
+    const [downloadSelectionCount, setDownloadSelectionCount] = useState(0)
     const [animationsPaused, setAnimationsPaused] = useState<boolean>(false)
     const [isDarkMode, setIsDarkMode] = useState(() => {
         const savedMode = localStorage.getItem("theme")
@@ -81,6 +83,7 @@ export default function App() {
                     setDisplayFilters={setDisplayFilters}
                     paradiseGridScale={paradiseGridScale}
                     paradiseSelectionSummary={paradiseSelectionSummary}
+                    downloadSelectionCount={downloadSelectionCount}
                     onParadiseGridScaleChange={setParadiseGridScale}
                     isDarkMode={isDarkMode}
                     setIsDarkMode={setIsDarkMode}
@@ -137,6 +140,14 @@ export default function App() {
                         element={
                             <Suspense fallback={<output>Loading My Lab Craft Room…</output>}>
                                 <MyLabCraftRoom/>
+                            </Suspense>
+                        }
+                    />
+                    <Route
+                        path={ROUTES.paradiseDownloadItems}
+                        element={
+                            <Suspense fallback={<output>Loading Paradise Download Items…</output>}>
+                                <ParadiseDownloadItems onSelectionCountChange={setDownloadSelectionCount}/>
                             </Suspense>
                         }
                     />

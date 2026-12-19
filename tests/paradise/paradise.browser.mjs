@@ -233,6 +233,65 @@ async function decor(frame) {
     assert(all(".my-lab-decor img").length === 2, "Clear one slot")
 }
 
+async function downloadItems(frame) {
+    const tile = ".paradise-download-item"
+    const selected = tile + "[aria-pressed=true]"
+    const count = () => find("[aria-label='Selected download items']")?.textContent
+    const reset = "button[form=paradise-download-reset]"
+    const dialog = ".paradise-download-reset-dialog"
+
+    await navigate(ROUTES.paradiseDownloadItems)
+    await waitFor(tile)
+    assert(all(".paradise-download-source").map(heading => heading.textContent).join(", ") === "My Lab, Lab, Researcher",
+        "Download galleries are ordered by source")
+    assert(all(tile).length === 85, "All catalog items are displayed")
+    assert(find(tile).textContent.trim() === "Bonnet", "My Lab labels omit Homemade")
+    assert(count() === "0/40", "Initial download count")
+    await find(tile + " img").decode()
+
+    await click(tile)
+    await until(() => count() === "1/40", "selected download count")
+    await navigate(ROUTES.home)
+    await navigate(ROUTES.paradiseDownloadItems)
+    await until(() => find(selected) && count() === "1/40", "saved download selection")
+
+    await click(reset)
+    assert(find(dialog + "[open] p")?.textContent.trim() === "Are you sure you want to reset your selection?",
+        "Reset asks for confirmation")
+    await click(dialog + " button:last-child")
+    assert(!find(dialog + "[open]") && find(selected) && count() === "1/40", "No preserves the selection")
+
+    await click(reset)
+    await click(dialog + " button:first-child")
+    await until(() => !find(selected) && count() === "0/40", "cleared download selection")
+    await navigate(ROUTES.home)
+    await navigate(ROUTES.paradiseDownloadItems)
+    await waitFor(tile)
+    assert(!find(selected) && count() === "0/40", "Reset clears the saved selection")
+
+    const originalWidth = frame.width
+    try {
+        frame.width = "375"
+        const content = find(".paradise-download-content")
+        await until(() => content.clientWidth <= 375 && all(".paradise-download-line").some(line => line.children.length > 1),
+            "narrow download gallery")
+        await paint()
+        assert(content.scrollWidth <= content.clientWidth, "Download gallery fits a narrow screen")
+        for (const section of all(".paradise-download-tiles")) {
+            const lengths = [...section.children].map(line => line.children.length)
+            assert(Math.max(...lengths) - Math.min(...lengths) <= 1, "Wrapped download rows are balanced")
+        }
+        const credit = find(".paradise-download-page cite")
+        const creditTop = credit.getBoundingClientRect().top
+        content.scrollTop = content.scrollHeight
+        await paint()
+        assert(content.scrollTop > 0 && credit.getBoundingClientRect().top === creditTop,
+            "Credit remains in place while the download gallery scrolls")
+    } finally {
+        frame.width = originalWidth
+    }
+}
+
 async function run(frame) {
     const results = frame.ownerDocument.querySelector("pre")
     const values = new Map()
@@ -258,6 +317,7 @@ async function run(frame) {
         await runCheck(onlineLab)
         await runCheck(toys)
         await runCheck(decor)
+        await runCheck(downloadItems)
         results.textContent += "\nAll browser tests passed"
     } catch (error) {
         results.textContent += "\nFailed: " + error.stack

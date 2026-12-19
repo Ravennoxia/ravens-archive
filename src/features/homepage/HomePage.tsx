@@ -77,6 +77,16 @@ export default function HomePage() {
                 />
             </div>
             <div className={"item"}>
+                <Link to={ROUTES.paradiseDownloadItems} className={"link"}>
+                    {ROUTE_TITLES[ROUTES.paradiseDownloadItems]}
+                </Link>
+                <img
+                    className={"image"}
+                    src={import.meta.env.BASE_URL + "pages/paradise-download-items.png"}
+                    alt={ROUTE_TITLES[ROUTES.paradiseDownloadItems]}
+                />
+            </div>
+            <div className={"item"}>
                 <Link to={ROUTES.uniOutfitPlanner} className={"link"}>
                     {ROUTE_TITLES[ROUTES.uniOutfitPlanner]}
                 </Link>

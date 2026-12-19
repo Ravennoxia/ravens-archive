@@ -6,6 +6,7 @@ export const ROUTES = {
     uniRoomPlanner: "/tamagotchi/uni/room-planner",
     paradise: "/paradise/online-lab",
     myLabCraftRoom: "/paradise/my-lab-craft-room",
+    paradiseDownloadItems: "/paradise/download-items",
     digimonTable: "/digimon/characters-table",
     bitzeeTable: "/bitzee/magicals-sprites"
 }
@@ -18,8 +19,10 @@ export const ROUTE_TITLES = {
     [ROUTES.uniRoomPlanner]: "Uni Room Planner",
     [ROUTES.paradise]: "Paradise Online Lab",
     [ROUTES.myLabCraftRoom]: "My Lab Craft Room",
+    [ROUTES.paradiseDownloadItems]: "Paradise Download Items",
     [ROUTES.digimonTable]: "Digimon Sprites *WIP*",
     [ROUTES.bitzeeTable]: "Bitzee Magicals Sprites"
 }
 
 export const PHONE_BREAKPOINT = 600
+export const PARADISE_DOWNLOAD_ITEM_LIMIT = 40
