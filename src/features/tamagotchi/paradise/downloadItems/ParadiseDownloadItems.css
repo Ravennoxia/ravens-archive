@@ -1,0 +1,129 @@
+.paradise-download-page {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.paradise-download-content {
+    flex: 1;
+    overflow: auto;
+}
+
+.paradise-download-note {
+    margin: 8px;
+    text-align: left;
+}
+
+.paradise-download-type {
+    margin: 6px 0;
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.15;
+}
+
+.paradise-download-gallery {
+    --download-tile-width: 84px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: var(--gallery-gap);
+    padding: var(--gallery-gap);
+}
+
+.paradise-download-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: max-content;
+    max-width: 100%;
+}
+
+.paradise-download-tiles {
+    display: grid;
+    gap: var(--gallery-gap);
+}
+
+.paradise-download-line {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--gallery-gap);
+}
+
+.paradise-download-item {
+    box-sizing: border-box;
+    flex: 0 0 var(--download-tile-width);
+    min-width: 0;
+    display: grid;
+    grid-template-rows: 64px 1fr;
+    justify-items: center;
+    align-items: center;
+    gap: 3px;
+    padding: 4px;
+    border-radius: var(--control-border-radius);
+    text-align: center;
+    font-size: 0.75rem;
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+}
+
+.paradise-download-item[aria-pressed="true"] {
+    border-color: var(--link);
+    box-shadow: inset 0 0 0 1px var(--link);
+    background-color: var(--gallery-background-color);
+}
+
+.paradise-download-item:focus {
+    outline: none;
+}
+
+.paradise-download-item:focus-visible {
+    outline: 2px solid var(--link);
+}
+
+.paradise-download-info-divider {
+    position: relative;
+}
+
+.paradise-download-info-divider::before {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: calc(-1px - var(--gallery-gap) / 2);
+    width: 1px;
+    background-color: white;
+    pointer-events: none;
+    content: "";
+}
+
+.paradise-download-item img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+.paradise-download-source {
+    margin: 6px 0;
+    font-size: 1.2rem;
+    line-height: 1.15;
+    text-align: center;
+}
+
+.paradise-download-reset-dialog {
+    max-width: calc(100% - 2rem);
+    box-sizing: border-box;
+    color: inherit;
+    border: 1px solid var(--separator);
+    border-radius: var(--control-border-radius);
+}
+
+.paradise-download-reset-dialog p {
+    margin: 0 0 0.75rem;
+    outline: none;
+}
+
+.paradise-download-reset-actions {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
